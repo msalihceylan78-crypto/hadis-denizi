@@ -1,0 +1,873 @@
+:root {
+  --bg-deep: #041b30;
+  --bg-mid: #0a3b5c;
+  --emerald-glow: #1494bc;
+  --aqua: #8ceeff;
+  --gold: #f6dc91;
+  --cream: #f4fbff;
+  --muted: #b7dceb;
+  --glass-bg: rgba(7, 38, 62, 0.68);
+  --glass-border: rgba(140, 232, 252, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse 90% 42% at 50% -6%, rgba(125, 232, 255, 0.34), transparent 70%),
+    radial-gradient(circle at 50% 42%, rgba(20, 148, 188, 0.44) 0%, transparent 52%),
+    radial-gradient(circle at 18% 82%, rgba(14, 118, 162, 0.36) 0%, transparent 48%),
+    radial-gradient(circle at 86% 18%, rgba(246, 220, 145, 0.14) 0%, transparent 42%),
+    linear-gradient(170deg, #0b4d74 0%, #073252 48%, #041b32 100%);
+}
+
+#scene-root {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+#hud-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ---- 3D CSS2D Damla Etiketleri ---- */
+.drop-label {
+  pointer-events: none;
+  user-select: none;
+  color: var(--cream);
+  text-align: center;
+  white-space: nowrap;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+.hero-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-ar {
+  font-family: "Traditional Arabic", "Amiri", "Segoe UI", serif;
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+  color: #fff0bf;
+  line-height: 1.2;
+}
+
+.hero-tr {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--cream);
+}
+
+.hero-sub {
+  font-size: 0.82rem;
+  color: var(--aqua);
+  opacity: 0.92;
+  letter-spacing: 0.02em;
+}
+
+.hero-cta {
+  margin-top: 8px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(140, 238, 255, 0.62);
+  background: rgba(6, 36, 58, 0.66);
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  backdrop-filter: blur(8px);
+}
+
+.book-label,
+.bab-label {
+  font-size: 12px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(6, 34, 56, 0.68);
+  border: 1px solid rgba(140, 238, 255, 0.28);
+  backdrop-filter: blur(5px);
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bab-label {
+  max-width: 260px;
+}
+
+.book-label.is-active,
+.bab-label.is-active {
+  background: rgba(12, 62, 92, 0.90);
+  border-color: var(--gold);
+  color: #fff6d9;
+  transform: scale(1.06);
+}
+
+.lbl-num {
+  color: var(--gold);
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.hadith-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff0bf;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(6, 30, 50, 0.76);
+  border: 1px solid rgba(246, 220, 145, 0.55);
+}
+
+/* ---- Glass HUD ---- */
+.hud-top {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hud-left,
+.hud-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.glass-pill,
+.glass-btn,
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.glass-pill {
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.glass-btn {
+  pointer-events: auto;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cream);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, transform 0.15s;
+}
+
+.glass-btn:hover {
+  border-color: var(--gold);
+  background: rgba(14, 72, 106, 0.85);
+  transform: translateY(-1px);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 68vw;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.crumb {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.crumb:hover,
+.crumb.is-current {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.crumb-sep {
+  color: rgba(233, 196, 106, 0.45);
+}
+
+.hud-categories {
+  pointer-events: auto;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 4px 6px;
+  border-radius: 999px;
+  background: rgba(6, 34, 56, 0.66);
+  border: 1px solid rgba(140, 238, 255, 0.24);
+  backdrop-filter: blur(12px);
+}
+
+.cat-pill {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.cat-pill:hover {
+  color: var(--cream);
+  border-color: rgba(122, 242, 213, 0.35);
+}
+
+.cat-pill.is-active {
+  background: var(--gold);
+  color: #062842;
+  font-weight: 700;
+}
+
+.hud-loading {
+  position: absolute;
+  top: 72px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--gold);
+}
+
+/* ---- Alt Çubuk ---- */
+.hud-bottom {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: min(560px, calc(100vw - 24px));
+  transition: opacity 0.2s ease, left 0.25s ease;
+}
+
+.hud-bottom.is-reader-open {
+  left: calc((100vw - 480px) / 2);
+  width: min(500px, calc(100vw - 510px));
+}
+
+@media (max-width: 1020px) {
+  .hud-bottom.is-reader-open {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.hover-card {
+  width: 100%;
+  border-radius: 14px;
+  padding: 12px 16px;
+}
+
+.hover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: #fff2ce;
+}
+
+.hover-ar {
+  font-family: "Traditional Arabic", "Amiri", serif;
+  font-size: 18px;
+  color: var(--aqua);
+}
+
+.hover-sub {
+  font-size: 12.5px;
+  color: var(--cream);
+  margin-top: 4px;
+  opacity: 0.9;
+}
+
+.hover-meta {
+  font-size: 12px;
+  color: var(--gold);
+  margin-top: 5px;
+}
+
+.hint-pill {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 5px 14px;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* ---- Sağ Kristal Okuma Paneli ---- */
+.reader-drawer {
+  pointer-events: auto;
+  position: absolute;
+  top: 66px;
+  right: 14px;
+  bottom: 14px;
+  width: min(460px, calc(100vw - 28px));
+  background: rgba(6, 34, 56, 0.82);
+  border: 1px solid rgba(140, 238, 255, 0.34);
+  border-radius: 18px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 18px 50px rgba(2, 16, 30, 0.50);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.reader-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid rgba(140, 238, 255, 0.22);
+}
+
+.reader-book {
+  font-size: 12px;
+  color: var(--gold);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.reader-bab-title {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--cream);
+  margin-top: 3px;
+}
+
+.reader-bab-ar {
+  font-family: "Traditional Arabic", "Amiri", serif;
+  font-size: 18px;
+  color: var(--aqua);
+  margin-top: 2px;
+}
+
+.reader-pills {
+  display: flex;
+  gap: 6px;
+  padding: 10px 18px;
+  overflow-x: auto;
+  border-bottom: 1px solid rgba(122, 242, 213, 0.14);
+}
+
+.hadith-pill {
+  border: 1px solid rgba(233, 196, 106, 0.35);
+  background: transparent;
+  color: var(--cream);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.hadith-pill.is-active {
+  background: var(--gold);
+  color: #062842;
+  font-weight: 700;
+}
+
+.reader-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-bottom: 1px solid rgba(140, 238, 255, 0.16);
+}
+
+.badge-gold {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #062842;
+}
+
+.badge-link {
+  font-size: 12px;
+  color: var(--aqua);
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(140, 238, 255, 0.38);
+  background: rgba(140, 238, 255, 0.10);
+}
+
+.badge-link:hover {
+  border-color: var(--aqua);
+  background: rgba(140, 238, 255, 0.20);
+}
+
+.badge-ref {
+  font-size: 12px;
+  color: rgba(205, 236, 246, 0.85);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(140, 238, 255, 0.22);
+  background: rgba(140, 238, 255, 0.06);
+  display: inline-flex;
+  align-items: center;
+  cursor: default;
+}
+
+.mini-btn {
+  font-size: 12px;
+  color: var(--cream);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(233, 196, 106, 0.25);
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.mini-btn:hover {
+  border-color: var(--gold);
+}
+
+.reader-body {
+  padding: 14px 18px 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.reader-section {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.section-label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.sened-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.sened-bead {
+  font-family: "Traditional Arabic", "Amiri", "Segoe UI", serif;
+  font-size: 15px;
+  color: var(--cream);
+  background: rgba(12, 62, 92, 0.72);
+  border: 1px solid rgba(140, 238, 255, 0.32);
+  border-radius: 999px;
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+.sened-bead.is-active {
+  border-color: var(--gold);
+  background: rgba(246, 220, 145, 0.22);
+  color: #fff6d9;
+}
+
+.sened-arrow {
+  color: var(--gold);
+  font-size: 12px;
+}
+
+.narrator-card {
+  margin-top: 6px;
+  padding: 12px 14px;
+  border-radius: 13px;
+  background: rgba(6, 36, 58, 0.84);
+  border: 1px solid rgba(246, 220, 145, 0.36);
+  box-shadow: 0 8px 24px rgba(0, 12, 26, 0.38);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.narrator-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.narrator-tr {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #fff3cf;
+}
+
+.narrator-ar {
+  font-family: "Traditional Arabic", "Amiri", "Segoe UI", serif;
+  font-size: 16.5px;
+  color: var(--aqua);
+  margin-top: 1px;
+}
+
+.narrator-close {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(140, 238, 255, 0.30);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--cream);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.narrator-close:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.narrator-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.narrator-role-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(246, 220, 145, 0.16);
+  border: 1px solid rgba(246, 220, 145, 0.38);
+  color: #ffeaad;
+}
+
+.narrator-stat-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(140, 238, 255, 0.12);
+  border: 1px solid rgba(140, 238, 255, 0.28);
+  color: var(--aqua);
+}
+
+.narrator-context-note {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.narrator-net-row {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--cream);
+}
+
+.narrator-net-row strong {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.narrator-books-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.narrator-book-chip {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(140, 238, 255, 0.30);
+  background: rgba(12, 62, 92, 0.65);
+  color: var(--cream);
+  cursor: pointer;
+}
+
+.narrator-book-chip:hover {
+  border-color: var(--gold);
+  color: #fff6d9;
+}
+
+.dia-link {
+  align-self: flex-start;
+  margin-top: 2px;
+  font-weight: 600;
+  border-color: rgba(246, 220, 145, 0.55);
+  background: rgba(246, 220, 145, 0.14);
+  color: #fff0bf;
+}
+
+.dia-link:hover {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: #062842;
+}
+
+.narrator-loading {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 4px 2px;
+}
+
+.reader-ar-box {
+  font-family: "Traditional Arabic", "Amiri", "Segoe UI", serif;
+  line-height: 2.1;
+  text-align: right;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(4, 24, 42, 0.56);
+  border: 1px solid rgba(140, 238, 255, 0.20);
+  color: #f4fbff;
+}
+
+.reader-tr-box {
+  font-family: Georgia, "Palatino Linotype", serif;
+  line-height: 1.72;
+  color: var(--cream);
+}
+
+.reader-note,
+.reader-tahric {
+  font-size: 12.5px;
+  line-height: 1.55;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(233, 196, 106, 0.08);
+  border: 1px solid rgba(233, 196, 106, 0.22);
+  color: #e6dfd0;
+}
+
+.tekrar-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tekrar-chip {
+  border: 1px solid rgba(233, 196, 106, 0.45);
+  background: rgba(233, 196, 106, 0.14);
+  color: #ffeaad;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tekrar-chip:hover {
+  background: var(--gold);
+  color: #062842;
+}
+
+.reader-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(233, 196, 106, 0.18);
+}
+
+.reader-attribution {
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.78;
+  margin-top: 2px;
+}
+
+.reader-empty {
+  padding: 20px;
+  font-size: 13.5px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---- Arama Modalı ---- */
+.search-backdrop {
+  pointer-events: auto;
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 20, 36, 0.62);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 72px 16px 24px;
+  z-index: 40;
+}
+
+.search-panel {
+  width: min(640px, 100%);
+  max-height: calc(100vh - 110px);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.search-head {
+  display: flex;
+  gap: 8px;
+  padding: 14px;
+  border-bottom: 1px solid rgba(140, 238, 255, 0.24);
+}
+
+.search-head input {
+  flex: 1;
+  background: rgba(4, 24, 42, 0.64);
+  border: 1px solid rgba(140, 238, 255, 0.36);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: var(--cream);
+  font-size: 14px;
+  outline: none;
+}
+
+.search-head input:focus {
+  border-color: var(--gold);
+}
+
+.search-results {
+  overflow-y: auto;
+  padding: 10px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.search-group-title {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 6px 2px 2px;
+}
+
+.search-item {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(140, 238, 255, 0.20);
+  background: rgba(12, 62, 92, 0.56);
+  color: var(--cream);
+  cursor: pointer;
+}
+
+.search-item:hover {
+  border-color: var(--gold);
+  background: rgba(16, 82, 118, 0.80);
+}
+
+.search-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.search-ar {
+  font-family: "Traditional Arabic", "Amiri", serif;
+  font-size: 17px;
+  color: var(--aqua);
+}
+
+.search-h-wrap {
+  font-size: 13px;
+}
+
+.search-snippet {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.45;
+}
+
+.search-empty {
+  padding: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Mobil Uyum */
+@media (max-width: 720px) {
+  .hud-top {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+  }
+  .hud-categories {
+    order: 3;
+    width: 100%;
+  }
+  .breadcrumb {
+    max-width: 58vw;
+  }
+  .reader-drawer {
+    top: auto;
+    height: 70vh;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    width: auto;
+  }
+}

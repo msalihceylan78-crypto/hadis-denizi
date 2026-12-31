@@ -1,0 +1,22 @@
+{
+  "name": "buhari-3d",
+  "description": "Sahîh-i Buhârî — 3D Su Damlaları Hadis Ağı (97 Kitap, 4.049 Bâb, 7.589 Hadis, 3.150 Râvi)",
+  "license": "MIT",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync-data": "node scripts/sync-data.mjs",
+    "dev": "vite --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}

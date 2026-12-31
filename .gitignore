@@ -1,0 +1,26 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+.env.*
+!.env.example
+
+# Günlük dosyaları
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Telif hakları nedeniyle taranmış Dâr İbn Kesîr (2002) PDF kitapları repoya dahil edilmez.
+# Kendi ortamınızda kullanmak için kitap-001.pdf..kitap-097.pdf dosyalarını buraya koyabilirsiniz.
+public/pdf/

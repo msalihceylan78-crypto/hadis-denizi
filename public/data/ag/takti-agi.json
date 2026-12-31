@@ -1,0 +1,4857 @@
+{
+  "totalClusters": 265,
+  "clusters": [
+    {
+      "id": "takti-0001",
+      "leadHadithNumber": 1,
+      "hadithCount": 7,
+      "bookCount": 7,
+      "books": [
+        1,
+        2,
+        49,
+        63,
+        67,
+        83,
+        90
+      ],
+      "members": [
+        1,
+        54,
+        2529,
+        3898,
+        5070,
+        6689,
+        6953
+      ],
+      "previewTr": "Alkame b. Vakkâs el-Leysî'den: O şöyle demiştir: Ömer İbnu'l-Hattâb'ın minberde şöyle dediğini duydum: Allah Resulü (Sallallahu Aleyhi ve Se"
+    },
+    {
+      "id": "takti-0002",
+      "leadHadithNumber": 2,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        1,
+        59
+      ],
+      "members": [
+        2,
+        3215
+      ],
+      "previewTr": "Mu’minlerin annesi Aişe r.anha şöyle demiştir: Haris bin Hişam r.a. Resulullah sallallahu aleyhi ve sellem`den: \"Ya Resullallah, sana vahiy "
+    },
+    {
+      "id": "takti-0003",
+      "leadHadithNumber": 3,
+      "hadithCount": 8,
+      "bookCount": 4,
+      "books": [
+        1,
+        2,
+        23,
+        63
+      ],
+      "members": [
+        3,
+        53,
+        1317,
+        1320,
+        1334,
+        3877,
+        3878,
+        3879
+      ],
+      "previewTr": "Mu’minlerin annesi Aişe r.anha.’dan (dedilerki:) Resulullah sallallahu aleyhi ve sellem`in ilk vahiy başlangıcı uykuda rü`ya-yı saliha (yani"
+    },
+    {
+      "id": "takti-0004",
+      "leadHadithNumber": 8,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        2,
+        65,
+        97
+      ],
+      "members": [
+        8,
+        4515,
+        4634,
+        4637,
+        7403
+      ],
+      "previewTr": "İbn-i Ömer r.a.’den Resulullah sallallahu aleyhi ve sellem buyurdu ki: İslam beş şey üzerine bina olunmuştur: Allah`dan başka ilâh olmadığın"
+    },
+    {
+      "id": "takti-0005",
+      "leadHadithNumber": 16,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        2,
+        78,
+        89
+      ],
+      "members": [
+        16,
+        21,
+        6041,
+        6941
+      ],
+      "previewTr": "Enes r.a. şöyle demiştir: Nebiyy-i Mükerrem sallallahu aleyhi ve sellem buyurdu ki: Kimde üç şey bulunursa halavet-i îmanı tatmış olur. Alla"
+    },
+    {
+      "id": "takti-0006",
+      "leadHadithNumber": 18,
+      "hadithCount": 12,
+      "bookCount": 9,
+      "books": [
+        2,
+        63,
+        64,
+        65,
+        86,
+        87,
+        92,
+        93,
+        97
+      ],
+      "members": [
+        18,
+        3892,
+        3893,
+        3999,
+        4894,
+        6784,
+        6801,
+        6873,
+        7055,
+        7199,
+        7213,
+        7468
+      ],
+      "previewTr": "Ebu İdris Aizullah bin Abdullah'dan rivayet edildiğine göre, Bedir savaşına katılan ve Akabe bey'ati sırasında seçilen temsilcilerden biri o"
+    },
+    {
+      "id": "takti-0007",
+      "leadHadithNumber": 24,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        2,
+        78
+      ],
+      "members": [
+        24,
+        6118
+      ],
+      "previewTr": "Salim b. Abdullah'ın babası (yani İbn-i Ömer den) rivayet ettiğine göre Nebi (Sallallahu aleyhi ve Sellem) Ensardan bir kişinin yanından geç"
+    },
+    {
+      "id": "takti-0008",
+      "leadHadithNumber": 31,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        2,
+        87,
+        92
+      ],
+      "members": [
+        31,
+        6875,
+        7083
+      ],
+      "previewTr": "Ahnef b. Kays'tan rivayet edildiğine göre o şöyle demiştir: Şu adama (Hz. Ali'ye) yardım etme niyeti İle çıktım. Ebu Bekre ile karşılaştım. "
+    },
+    {
+      "id": "takti-0009",
+      "leadHadithNumber": 33,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        2,
+        52,
+        55,
+        78
+      ],
+      "members": [
+        33,
+        2682,
+        2749,
+        6095
+      ],
+      "previewTr": "Ebu Hureyre r.a. şöyle demiştir: Nebiyy-i Muhterem sallallahu aleyhi ve sellem buyurdu ki: \"Münafığın alâmeti üçtür: 1. Konuştuğunda yalan s"
+    },
+    {
+      "id": "takti-0010",
+      "leadHadithNumber": 34,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        2,
+        46,
+        58
+      ],
+      "members": [
+        34,
+        2459,
+        3178
+      ],
+      "previewTr": "Abdullah bin Amr r.a. şöyle demiştir: Nebiyy-i Mükerrem sallallahu aleyhi ve sellem buyurdu ki: \"Dört şey kimde bulunursa o kişi halis münaf"
+    },
+    {
+      "id": "takti-0011",
+      "leadHadithNumber": 36,
+      "hadithCount": 9,
+      "bookCount": 5,
+      "books": [
+        2,
+        56,
+        57,
+        94,
+        97
+      ],
+      "members": [
+        36,
+        2787,
+        2797,
+        2972,
+        3123,
+        7226,
+        7227,
+        7457,
+        7463
+      ],
+      "previewTr": "Ebu Zür'a bin Amr bin Cerîr şöyle demiştir. Ebu Hureyre'nin şöyle dediğini duydum. Nebiyy-i Ekrem sallallahu aleyhi ve sellem buyurdu ki: \"A"
+    },
+    {
+      "id": "takti-0012",
+      "leadHadithNumber": 48,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        2,
+        78,
+        92
+      ],
+      "members": [
+        48,
+        6044,
+        7076
+      ],
+      "previewTr": "Zeyd şöyle demiştir: Ebu Vail'e Mürcie mezhebinde olanlarla savaşma konusundaki görüşünü sordum, şöyle söyledi: Abdullah bana Nebi sallallah"
+    },
+    {
+      "id": "takti-0013",
+      "leadHadithNumber": 65,
+      "hadithCount": 8,
+      "bookCount": 4,
+      "books": [
+        3,
+        56,
+        77,
+        93
+      ],
+      "members": [
+        65,
+        2938,
+        5870,
+        5872,
+        5874,
+        5875,
+        5877,
+        7162
+      ],
+      "previewTr": "Enes İbn Mâlik r.a.'in şöyle dediği rivayet edilmiştir: Nebi (Sallallahu aleyhi ve Sellem) bir mektup yazdırdı (yahut yazdırmak istedi). Ona"
+    },
+    {
+      "id": "takti-0014",
+      "leadHadithNumber": 66,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        3,
+        8
+      ],
+      "members": [
+        66,
+        474
+      ],
+      "previewTr": "Ebu Vâkıd el-Leysî'den rivayet edildiğine göre: Resulullah (sallallahu aleyhi ve sellem) insanlarla birlikte mescitte otururken üç kişi mesc"
+    },
+    {
+      "id": "takti-0015",
+      "leadHadithNumber": 68,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        3,
+        80
+      ],
+      "members": [
+        68,
+        70,
+        6411
+      ],
+      "previewTr": "İbn-i Mes’ud r.a. şöyle dedi: Nebiyy-i Muhterem (sallallahu aleyhi ve sellem) va`z (ve nasîhat) husûsunda bize bıkkınlık gelmesin diye halim"
+    },
+    {
+      "id": "takti-0016",
+      "leadHadithNumber": 71,
+      "hadithCount": 5,
+      "bookCount": 5,
+      "books": [
+        3,
+        57,
+        61,
+        96,
+        97
+      ],
+      "members": [
+        71,
+        3116,
+        3641,
+        7312,
+        7460
+      ],
+      "previewTr": "Muaviye r.a. şöyle demiştir: Nebi Sallallahu Aleyhi ve Sellem’in şöyle dediğini işittim: \"Allah kimin için hayır dilerse onu dinde fakih (an"
+    },
+    {
+      "id": "takti-0017",
+      "leadHadithNumber": 82,
+      "hadithCount": 6,
+      "bookCount": 3,
+      "books": [
+        3,
+        62,
+        91
+      ],
+      "members": [
+        82,
+        3681,
+        7006,
+        7007,
+        7027,
+        7032
+      ],
+      "previewTr": "Abdullah İbn Ömer'in oğlu Hamza'nın rivayet ettiğine göre İbn Ömer şöyle demiştir: Nebi sallallahu aleyhi ve sellem'in şöyle dediğini duydum"
+    },
+    {
+      "id": "takti-0018",
+      "leadHadithNumber": 110,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        3,
+        61,
+        78,
+        91
+      ],
+      "members": [
+        110,
+        3539,
+        6188,
+        6197,
+        6993
+      ],
+      "previewTr": "Ebu Hureyre, Nebi (Sallallahu aleyhi ve Sellem)’in şu hadisini rivayet etmiştir: \"Benim adımı kendinize, veriniz, ancak benim künyemi (bir­b"
+    },
+    {
+      "id": "takti-0019",
+      "leadHadithNumber": 115,
+      "hadithCount": 6,
+      "bookCount": 6,
+      "books": [
+        3,
+        19,
+        61,
+        77,
+        78,
+        92
+      ],
+      "members": [
+        115,
+        1126,
+        3599,
+        5844,
+        6218,
+        7069
+      ],
+      "previewTr": "Hind, Ümmü Seleme'den şunu rivayet etmiştir: Nebi (Sallallahu aleyhi ve Sellem) bir gece uyanarak: \"Sübhanallah! Bu gece ne fitneler indiril"
+    },
+    {
+      "id": "takti-0020",
+      "leadHadithNumber": 122,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        3,
+        10
+      ],
+      "members": [
+        122,
+        792,
+        801,
+        820
+      ],
+      "previewTr": "Said İbn Cübeyr şöyle demiştir: İbn Abbas'a: \"Nevf el-Bekkalî, bilge adamla buluşan Musa'nın İsrailoğullarının peygamberi olan Hz. Musa deği"
+    },
+    {
+      "id": "takti-0021",
+      "leadHadithNumber": 131,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        3,
+        41,
+        57,
+        64
+      ],
+      "members": [
+        131,
+        2334,
+        3125,
+        4235,
+        4236
+      ],
+      "previewTr": "Abdullah İbn Ömer şöyle demiştir: Nebi (Sallallahu aleyhi ve Sellem) şöyle buyurdu: \"Ağaçlardan biri vardır ki yaprağı düşmez, bu Müslümana "
+    },
+    {
+      "id": "takti-0022",
+      "leadHadithNumber": 134,
+      "hadithCount": 11,
+      "bookCount": 5,
+      "books": [
+        3,
+        8,
+        25,
+        28,
+        77
+      ],
+      "members": [
+        134,
+        366,
+        1542,
+        1838,
+        1842,
+        5794,
+        5803,
+        5805,
+        5806,
+        5847,
+        5852
+      ],
+      "previewTr": "İbn Ömer şöyle demiştir: Bir adam Nebi (Sallallahu aleyhi ve Sellem)'e ihramlı kişi ne giyer?\" diye sordu. Nebi s.a.v. şöyle cevap verdi: \"G"
+    },
+    {
+      "id": "takti-0023",
+      "leadHadithNumber": 137,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        4,
+        34
+      ],
+      "members": [
+        137,
+        177,
+        2056
+      ],
+      "previewTr": "Abbâd İbn Temîm'in amcasından rivayet ettiğine göre, namazda kendisine abdesti bozulmuş gibi gelen ancak bir şey bulamayan kişi Resulullah ("
+    },
+    {
+      "id": "takti-0024",
+      "leadHadithNumber": 142,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        4,
+        80
+      ],
+      "members": [
+        142,
+        6322
+      ],
+      "previewTr": "Enes r.a. şöyle demiştir: Nebiyy-i Muhterem sallallahu aleyhi ve sellem, helaya girdiği zaman Allahumme inni auzu bike minel hubsi vel hebai"
+    },
+    {
+      "id": "takti-0025",
+      "leadHadithNumber": 169,
+      "hadithCount": 6,
+      "bookCount": 2,
+      "books": [
+        4,
+        61
+      ],
+      "members": [
+        169,
+        195,
+        200,
+        3573,
+        3574,
+        3575
+      ],
+      "previewTr": "Enes İbn Malik (r.a.) şöyle demiştir: Resulullah (Sallallahu aleyhi ve Sellem)'i bir ikindi vakti girdiğinde gördüm. İnsanlar su arıyorlardı"
+    },
+    {
+      "id": "takti-0026",
+      "leadHadithNumber": 190,
+      "hadithCount": 5,
+      "bookCount": 5,
+      "books": [
+        4,
+        8,
+        61,
+        75,
+        80
+      ],
+      "members": [
+        190,
+        354,
+        3541,
+        5670,
+        6352
+      ],
+      "previewTr": "Ca'd şöyle demiştir: Saib İbn Yezîd'in şöyle dediğini duydum: Teyzem beni Nebi (Sallallahu aleyhi ve Sellem)'e götürerek: \"Ey Allah'ın Re­su"
+    },
+    {
+      "id": "takti-0027",
+      "leadHadithNumber": 194,
+      "hadithCount": 8,
+      "bookCount": 5,
+      "books": [
+        4,
+        65,
+        75,
+        85,
+        96
+      ],
+      "members": [
+        194,
+        4577,
+        5651,
+        5664,
+        5676,
+        6723,
+        6743,
+        7309
+      ],
+      "previewTr": "Muhammed İbnü'l-Münkedir şöyle demiştir: Câbir r.a.'in şöyle dediğini duydum: Ben hasta olduğum sırada, aklım başımda değil iken Nebi (Salla"
+    },
+    {
+      "id": "takti-0028",
+      "leadHadithNumber": 211,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        4,
+        74
+      ],
+      "members": [
+        211,
+        5609
+      ],
+      "previewTr": "İbn Abbas r.a.'den rivayet edildiğine göre, Resûlullah (Sallallahu aleyhi ve Sellem) süt içip ağzını çalkaladıktan sonra şöyle buyurdu: \"Onu"
+    },
+    {
+      "id": "takti-0029",
+      "leadHadithNumber": 216,
+      "hadithCount": 6,
+      "bookCount": 3,
+      "books": [
+        4,
+        23,
+        78
+      ],
+      "members": [
+        216,
+        218,
+        1361,
+        1378,
+        6052,
+        6055
+      ],
+      "previewTr": "İbn Abbas r.a. şöyle demiştir: Nebi (Sallallahu aleyhi ve Sellem) Medine'deki (veya Mekke'deki) bahçelerden birine uğradı. Kabirlerinde azap"
+    },
+    {
+      "id": "takti-0030",
+      "leadHadithNumber": 223,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        4,
+        76
+      ],
+      "members": [
+        223,
+        5693
+      ],
+      "previewTr": "Ümmü Kays binti Mıhsan r.anha'dan rivayet edildiğine göre o henüz yemek yeme çağına gelmemiş olan küçük çocuğunu Resulullah sallallahu aleyh"
+    },
+    {
+      "id": "takti-0031",
+      "leadHadithNumber": 227,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        4,
+        6
+      ],
+      "members": [
+        227,
+        307
+      ],
+      "previewTr": "Esma' r.anha şöyle demiştir: Bir kadın Nebi (Sallallahu aleyhi ve Sellem)'e gelerek: \"Bizden birisinin elbisesi üzerine âdet kanı bulaşırsa "
+    },
+    {
+      "id": "takti-0032",
+      "leadHadithNumber": 228,
+      "hadithCount": 5,
+      "bookCount": 2,
+      "books": [
+        4,
+        6
+      ],
+      "members": [
+        228,
+        306,
+        320,
+        325,
+        331
+      ],
+      "previewTr": "Hişâm İbn Urve babasından o da Âişe r.anha'dan şunu rivayet etmişlerdir: Fâtıma binti Ebî Hubeyş Nebi (Sallallahu aleyhi ve Sellem)'e gelere"
+    },
+    {
+      "id": "takti-0033",
+      "leadHadithNumber": 233,
+      "hadithCount": 13,
+      "bookCount": 9,
+      "books": [
+        4,
+        24,
+        56,
+        64,
+        65,
+        76,
+        85,
+        86,
+        87
+      ],
+      "members": [
+        233,
+        1501,
+        3018,
+        4192,
+        4193,
+        4610,
+        5685,
+        5686,
+        6727,
+        6802,
+        6803,
+        6805,
+        6899
+      ],
+      "previewTr": "Enes r.a. şöyle demiştir: Ukl (veya Ureyne) kabilelerinden bazı kimseler Medine'ye geldiler. Medine'nin (havası onlara iyi gelmediğinden) ka"
+    },
+    {
+      "id": "takti-0034",
+      "leadHadithNumber": 243,
+      "hadithCount": 7,
+      "bookCount": 5,
+      "books": [
+        4,
+        56,
+        64,
+        67,
+        76
+      ],
+      "members": [
+        243,
+        2903,
+        2911,
+        3037,
+        4075,
+        5248,
+        5722
+      ],
+      "previewTr": "Ebû Hazim, Sehl İbn Sa'd es-Sâidî'nin, İnsanlar kendisine Nebi (Sallallahu aleyhi ve Sellem)'in yarasının ne ile tedavi edildiğini sorduklar"
+    },
+    {
+      "id": "takti-0035",
+      "leadHadithNumber": 275,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        5,
+        10
+      ],
+      "members": [
+        275,
+        639,
+        640
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den şöyle nakledilmiştir: \"Namaz için kamet getirildi, ayağa kalkılarak saflar düzeltildi. Sonra Nebi (Sallallahu aleyhi ve"
+    },
+    {
+      "id": "takti-0036",
+      "leadHadithNumber": 287,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        5
+      ],
+      "members": [
+        287,
+        289,
+        290
+      ],
+      "previewTr": "İbn Ömer r.a.'den şöyle nakledilmiştir: \"Ömer b. el-Hattab r.a., Nebi (Sallallahu aleyhi ve Sellem)'e Biz'den biri cünüp olduğu zaman uyuyab"
+    },
+    {
+      "id": "takti-0037",
+      "leadHadithNumber": 294,
+      "hadithCount": 7,
+      "bookCount": 2,
+      "books": [
+        6,
+        15
+      ],
+      "members": [
+        294,
+        305,
+        316,
+        317,
+        319,
+        328,
+        1016
+      ],
+      "previewTr": "el-Kâsım'dan Âişe r.anha'nın şöyle dediğini işittiği nakledilmiştir: \"Hacca gitmek üzere niyet ederek yola koyulduk. Serife geldiğimiz zaman"
+    },
+    {
+      "id": "takti-0038",
+      "leadHadithNumber": 304,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        6,
+        24,
+        30,
+        52
+      ],
+      "members": [
+        304,
+        1462,
+        1951,
+        2658
+      ],
+      "previewTr": "Ebu Saîd el-Hudrî r.a.'den şöyle nakledilmiştir: \"Nebi (Sallallahu Aleyhi ve Sellem) kurban veya ramazan bayramı namazını kıldırmak üzere na"
+    },
+    {
+      "id": "takti-0039",
+      "leadHadithNumber": 335,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        7,
+        8
+      ],
+      "members": [
+        335,
+        438
+      ],
+      "previewTr": "Câbir İbn Abdullah (r.a.)'dan Rasulullah (Sallallahu Aleyhi ve Sellem)’in şöyle dediği nakledilmiştir: \"Benden önce hiç kimseye verilmeyen ş"
+    },
+    {
+      "id": "takti-0040",
+      "leadHadithNumber": 371,
+      "hadithCount": 7,
+      "bookCount": 5,
+      "books": [
+        8,
+        10,
+        12,
+        34,
+        56
+      ],
+      "members": [
+        371,
+        610,
+        947,
+        2228,
+        2235,
+        2889,
+        2893
+      ],
+      "previewTr": "Enes b. Malik'ten şöyle nakledilmiştir: \"Nebi (Sallallahu aleyhi ve Sellem) Hayber'e sefer düzenledi. Orada gece karanlığının sonlarına doğr"
+    },
+    {
+      "id": "takti-0041",
+      "leadHadithNumber": 395,
+      "hadithCount": 7,
+      "bookCount": 3,
+      "books": [
+        8,
+        25,
+        26
+      ],
+      "members": [
+        395,
+        396,
+        1623,
+        1627,
+        1645,
+        1647,
+        1793
+      ],
+      "previewTr": "Amr İbn Dînâr'dan şöyle nakledilmiştir: \"İbn Ömer'e, umre için Ka'be'yi tavaf edip Safa ile Merve arasında sa'y yapmayan bir kimsenin hanımı"
+    },
+    {
+      "id": "takti-0042",
+      "leadHadithNumber": 423,
+      "hadithCount": 10,
+      "bookCount": 6,
+      "books": [
+        8,
+        65,
+        68,
+        86,
+        93,
+        96
+      ],
+      "members": [
+        423,
+        4745,
+        4746,
+        5259,
+        5308,
+        5309,
+        6854,
+        7165,
+        7166,
+        7304
+      ],
+      "previewTr": "Sehl İbn Sa'd'dan şöyle nakledilmiştir: \"Biri Nebi Sallallahu Aleyhi ve Sellem'e Ey Allah'ın elçisi! Adam, karısının yanında başka bir erkeğ"
+    },
+    {
+      "id": "takti-0043",
+      "leadHadithNumber": 432,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        8,
+        19
+      ],
+      "members": [
+        432,
+        1187
+      ],
+      "previewTr": "İbn Ömer Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Bazı namazlarınızı evinizde kılın! Evlerinizi kabirlere çevirm"
+    },
+    {
+      "id": "takti-0044",
+      "leadHadithNumber": 435,
+      "hadithCount": 8,
+      "bookCount": 5,
+      "books": [
+        8,
+        23,
+        60,
+        64,
+        77
+      ],
+      "members": [
+        435,
+        436,
+        1330,
+        1390,
+        3453,
+        4441,
+        4443,
+        5815
+      ],
+      "previewTr": "Ubeydullah İbn Abdullah İbn Utbe Hz. Aişe ile İbn Abbas'ın şöyle dediğini nakletmiştir: \"Resulullah (Sallallahu Aleyhi ve Sellem) son rahats"
+    },
+    {
+      "id": "takti-0045",
+      "leadHadithNumber": 440,
+      "hadithCount": 7,
+      "bookCount": 4,
+      "books": [
+        8,
+        19,
+        62,
+        91
+      ],
+      "members": [
+        440,
+        1121,
+        1156,
+        3738,
+        3740,
+        7015,
+        7028
+      ],
+      "previewTr": "Abdullah'tan nakledildiğine göre o, ailesi yokken bekar olduğu gençlik yıllarında Mescid-i Nebevî'de uyurmuş."
+    },
+    {
+      "id": "takti-0046",
+      "leadHadithNumber": 449,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        8,
+        11,
+        34,
+        61
+      ],
+      "members": [
+        449,
+        918,
+        2095,
+        3584,
+        3585
+      ],
+      "previewTr": "Cabir'den şöyle nakledildi; \"Kadının biri 'Ey Allah'ın elçisi sizin mescitte üzerine oturacağınız bir şey yaptırayım mı? Zira benim marangoz"
+    },
+    {
+      "id": "takti-0047",
+      "leadHadithNumber": 458,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        8,
+        23
+      ],
+      "members": [
+        458,
+        460,
+        1337
+      ],
+      "previewTr": "Ebu Hureyre (r.a.)'den şöyle nakledilmiştir: \"Zenci bir adam veya zenci bir kadın, Mescid-i Nebevî'yi süpürürdü. Derken vefat etti. Bir gün "
+    },
+    {
+      "id": "takti-0048",
+      "leadHadithNumber": 466,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        8,
+        62,
+        63
+      ],
+      "members": [
+        466,
+        3654,
+        3904
+      ],
+      "previewTr": "Ebu Saîd el-Hudrî (r.a.)'den şöyle nakledilmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem hutbeye çıkıp şöyle buyurdu: 'Allah Teâlâ bir kul"
+    },
+    {
+      "id": "takti-0049",
+      "leadHadithNumber": 472,
+      "hadithCount": 6,
+      "bookCount": 3,
+      "books": [
+        8,
+        14,
+        19
+      ],
+      "members": [
+        472,
+        473,
+        990,
+        993,
+        995,
+        1137
+      ],
+      "previewTr": "İbn Ömer (r.a.)'den şöyle nakledilmiştir: \"Nebi Sallallahu Aleyhi ve Sellem minberde iken adamın biri ona, 'Gece namazı hakkında ne buyuruyo"
+    },
+    {
+      "id": "takti-0050",
+      "leadHadithNumber": 475,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        8,
+        77,
+        79
+      ],
+      "members": [
+        475,
+        5969,
+        6287
+      ],
+      "previewTr": "Abbâd İbn Temîm amcasının Nebi Sallallahu Aleyhi ve Sellem'i mesciddeyken, bir ayağını öbürünün üstüne atarak sırt üstü uyuduğunu gördüğünü "
+    },
+    {
+      "id": "takti-0051",
+      "leadHadithNumber": 483,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        8,
+        25,
+        41,
+        96
+      ],
+      "members": [
+        483,
+        1535,
+        2336,
+        7345
+      ],
+      "previewTr": "Musa İbn Ukbe şöyle demiştir: \"Salim İbn Abdullah'ın yol üzerinde yer arayıp, sonra aradığını bulduğu yerde namaz kıldığını gördüm. Babasını"
+    },
+    {
+      "id": "takti-0052",
+      "leadHadithNumber": 509,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        8,
+        59
+      ],
+      "members": [
+        509,
+        3274
+      ],
+      "previewTr": "Ebu Salih es-Semmân'dan şöyle nakledilmiştir: \"Ebu Saîd el-Hudrî'yi Cum'a günü cemaatle arasına bir sütre koyarak namaz kılarken gördüm. Ebu"
+    },
+    {
+      "id": "takti-0053",
+      "leadHadithNumber": 526,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        9,
+        65
+      ],
+      "members": [
+        526,
+        4687
+      ],
+      "previewTr": "İbn Mes'ud'dan şöyle nakledilmiştir: \"Adam'ın biri, bir kadın'ı öpmüş. Sonra Rasulullah Sallallahu Aleyhi ve Sellem'e gelip bunu haber vermi"
+    },
+    {
+      "id": "takti-0054",
+      "leadHadithNumber": 554,
+      "hadithCount": 6,
+      "bookCount": 3,
+      "books": [
+        9,
+        65,
+        97
+      ],
+      "members": [
+        554,
+        573,
+        4851,
+        7434,
+        7435,
+        7436
+      ],
+      "previewTr": "Cerîr (r.a.)'den şöyle nakledilmiştir: \"Nebi Sallallahu Aleyhi ve Sellem ile birlikteydik. Bir gece ay'a (dolunaya) baktı ve şöyle buyurdu: "
+    },
+    {
+      "id": "takti-0055",
+      "leadHadithNumber": 556,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        9
+      ],
+      "members": [
+        556,
+        579,
+        580
+      ],
+      "previewTr": "Ebu Hureyre (r.a.), Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Siz'den biri, güneş batmadan önce ikindi namazının "
+    },
+    {
+      "id": "takti-0056",
+      "leadHadithNumber": 557,
+      "hadithCount": 7,
+      "bookCount": 5,
+      "books": [
+        9,
+        37,
+        60,
+        66,
+        97
+      ],
+      "members": [
+        557,
+        2268,
+        2269,
+        3459,
+        5021,
+        7467,
+        7533
+      ],
+      "previewTr": "Salim bin Abdullah, babasının kendisine Nebi Sallallahu Aleyhi ve Sellem'in Şöyle buyurduğunu naklettiğini bildirmiştir: \"Önceki ümmetlere n"
+    },
+    {
+      "id": "takti-0057",
+      "leadHadithNumber": 581,
+      "hadithCount": 10,
+      "bookCount": 5,
+      "books": [
+        9,
+        20,
+        25,
+        59,
+        96
+      ],
+      "members": [
+        581,
+        585,
+        589,
+        1191,
+        1192,
+        1193,
+        1194,
+        1629,
+        3273,
+        7326
+      ],
+      "previewTr": "İbni Abbas (r.a.)'ın şöyle dediği nakledilmiştir: \"Bence aralarında, Müslümanların rızasını en fazla kazanan Ömer (r.a.)'in de bulunduğu, (a"
+    },
+    {
+      "id": "takti-0058",
+      "leadHadithNumber": 608,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        10,
+        21,
+        22,
+        59
+      ],
+      "members": [
+        608,
+        1222,
+        1223,
+        1231,
+        3285
+      ],
+      "previewTr": "Ebu Hureyre (r.a.) Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: ''Ezan okunduğu zaman şeytan arkasını dönüp ezanı işi"
+    },
+    {
+      "id": "takti-0059",
+      "leadHadithNumber": 617,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        10,
+        52,
+        95
+      ],
+      "members": [
+        617,
+        620,
+        623,
+        2656,
+        7248
+      ],
+      "previewTr": "Salim İbn Abdullah babası kanalıyla Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Genellikle Bilal, geceleyin ezan ok"
+    },
+    {
+      "id": "takti-0060",
+      "leadHadithNumber": 624,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        624,
+        627
+      ],
+      "previewTr": "Abdullah bin Muğaffel el-Müzenî (r.a.) Nebi Sallallahu Aleyhi ve Sellem'in üç defa tekrarlayarak şöyle buyurduğunu nakletmiştir: \"Ezan ile k"
+    },
+    {
+      "id": "takti-0061",
+      "leadHadithNumber": 655,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        10,
+        29
+      ],
+      "members": [
+        655,
+        656,
+        1887
+      ],
+      "previewTr": "Enes (r.a.) Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: Ey Seleme oğulları Cemaatle namaza gelirken adımlarınızı hes"
+    },
+    {
+      "id": "takti-0062",
+      "leadHadithNumber": 669,
+      "hadithCount": 7,
+      "bookCount": 3,
+      "books": [
+        10,
+        32,
+        33
+      ],
+      "members": [
+        669,
+        813,
+        836,
+        2016,
+        2018,
+        2027,
+        2036
+      ],
+      "previewTr": "Ebu Seleme, Ebu Saîd el-Hudrî'ye Resûlullah Sallallahu Aleyhi ve Sellem'in mescidde yağmur dolayısıyla meydana gelen çamurda secde ettiği ve"
+    },
+    {
+      "id": "takti-0063",
+      "leadHadithNumber": 673,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        673,
+        674
+      ],
+      "previewTr": "Nâfi'in Abdullah İbn Ömer (r.a.)'den naklettiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Siz'den birinin akşam yeme"
+    },
+    {
+      "id": "takti-0064",
+      "leadHadithNumber": 676,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        10,
+        69,
+        78
+      ],
+      "members": [
+        676,
+        5363,
+        6039
+      ],
+      "previewTr": "el-Esved şöyle anlatır: Aişe (r.anha)'ya Resûlullah Sallallahu Aleyhi ve Sellem'in evinde ne işle meşgul olduğunu sordum. O da şu cevabı ver"
+    },
+    {
+      "id": "takti-0065",
+      "leadHadithNumber": 678,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        10,
+        60
+      ],
+      "members": [
+        678,
+        3385
+      ],
+      "previewTr": "Ebu Musa el-Eş'arî (r.a.) şöyle demiştir: \"Resulullah Sallallahu Aleyhi ve Sellem hastalanmıştı. Hastalığı ilerleyip ızdırabı artınca 'Ebu B"
+    },
+    {
+      "id": "takti-0066",
+      "leadHadithNumber": 680,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        10,
+        21
+      ],
+      "members": [
+        680,
+        681,
+        754,
+        1205
+      ],
+      "previewTr": "Uzun yıllar Resulullah Sallallahu Aleyhi ve Sellem'in hizmetinde bulunan sahabenin önde gelenlerinden Enes İbn Mâlik (r.a.)'in şöyle dediği "
+    },
+    {
+      "id": "takti-0067",
+      "leadHadithNumber": 684,
+      "hadithCount": 7,
+      "bookCount": 4,
+      "books": [
+        10,
+        21,
+        22,
+        53
+      ],
+      "members": [
+        684,
+        1201,
+        1204,
+        1218,
+        1234,
+        2690,
+        2693
+      ],
+      "previewTr": "Sehl İbn Sa'd es-Sâidî'den nakledilmiştir: \"Bir gün Resulullah Sallallahu Aleyhi ve Sellem Amr İbn Avf oğullarını barıştırmak, aralarını bul"
+    },
+    {
+      "id": "takti-0068",
+      "leadHadithNumber": 688,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        10,
+        18,
+        22
+      ],
+      "members": [
+        688,
+        1112,
+        1236
+      ],
+      "previewTr": "Mu'minlerin annesi Aişe (r.anha)'nın şöyle dediği nakledilmiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem hasta olduğu günlerden birinde evi"
+    },
+    {
+      "id": "takti-0069",
+      "leadHadithNumber": 693,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        693,
+        696
+      ],
+      "previewTr": "Enes İbn Malik (r.a.) Resulullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmîştir: Sizin başınıza geçirilen ve kendisine görev "
+    },
+    {
+      "id": "takti-0070",
+      "leadHadithNumber": 700,
+      "hadithCount": 4,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        700,
+        701,
+        705,
+        711
+      ],
+      "previewTr": "Cabir İbn Abdullah (r.a.)'ın şöyle dediği nakledilmiştir: \"Muaz İbn Cebel (r.a.), Resulullah Sallallahu Aleyhi ve Sellem ile birlikte namaz "
+    },
+    {
+      "id": "takti-0071",
+      "leadHadithNumber": 731,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        10,
+        78
+      ],
+      "members": [
+        731,
+        6113
+      ],
+      "previewTr": "Büsr İbn Saîd, Zeyd İbn Sabit (r.a.)'in şöyle dediğini nakletmiştir: \"Resulullah (Sallallahu Aleyhi ve Sellem) kendisine Ramazan'da bir oda "
+    },
+    {
+      "id": "takti-0072",
+      "leadHadithNumber": 735,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        735,
+        736,
+        738
+      ],
+      "previewTr": "Salim bin Abdullah babası (İbni Ömer r.a.) nın şöyle dediğini nakletmiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem namaz'a başladığı zaman "
+    },
+    {
+      "id": "takti-0073",
+      "leadHadithNumber": 746,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        746,
+        760,
+        761
+      ],
+      "previewTr": "Ebu Ma'mer şöyle demiştir: \"Habbâb'a, 'Resulullah Sallallahu Aleyhi ve Sellem öğle ve ikindi namazlarında (Kur'an) okur muydu?' diye sorduğu"
+    },
+    {
+      "id": "takti-0074",
+      "leadHadithNumber": 755,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        755,
+        758,
+        770
+      ],
+      "previewTr": "Cabir İbn Semure (radiyallahu anh) şöyle demiştir: \"Kufeliler Sa'd İbn Ebi Vakkâs'ı Ömer (r.a.)'e şikayet ettiler. - Ömer (r.a.) de onu göre"
+    },
+    {
+      "id": "takti-0075",
+      "leadHadithNumber": 757,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        10,
+        79,
+        83
+      ],
+      "members": [
+        757,
+        793,
+        6251,
+        6252,
+        6667
+      ],
+      "previewTr": "Ebu Hureyre (r.a.)'in şöyle dediği nakledilmiştir: \"Birgün Resulullah Sallallahu Aleyhi ve Sellem mescide girip oturdu. Onun ardından birisi"
+    },
+    {
+      "id": "takti-0076",
+      "leadHadithNumber": 765,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        10,
+        56,
+        64
+      ],
+      "members": [
+        765,
+        3050,
+        4023
+      ],
+      "previewTr": "Muhammed İbn Cübeyr İbn Mut'im babasının şöyle dediğini naklettir: \"Resûlullah Sallallahu Aleyhi ve Sellem'İn akşam namazında Tur sûresini o"
+    },
+    {
+      "id": "takti-0077",
+      "leadHadithNumber": 766,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        10,
+        17
+      ],
+      "members": [
+        766,
+        768,
+        1074,
+        1078
+      ],
+      "previewTr": "Ebu Râfi'in şöyle dediği nakledilmiştir: \"Ebu Hureyre (r.a.)'in arkasında bir gün yatsı namazını kılmıştım. Namazda İnşikâk sûresini okuyup "
+    },
+    {
+      "id": "takti-0078",
+      "leadHadithNumber": 767,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        10,
+        65,
+        97
+      ],
+      "members": [
+        767,
+        769,
+        4952,
+        7546
+      ],
+      "previewTr": "Adiyy, Berâ İbn Âzib (r.a.)'in şöyle dediğini nakletmiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem bir yolculuğa çıkmıştı. Yolcu iken kıldı"
+    },
+    {
+      "id": "takti-0079",
+      "leadHadithNumber": 775,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        10,
+        66
+      ],
+      "members": [
+        775,
+        4996
+      ],
+      "previewTr": "Ebu Vail şöyle demiştir: \"Bir adam Abdullah İbn Mes'ud'a gelip 'Bu gece ben mufassal surelerin tamamını bir rekatta okudum' demişti. Bunun ü"
+    },
+    {
+      "id": "takti-0080",
+      "leadHadithNumber": 796,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        10,
+        59
+      ],
+      "members": [
+        796,
+        3228
+      ],
+      "previewTr": "Ebu Hureyre (r.a.) Resulullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nak-letmiştir: \"İmam (Semi'allahu limen hamideh) dediği zaman"
+    },
+    {
+      "id": "takti-0081",
+      "leadHadithNumber": 797,
+      "hadithCount": 9,
+      "bookCount": 7,
+      "books": [
+        10,
+        15,
+        56,
+        59,
+        65,
+        78,
+        80
+      ],
+      "members": [
+        797,
+        804,
+        1006,
+        2932,
+        3281,
+        4560,
+        4598,
+        6200,
+        6393
+      ],
+      "previewTr": "Ebu Seleme'den nakledilmiştir: Ebu Hureyre (r.a.): \"Ben sizlere Resûlullah Sallallahu Aleyhi ve Sellem'in kıldırdığı namazların tıpkısını gö"
+    },
+    {
+      "id": "takti-0082",
+      "leadHadithNumber": 829,
+      "hadithCount": 5,
+      "bookCount": 2,
+      "books": [
+        10,
+        22
+      ],
+      "members": [
+        829,
+        830,
+        1224,
+        1225,
+        1230
+      ],
+      "previewTr": "Abdullah İbn Buhayne. şöyle demiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem bir gün bize öğle namazı kıldırıyordu. Fakat ilk İki rekatı kı"
+    },
+    {
+      "id": "takti-0083",
+      "leadHadithNumber": 832,
+      "hadithCount": 7,
+      "bookCount": 3,
+      "books": [
+        10,
+        43,
+        80
+      ],
+      "members": [
+        832,
+        833,
+        2397,
+        6368,
+        6375,
+        6376,
+        6377
+      ],
+      "previewTr": "Urve İbnü'z-Zübeyr Aişe (r.anha)'nın kendisine şunu haber verdiğini nakletmİştir: \"Resûlullah Sallallahu Aleyhi ve Sellem namaz'da iken şöyl"
+    },
+    {
+      "id": "takti-0084",
+      "leadHadithNumber": 834,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        10,
+        80,
+        97
+      ],
+      "members": [
+        834,
+        6326,
+        7388
+      ],
+      "previewTr": "Abdullah İbn Amr (r.a.)'ın naklettiğine göre; \"Ebu Bekir es-Sıddîk (Radiyallahu and) Resûlullah Sallallahu Aleyhi ve Sellem'e gelerek: 'Ey A"
+    },
+    {
+      "id": "takti-0085",
+      "leadHadithNumber": 837,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        10
+      ],
+      "members": [
+        837,
+        849
+      ],
+      "previewTr": "Hind Bintü'l-Hâris Ümmü Seleme (r.anha)'nın şöyle dediğini nakletmiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem namaz'dan çıkmak İçin selâm"
+    },
+    {
+      "id": "takti-0086",
+      "leadHadithNumber": 844,
+      "hadithCount": 7,
+      "bookCount": 7,
+      "books": [
+        10,
+        24,
+        43,
+        78,
+        80,
+        81,
+        82
+      ],
+      "members": [
+        844,
+        1477,
+        2408,
+        5975,
+        6330,
+        6473,
+        6615
+      ],
+      "previewTr": "Muğire İbn Şu'be (r.a.)'in kâtibi Verrâd şöyle demiştir: \"Bir defasında Muğîre ibn Şu'be Muaviye'ye gönderilmek üzere bana yazdırdığı bir me"
+    },
+    {
+      "id": "takti-0087",
+      "leadHadithNumber": 845,
+      "hadithCount": 9,
+      "bookCount": 9,
+      "books": [
+        10,
+        19,
+        23,
+        34,
+        56,
+        59,
+        60,
+        65,
+        78
+      ],
+      "members": [
+        845,
+        1142,
+        1386,
+        2085,
+        2791,
+        3236,
+        3354,
+        4674,
+        6096
+      ],
+      "previewTr": "Semure İbn Cündeb (Radiyallahu Anh) şöyle demiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem namaz'ı kıldığı zaman yüzünü bize döndürürdü."
+    },
+    {
+      "id": "takti-0088",
+      "leadHadithNumber": 846,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        10,
+        15,
+        64,
+        97
+      ],
+      "members": [
+        846,
+        1038,
+        4147,
+        7503
+      ],
+      "previewTr": "Zeyd İbn Halid el-Cüheni (r.a.)'in şöyle dediği nakledilmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem bize Hudeybiye'de geceleyin yağan ya"
+    },
+    {
+      "id": "takti-0089",
+      "leadHadithNumber": 851,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        10,
+        21,
+        24
+      ],
+      "members": [
+        851,
+        1221,
+        1430
+      ],
+      "previewTr": "Ukbe İbnü'I-Hâris (r.a.) şöyle demiştir: \"Bir defasında Medine'de iken Resûlullah Sallallahu Aleyhi ve Sellem'in arkasında ikindi namazı kıl"
+    },
+    {
+      "id": "takti-0090",
+      "leadHadithNumber": 853,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        10,
+        64,
+        72
+      ],
+      "members": [
+        853,
+        4215,
+        4217,
+        4218,
+        5521
+      ],
+      "previewTr": "Abdullah İbn Ömer şöyle demiştir: \"Resulullah sallallahu aleyhi ve sellem Hayber savaşında iken sarımsak bitkisini işaret ederek şöyle buyur"
+    },
+    {
+      "id": "takti-0091",
+      "leadHadithNumber": 854,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        10,
+        70
+      ],
+      "members": [
+        854,
+        855,
+        5452
+      ],
+      "previewTr": "İbn Cüreyc, Ata İbn Ebu Rabah'tan Cabir İbn Abdullah'ın şöyle dediğini nakletmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem sarımsak bitkis"
+    },
+    {
+      "id": "takti-0092",
+      "leadHadithNumber": 857,
+      "hadithCount": 6,
+      "bookCount": 2,
+      "books": [
+        10,
+        23
+      ],
+      "members": [
+        857,
+        1247,
+        1319,
+        1321,
+        1322,
+        1326
+      ],
+      "previewTr": "Süleyman eş-Şeybânî Şa'bî'nin şöyle dediğini nakletmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem ile birlikte terk edilmiş ve bir kenarda "
+    },
+    {
+      "id": "takti-0093",
+      "leadHadithNumber": 858,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        10,
+        11
+      ],
+      "members": [
+        858,
+        879,
+        880,
+        895
+      ],
+      "previewTr": "Ebu Saîd el-Hudrî (r.a.) Resulullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Cum'a günü boy abdesti (ğusüi) almak, ih"
+    },
+    {
+      "id": "takti-0094",
+      "leadHadithNumber": 865,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        10,
+        11
+      ],
+      "members": [
+        865,
+        873,
+        899,
+        900
+      ],
+      "previewTr": "Abdullah İbn Ömer (r.a.) Resûlullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Kadınlarınız geceleyin namaza gitmek içi"
+    },
+    {
+      "id": "takti-0095",
+      "leadHadithNumber": 877,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        11
+      ],
+      "members": [
+        877,
+        894
+      ],
+      "previewTr": "Abdullah İbn Ömer (Radiyallahu Anh) Resulullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: İçinizden kim Cum'a namazına g"
+    },
+    {
+      "id": "takti-0096",
+      "leadHadithNumber": 886,
+      "hadithCount": 9,
+      "bookCount": 7,
+      "books": [
+        11,
+        13,
+        34,
+        51,
+        56,
+        77,
+        78
+      ],
+      "members": [
+        886,
+        948,
+        2104,
+        2612,
+        2619,
+        3054,
+        5841,
+        5981,
+        6081
+      ],
+      "previewTr": "Abdullah İbn Ömer (Radiyallahu Anh)'den nakledilmiştir: \"Bir gün Ömer (Radiyallahu Anh) mescid'in kapısında (Utârid İbn Hâcib tarafından) sa"
+    },
+    {
+      "id": "takti-0097",
+      "leadHadithNumber": 890,
+      "hadithCount": 9,
+      "bookCount": 6,
+      "books": [
+        11,
+        23,
+        57,
+        62,
+        64,
+        67
+      ],
+      "members": [
+        890,
+        1389,
+        3100,
+        3774,
+        4438,
+        4449,
+        4450,
+        4451,
+        5217
+      ],
+      "previewTr": "Aişe (Radiyallahu Anha)'dan rivayet edilmiştir: \"Resûl-i Ekrem Sallallahu Aleyhi ve Sellem hasta iken Abdurrahmân İbn Ebi Bekir zi­arete gel"
+    },
+    {
+      "id": "takti-0098",
+      "leadHadithNumber": 893,
+      "hadithCount": 7,
+      "bookCount": 5,
+      "books": [
+        11,
+        43,
+        49,
+        55,
+        67
+      ],
+      "members": [
+        893,
+        2409,
+        2554,
+        2558,
+        2751,
+        5188,
+        5200
+      ],
+      "previewTr": "İbn Ömer (r.a.)'den nakledilmiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem Hepiniz çobansınız, buyurdu.\" Leys İbn Sa'd şöyle bir ek bilgi v"
+    },
+    {
+      "id": "takti-0099",
+      "leadHadithNumber": 911,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        11,
+        79
+      ],
+      "members": [
+        911,
+        6269,
+        6270
+      ],
+      "previewTr": "İbn Ömer (r.a.)'in şöyle dediği nakledilmiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem bir kimsenin kardeşini kaldırarak onun yerine oturma"
+    },
+    {
+      "id": "takti-0100",
+      "leadHadithNumber": 920,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        11
+      ],
+      "members": [
+        920,
+        928
+      ],
+      "previewTr": "İbn Ömer'in şöyle dediği nakledilmiştir: \"Sizin tıpkı bugün yaptığınız gibi Resulullah Sallallahu Aleyhi ve Sellem ayakta olduğu halde hutbe"
+    },
+    {
+      "id": "takti-0101",
+      "leadHadithNumber": 921,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        11,
+        24,
+        56
+      ],
+      "members": [
+        921,
+        1465,
+        2842
+      ],
+      "previewTr": "Ebu Saîd el-Hudrî (r.a.)'in şöyle dediği nakledilmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem bir gün minber'in üzerine oturdu ve biz de "
+    },
+    {
+      "id": "takti-0102",
+      "leadHadithNumber": 923,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        11,
+        57
+      ],
+      "members": [
+        923,
+        3145
+      ],
+      "previewTr": "Amr İbn Tağlib (r.a.)'den nakledilmiştir: \"Bir defasında Resûlullah (Sallallahu Aleyhi ve Sellem)'e Bahreyn'den bir miktar mal getirilmişti."
+    },
+    {
+      "id": "takti-0103",
+      "leadHadithNumber": 925,
+      "hadithCount": 6,
+      "bookCount": 6,
+      "books": [
+        11,
+        24,
+        51,
+        83,
+        90,
+        93
+      ],
+      "members": [
+        925,
+        1500,
+        2597,
+        6636,
+        6979,
+        7174
+      ],
+      "previewTr": "Urve, Ebû Humeyd es-Sâidî'nin kendisine şu bilgiyi haber verdiğini söylemiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem Öğleden sonra bir na"
+    },
+    {
+      "id": "takti-0104",
+      "leadHadithNumber": 926,
+      "hadithCount": 6,
+      "bookCount": 4,
+      "books": [
+        11,
+        57,
+        62,
+        67
+      ],
+      "members": [
+        926,
+        3110,
+        3714,
+        3729,
+        3767,
+        5230
+      ],
+      "previewTr": "Misver İbn Mahreme şöyle demiştir: \"Resûl-i Ekrem Sallallahu Aleyhi ve Sellem ayağa kalkmıştı ve ben onun şehadet getirdikten sonra: \" Emma "
+    },
+    {
+      "id": "takti-0105",
+      "leadHadithNumber": 927,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        11,
+        61
+      ],
+      "members": [
+        927,
+        3627
+      ],
+      "previewTr": "İbn Abbas (r.a.) şöyle demiştir: \"Nebi Sallallahu Aleyhi ve Sellem bir gün minbere çıkmıştı. Onu minberde gördüğümüz son gün de o gün olmuşt"
+    },
+    {
+      "id": "takti-0106",
+      "leadHadithNumber": 930,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        11,
+        19
+      ],
+      "members": [
+        930,
+        931,
+        1166
+      ],
+      "previewTr": "Cabir bin Abdullah r.a. dediki: Nebi Sallallahu Aleyhi ve Sellem cum`a günü hutbe îrad buyururken biri mescide geldi: (Resûlullâh sallallahu"
+    },
+    {
+      "id": "takti-0107",
+      "leadHadithNumber": 932,
+      "hadithCount": 10,
+      "bookCount": 5,
+      "books": [
+        11,
+        15,
+        61,
+        78,
+        80
+      ],
+      "members": [
+        932,
+        933,
+        1013,
+        1019,
+        1021,
+        1029,
+        1030,
+        3582,
+        6093,
+        6342
+      ],
+      "previewTr": "Enes İbn Mâlik (r.a.) şöyle dedi: \"Resûlullah Sallallahu Aleyhi ve Sellem bîr Cum'a günü hutbe okurken bir adam kalkıp şunları söyledi: \"Ey "
+    },
+    {
+      "id": "takti-0108",
+      "leadHadithNumber": 935,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        11,
+        68
+      ],
+      "members": [
+        935,
+        5294
+      ],
+      "previewTr": "Ebu Hureyre (r.a.) Resulullah Sallallahu Aleyhi ve Sellem'in Cum'a gününü kasdederek şöyle buyurduğunu nakletmiştir: \"İşte bu günde kısacık "
+    },
+    {
+      "id": "takti-0109",
+      "leadHadithNumber": 937,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        11,
+        19
+      ],
+      "members": [
+        937,
+        1165,
+        1172,
+        1180
+      ],
+      "previewTr": "Abdullah İbn Ömer (r.a.)'in şöyle dediği nakledilmiştir: \"Nebi Sallallahu Aleyhi ve Sellem öğle namazından önce ve sonra ikişer rek'at namaz"
+    },
+    {
+      "id": "takti-0110",
+      "leadHadithNumber": 942,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        12,
+        64
+      ],
+      "members": [
+        942,
+        4132,
+        4133
+      ],
+      "previewTr": "Abdullah İbn Ömer (r.a.) şöyle demiştir: \"Resulullah Sallallahu Aleyhi ve Sellem ile birlikte Necid taraflarına sefere çıkmıştık. Düşmanla k"
+    },
+    {
+      "id": "takti-0111",
+      "leadHadithNumber": 951,
+      "hadithCount": 10,
+      "bookCount": 2,
+      "books": [
+        13,
+        73
+      ],
+      "members": [
+        951,
+        955,
+        965,
+        968,
+        976,
+        983,
+        5545,
+        5557,
+        5560,
+        5563
+      ],
+      "previewTr": "el-Berâ' İbn Âzib (r.a.)'den nakledildiğine göre o şöyle der: \"Resulullah Sallallahu Aleyhi ve Sellem'in bir bayram namazı hutbesinde; \"Biz "
+    },
+    {
+      "id": "takti-0112",
+      "leadHadithNumber": 982,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        13,
+        25,
+        73
+      ],
+      "members": [
+        982,
+        1710,
+        1711,
+        5551,
+        5552
+      ],
+      "previewTr": "Abdullah İbn Ömer Resulullah Sallallahu Aleyhi ve Sellem'in kurbanı musallada kestiğini (nahr veya zebhettiğini) nakletmiştir."
+    },
+    {
+      "id": "takti-0113",
+      "leadHadithNumber": 999,
+      "hadithCount": 6,
+      "bookCount": 2,
+      "books": [
+        14,
+        18
+      ],
+      "members": [
+        999,
+        1000,
+        1095,
+        1096,
+        1098,
+        1105
+      ],
+      "previewTr": "Said İbn Yesar anlatıyor: \"Bir defasında Abdullah İbn Ömer (r.a.) ile birlikte geceleyin Mekke'ye gidiyordum. Sabah namazının vaktinin girec"
+    },
+    {
+      "id": "takti-0114",
+      "leadHadithNumber": 1001,
+      "hadithCount": 11,
+      "bookCount": 6,
+      "books": [
+        14,
+        23,
+        56,
+        58,
+        64,
+        80
+      ],
+      "members": [
+        1001,
+        1300,
+        2801,
+        2814,
+        3064,
+        3170,
+        4088,
+        4091,
+        4094,
+        4096,
+        6394
+      ],
+      "previewTr": "Enes İbn Malik (Radiyallahu Anh)'e: \"Resulullah Sallallahu Aleyhi ve Sellem sabah namazında kunut duası okudu mu?\" diye sordular o da: \"Evet"
+    },
+    {
+      "id": "takti-0115",
+      "leadHadithNumber": 1049,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        16,
+        23,
+        80
+      ],
+      "members": [
+        1049,
+        1050,
+        1055,
+        1282,
+        6366
+      ],
+      "previewTr": "Aişe (r.anha)'dan nakledilmiştir: \"Bir yahudi kadın Aişe (r.anha)'ya bir şey istemeye / dilenmeye gelince ona: \"Allah seni kabir azabından k"
+    },
+    {
+      "id": "takti-0116",
+      "leadHadithNumber": 1067,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        17,
+        63,
+        64,
+        65
+      ],
+      "members": [
+        1067,
+        1070,
+        3853,
+        3972,
+        4863
+      ],
+      "previewTr": "Abdullah (İbn Mes'ud radiyallahu anh)'dan nakledilmiştir: \"Nebi Sallallahu Aleyhi ve Sellem Necm suresini Mekke'de iken okuyup secde edince "
+    },
+    {
+      "id": "takti-0117",
+      "leadHadithNumber": 1118,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        18,
+        19
+      ],
+      "members": [
+        1118,
+        1148,
+        1161,
+        1168
+      ],
+      "previewTr": "Müminlerin annesi Aişe (r.anha) şöyle demiştir: \"Nebi Sallallahu Aleyhi ve Sellem'in yaşı ilerleyinceye kadar gece namazlarını oturarak kıld"
+    },
+    {
+      "id": "takti-0118",
+      "leadHadithNumber": 1145,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        19,
+        80,
+        97
+      ],
+      "members": [
+        1145,
+        6321,
+        7494
+      ],
+      "previewTr": "Ebu Hureyre (r.a.)'in belirttiğine göre Nebi Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Yüce Rabbimiz her gece, gece'nin son üçte biri "
+    },
+    {
+      "id": "takti-0119",
+      "leadHadithNumber": 1199,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        21,
+        63
+      ],
+      "members": [
+        1199,
+        1216,
+        3875
+      ],
+      "previewTr": "Abdullah r.a. şöyle demiştir: Nebi Sallallahu Aleyhi ve Sellem namaz kılarken biz ona selam verirdik o da selamımızı alırdı. Necaşî'nin yanı"
+    },
+    {
+      "id": "takti-0120",
+      "leadHadithNumber": 1200,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        21,
+        65
+      ],
+      "members": [
+        1200,
+        4534
+      ],
+      "previewTr": "Ebu Amr eş-Şeybanî şöyle demiştir: Zeyd İbn Erkam r.a. bana şöyle de­di: Biz Nebi Sallallahu Aleyhi ve Sellem zamanında namazda konuşurduk. "
+    },
+    {
+      "id": "takti-0121",
+      "leadHadithNumber": 1228,
+      "hadithCount": 7,
+      "bookCount": 3,
+      "books": [
+        22,
+        23,
+        63
+      ],
+      "members": [
+        1228,
+        1245,
+        1318,
+        1327,
+        1333,
+        3880,
+        3881
+      ],
+      "previewTr": "Ebu Hureyre r.a. Şöyle demiştir: Resulullah Sallallahu Aleyhi ve Sellem (dört rekatlı bir namazda) İkinci rekat'tan sonra namaz'dan çıktı. Z"
+    },
+    {
+      "id": "takti-0122",
+      "leadHadithNumber": 1237,
+      "hadithCount": 9,
+      "bookCount": 8,
+      "books": [
+        23,
+        24,
+        43,
+        59,
+        77,
+        79,
+        81,
+        97
+      ],
+      "members": [
+        1237,
+        1408,
+        2388,
+        3222,
+        5827,
+        6268,
+        6443,
+        6444,
+        7487
+      ],
+      "previewTr": "Ebu Zer' r.a. Nebi Sallallahu Aleyhi ve Sellem'den şunu rivayet etmiştir: \"Bana Rabbimden bir elçi gelerek şunu bildirdi (veya müjdeledi): Ü"
+    },
+    {
+      "id": "takti-0123",
+      "leadHadithNumber": 1239,
+      "hadithCount": 11,
+      "bookCount": 9,
+      "books": [
+        23,
+        46,
+        67,
+        74,
+        75,
+        77,
+        78,
+        79,
+        83
+      ],
+      "members": [
+        1239,
+        2445,
+        5175,
+        5635,
+        5650,
+        5838,
+        5849,
+        5863,
+        6222,
+        6235,
+        6654
+      ],
+      "previewTr": "Bera' r.a. şöyle demiştir: \"Nebi Sallallahu Aleyhi ve Sellem bize yedi şeyi emretti ve bizi yedi şey'den alıkoydu: Bize cenazeleri takip etm"
+    },
+    {
+      "id": "takti-0124",
+      "leadHadithNumber": 1269,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        23,
+        65,
+        77
+      ],
+      "members": [
+        1269,
+        4670,
+        4672,
+        5796
+      ],
+      "previewTr": "İbn Ömer r.a. şöyle demiştir: (Medine'deki münafıkların reisi) Abdullah İbn Ubey öldüğünde oğlu Nebi Sallallahu Aleyhi ve Sellem'e gelerek: "
+    },
+    {
+      "id": "takti-0125",
+      "leadHadithNumber": 1276,
+      "hadithCount": 8,
+      "bookCount": 4,
+      "books": [
+        23,
+        63,
+        64,
+        81
+      ],
+      "members": [
+        1276,
+        3897,
+        3913,
+        3914,
+        4047,
+        4082,
+        6432,
+        6448
+      ],
+      "previewTr": "Habbab r.a. şöyle demiştir: \"Nebi Sallallahu Aleyhi ve Sellem ile birlikte, Allah rızasını elde etmek amacıyla hicret ettik. Ecrimizi vermek"
+    },
+    {
+      "id": "takti-0126",
+      "leadHadithNumber": 1294,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        23,
+        61
+      ],
+      "members": [
+        1294,
+        1297,
+        1298,
+        3519
+      ],
+      "previewTr": "Abdullah (İbn Mes'ud) (r.a.), Nebi (Sallallahu Aleyhi ve Sellem)'in şöyle buyurduğunu belirtmiştir: (Ölüler için) Yanaklarına vuran, yakalar"
+    },
+    {
+      "id": "takti-0127",
+      "leadHadithNumber": 1309,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        23
+      ],
+      "members": [
+        1309,
+        1310
+      ],
+      "previewTr": "Saîd el-Makburi babasından şunu rivayet etmiştir: Bir cenazede bulunuyorduk. Ebu Hureyre r.a. Mervan'ın elinden tuttu ve cenaze yere konulma"
+    },
+    {
+      "id": "takti-0128",
+      "leadHadithNumber": 1339,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        23,
+        60
+      ],
+      "members": [
+        1339,
+        3407
+      ],
+      "previewTr": "Ebu Hureyre r.a. şöyle demiştir: Ölüm meleği Hz. Musa'ya (a.s.) gönderildi. Melek Musa'nın yanına gelince Musa meleğe bir tokat attı (meleği"
+    },
+    {
+      "id": "takti-0129",
+      "leadHadithNumber": 1362,
+      "hadithCount": 9,
+      "bookCount": 5,
+      "books": [
+        23,
+        65,
+        78,
+        82,
+        97
+      ],
+      "members": [
+        1362,
+        4945,
+        4946,
+        4947,
+        4948,
+        4949,
+        6217,
+        6605,
+        7552
+      ],
+      "previewTr": "Ali r.a. şöyle demiştir: Baki'u-Garkad'da bir cenazedeydik. Nebi Sallallahu Aleyhi ve Sellem yanımıza gelerek oturdu, biz de onun etrafına o"
+    },
+    {
+      "id": "takti-0130",
+      "leadHadithNumber": 1367,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        23,
+        52
+      ],
+      "members": [
+        1367,
+        2642
+      ],
+      "previewTr": "Enes İbn Malik r.a. şöyle demiştir; Bir cenaze yanımızdan geçti onu hayırla yad ettik. Bunun üzerine Nebi Sallallahu Aleyhi ve Sellem: \"Vaci"
+    },
+    {
+      "id": "takti-0131",
+      "leadHadithNumber": 1369,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        23,
+        65
+      ],
+      "members": [
+        1369,
+        4699
+      ],
+      "previewTr": "Bera' İbn Azib r.a. Nebi Sallallahu Aleyhi ve Sellem'den şunu rivayet etmiştir: \"Mu'min kabrinde oturtulduğunda kendisi getirilir (kendisine"
+    },
+    {
+      "id": "takti-0132",
+      "leadHadithNumber": 1394,
+      "hadithCount": 8,
+      "bookCount": 3,
+      "books": [
+        23,
+        61,
+        65
+      ],
+      "members": [
+        1394,
+        3525,
+        3526,
+        4770,
+        4801,
+        4971,
+        4972,
+        4973
+      ],
+      "previewTr": "İbn Abbas r.a. şöyle demiştir: Ebu Leheb Nebi Sallallahu Aleyhi ve Sellem'e: \"Kalan günlerde helak senin üzerine olsun\" dedi. Bunun üzerine:"
+    },
+    {
+      "id": "takti-0133",
+      "leadHadithNumber": 1395,
+      "hadithCount": 6,
+      "bookCount": 4,
+      "books": [
+        24,
+        46,
+        64,
+        97
+      ],
+      "members": [
+        1395,
+        1458,
+        1496,
+        2448,
+        4347,
+        7371
+      ],
+      "previewTr": "İbn Abbas r.a.'dan rivayet edildiğine göre, Resûlullah Sallallahu Aleyhi ve Sellem Muaz'ı Yemen'e gönderdiğinde ona, \"Onları, Allah'tan başk"
+    },
+    {
+      "id": "takti-0134",
+      "leadHadithNumber": 1399,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        24,
+        96
+      ],
+      "members": [
+        1399,
+        1400,
+        1457,
+        7284
+      ],
+      "previewTr": "Ebu Hureyre r.a. şöyle anlatır: Resuluilah Sallallahu Aleyhi ve Sellem vefat etmiş, Ebu Bekir halife olmuştu. Bu sırada Araplar'dan bir kısm"
+    },
+    {
+      "id": "takti-0135",
+      "leadHadithNumber": 1402,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        24,
+        42,
+        56
+      ],
+      "members": [
+        1402,
+        2378,
+        3073
+      ],
+      "previewTr": "Ebu Hureyre'den gelen rivayete göre Nebi (Sallallahu aleyhi ve Sellem) şöyle buyurmuştur: \"(Kıyamet günü) deve, sahibine, eskisinden daha gü"
+    },
+    {
+      "id": "takti-0136",
+      "leadHadithNumber": 1432,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        24,
+        78
+      ],
+      "members": [
+        1432,
+        6027,
+        6028
+      ],
+      "previewTr": "Ebu Musa babasından şöyle nakleder: \"Resulullah Sallallahu Aleyhi ve Sellem'e bir dilenci geldiği ya da bir kimse bir talepte bulunduğu zama"
+    },
+    {
+      "id": "takti-0137",
+      "leadHadithNumber": 1436,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        24,
+        34,
+        49
+      ],
+      "members": [
+        1436,
+        2220,
+        2538
+      ],
+      "previewTr": "Hakîm İbn Hizam şöyle anlatır: Resulullah Sallallahu Aleyhi ve Sellem'e, \"Ey Allah'ın Resulü! Cahiliyye dönemimde iken yaptığım sadaka, köle"
+    },
+    {
+      "id": "takti-0138",
+      "leadHadithNumber": 1463,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        24
+      ],
+      "members": [
+        1463,
+        1464
+      ],
+      "previewTr": "Ebu Hureyre'nin naklettiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Müslüman, atı ve kölesinden dolayı zekat vermek"
+    },
+    {
+      "id": "takti-0139",
+      "leadHadithNumber": 1469,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        24,
+        81
+      ],
+      "members": [
+        1469,
+        6470
+      ],
+      "previewTr": "Ebu Saîd el-Hudrî r.a. şöyle anlatır: Ensardan bazı sahabîler Resûlullah Sallallahu Aleyhi ve Sellem'den bir şeyler istedi. Efendimiz Sallal"
+    },
+    {
+      "id": "takti-0140",
+      "leadHadithNumber": 1472,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        24,
+        55,
+        57,
+        81
+      ],
+      "members": [
+        1472,
+        2750,
+        3143,
+        6441
+      ],
+      "previewTr": "Urve İbn Zübeyr ve Saîd İbnü'l-Müseyyeb'in naklettiğine göre Hakîm İbn Hizam r.a. şöyle demiştir: Resûlullah Sallallahu Aleyhi ve Sellem'den"
+    },
+    {
+      "id": "takti-0141",
+      "leadHadithNumber": 1473,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        24,
+        93
+      ],
+      "members": [
+        1473,
+        7163
+      ],
+      "previewTr": "Abdullah İbn Ömer, \"Ömer r.a.'i şöyle derken işittim\" demiştir: Resûlullah Sallallahu Aleyhi ve Sellem bana bir ata (geçimlik) vermişti. O'n"
+    },
+    {
+      "id": "takti-0142",
+      "leadHadithNumber": 1485,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        24,
+        56
+      ],
+      "members": [
+        1485,
+        1491,
+        3072
+      ],
+      "previewTr": "Ebu Hureyre r.a. şöyle anlatır: Olgunlaşan hurmalar toplandığı sırada Resûlullah Sallallahu Aleyhi ve Sellem'e (zekat) hurmaları getirilirdi"
+    },
+    {
+      "id": "takti-0143",
+      "leadHadithNumber": 1489,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        24,
+        55,
+        56
+      ],
+      "members": [
+        1489,
+        2775,
+        2971,
+        3002
+      ],
+      "previewTr": "İbn Şihab'ın Salim'den naklettiğine göre İbn Ömer r.a. şöyle anlatır: \"Ömer İbnü'l-Hattab Allah yolunda bir at tasadduk etmişti. O atın satı"
+    },
+    {
+      "id": "takti-0144",
+      "leadHadithNumber": 1498,
+      "hadithCount": 7,
+      "bookCount": 7,
+      "books": [
+        24,
+        34,
+        39,
+        43,
+        45,
+        54,
+        79
+      ],
+      "members": [
+        1498,
+        2063,
+        2291,
+        2404,
+        2430,
+        2734,
+        6261
+      ],
+      "previewTr": "Leys'in Ebu Hureyre r.a.'den naklettiğine göre Resûlullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"İsrailoğullarından birisi bir başk"
+    },
+    {
+      "id": "takti-0145",
+      "leadHadithNumber": 1499,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        24,
+        42,
+        87
+      ],
+      "members": [
+        1499,
+        2355,
+        6912,
+        6913
+      ],
+      "previewTr": "Ebu Hureyre'den rivayet edildiğine göre Resûlullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Hayvanların, kuyunun ve madenin verdiği z"
+    },
+    {
+      "id": "takti-0146",
+      "leadHadithNumber": 1503,
+      "hadithCount": 8,
+      "bookCount": 1,
+      "books": [
+        24
+      ],
+      "members": [
+        1503,
+        1504,
+        1505,
+        1506,
+        1507,
+        1509,
+        1510,
+        1511
+      ],
+      "previewTr": "İbn Ömer r.a. şöyle anlatır: Resulullah Sallallahu Aleyhi ve Sellem, köle, hür, erkek, kadın, küçük ya da büyük olsun Müslümanlara bir sa' h"
+    },
+    {
+      "id": "takti-0147",
+      "leadHadithNumber": 1543,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        25
+      ],
+      "members": [
+        1543,
+        1544,
+        1686
+      ],
+      "previewTr": "İbn Abbas r.a.'den nakledildiğine göre: Usame Arafat'tan Müzdelife'ye kadar Resûlullah Sallallahu Aleyhi ve Sellem'in terkisinde idi. Efendi"
+    },
+    {
+      "id": "takti-0148",
+      "leadHadithNumber": 1575,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        25
+      ],
+      "members": [
+        1575,
+        1576
+      ],
+      "previewTr": "İbn Ömer r.a., \"Resulullah Sallallahu Aleyhi ve Sellem Mekke'ye seniyyetu'l-ulya adlı yukarı bölgeden girer, seniyyetü's-sufla adlı aşağı bö"
+    },
+    {
+      "id": "takti-0149",
+      "leadHadithNumber": 1614,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        25
+      ],
+      "members": [
+        1614,
+        1615,
+        1641
+      ],
+      "previewTr": "Aişe (r.anha) şöyle demiştir: \"Resûlullah Sallallahu Aleyhi ve Sellem Mekke'ye gelince ilk önce abdest aldı sonra da tavaf etti. Bunları umr"
+    },
+    {
+      "id": "takti-0150",
+      "leadHadithNumber": 1658,
+      "hadithCount": 6,
+      "bookCount": 3,
+      "books": [
+        25,
+        30,
+        74
+      ],
+      "members": [
+        1658,
+        1661,
+        1988,
+        5604,
+        5618,
+        5636
+      ],
+      "previewTr": "Ümmü'l-Fadl'ın şöyle dediği nakledilmiştir: \"İnsanlar, Hz.Nebi'in arefe günü oruç tutup tutmadığı konusunda şüpheye düştü. Ben Resulullah'a "
+    },
+    {
+      "id": "takti-0151",
+      "leadHadithNumber": 1778,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        26,
+        56,
+        64
+      ],
+      "members": [
+        1778,
+        1779,
+        1780,
+        3066,
+        4148
+      ],
+      "previewTr": "Katade şöyle dedi: Enes'e sordum: Nebi Sallallahu Aleyhi ve Sellem kaç kere umre yaptı? Enes şöyle dedi: Dört kere yaptı. Birisi, Zilkade ay"
+    },
+    {
+      "id": "takti-0152",
+      "leadHadithNumber": 1826,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        28,
+        59
+      ],
+      "members": [
+        1826,
+        3315
+      ],
+      "previewTr": "Abdullah İbn Ömer r.a. Resulullah Sallallahu Aleyhi ve Sellem'in şöyle dediğini nakleder: \"Beş tür hayvan vardır ki bunların öldürülmesinde "
+    },
+    {
+      "id": "takti-0153",
+      "leadHadithNumber": 1882,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        29,
+        92
+      ],
+      "members": [
+        1882,
+        7132
+      ],
+      "previewTr": "Ebu Saîd el-Hudrî anlatıyor: Bir gün Nebi Sallallahu Aleyhi ve Sellem bize Deccal hakkında uzun bir konuşma yaptı. O'nun Sallallahu Aleyhi v"
+    },
+    {
+      "id": "takti-0154",
+      "leadHadithNumber": 1892,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        30
+      ],
+      "members": [
+        1892,
+        2000
+      ],
+      "previewTr": "Abdullah İbn Ömer r.a.'in şöyle dediği nakledilmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem Aşure günü oruç tuttu ve ashabına da bu orucu"
+    },
+    {
+      "id": "takti-0155",
+      "leadHadithNumber": 1897,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        30,
+        59,
+        62
+      ],
+      "members": [
+        1897,
+        3216,
+        3666
+      ],
+      "previewTr": "Ebu Hureyre r.a. Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Kim Allah yolunda bir çift mal infak ederse cennetin k"
+    },
+    {
+      "id": "takti-0156",
+      "leadHadithNumber": 1968,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        30,
+        78
+      ],
+      "members": [
+        1968,
+        6139
+      ],
+      "previewTr": "Avn İbn Ebu Cuhafe babasından şunu nakletmiştir: Nebi Sallallahu Aleyhi ve Sellem Selman ile Ebu Derda'yı r.a. birbirine kardeş kıldı. Selma"
+    },
+    {
+      "id": "takti-0157",
+      "leadHadithNumber": 2060,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        34,
+        47,
+        63
+      ],
+      "members": [
+        2060,
+        2061,
+        2180,
+        2497,
+        3939
+      ],
+      "previewTr": "Ebu'l-Minhal şöyle demiştir: Ben sarf işi ile uğraşırdım. Zeyd İbn Erkam'a bunu sordum. O, Nebi Sallallahu Aleyhi ve Sellem şöyle buyurdu de"
+    },
+    {
+      "id": "takti-0158",
+      "leadHadithNumber": 2081,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        34,
+        46,
+        70
+      ],
+      "members": [
+        2081,
+        2456,
+        5434,
+        5461
+      ],
+      "previewTr": "Ebu Mes'ud r.a. şöyle demiştir: Ensardan, Ebu Şuayb diye bilinen bir adam gelerek kasap olan kölesine şöyle dedi: \"Bana beş kişiye yetecek k"
+    },
+    {
+      "id": "takti-0159",
+      "leadHadithNumber": 2118,
+      "hadithCount": 10,
+      "bookCount": 1,
+      "books": [
+        34
+      ],
+      "members": [
+        2118,
+        2119,
+        2120,
+        2121,
+        2122,
+        2123,
+        2124,
+        2126,
+        2133,
+        2136
+      ],
+      "previewTr": "Aişe r.anha, Nebi Sallallahu Aleyhi ve Sellem'den şunu rivayet etmiştir: \"Bir ordu savaşmak üzere Kabe'ye doğru yola çıkar. Beyda'ya gelince"
+    },
+    {
+      "id": "takti-0160",
+      "leadHadithNumber": 2127,
+      "hadithCount": 10,
+      "bookCount": 8,
+      "books": [
+        34,
+        43,
+        51,
+        53,
+        55,
+        61,
+        64,
+        79
+      ],
+      "members": [
+        2127,
+        2395,
+        2396,
+        2405,
+        2601,
+        2709,
+        2781,
+        3580,
+        4053,
+        6250
+      ],
+      "previewTr": "Cabir r.a. şöyle demiştir: (Babam) Abdullah bin Amr ibn Haram borçlu olarak öldü. Ben, alacaklıları alacaklarından indirim yapmaları konusun"
+    },
+    {
+      "id": "takti-0161",
+      "leadHadithNumber": 2134,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        34
+      ],
+      "members": [
+        2134,
+        2135
+      ],
+      "previewTr": "Ömer İbn Hattab, Nebi Sallallahu Aleyhi ve Sellem'in şöyle söylediğini bildirmiştir: \"Altın ile gümüşün karşılıklı satışı peşin olmadıkça ri"
+    },
+    {
+      "id": "takti-0162",
+      "leadHadithNumber": 2152,
+      "hadithCount": 7,
+      "bookCount": 3,
+      "books": [
+        34,
+        49,
+        86
+      ],
+      "members": [
+        2152,
+        2153,
+        2233,
+        2234,
+        2555,
+        6837,
+        6839
+      ],
+      "previewTr": "Ebu Hureyre r.a., Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu söyledi: \"Cariye zina edip de zina ettiği anlaşıldığında efendisi on"
+    },
+    {
+      "id": "takti-0163",
+      "leadHadithNumber": 2236,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        34,
+        64,
+        65
+      ],
+      "members": [
+        2236,
+        4296,
+        4633
+      ],
+      "previewTr": "Cabir İbn Abdullah r.a. Mekke'nin fethedildiği yıl Resulullah'ı şöyle buyururken işitmiştir: \"Allah, şarab’ın, murdar hayvanın, domuzun ve p"
+    },
+    {
+      "id": "takti-0164",
+      "leadHadithNumber": 2237,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        34,
+        37,
+        68,
+        76
+      ],
+      "members": [
+        2237,
+        2282,
+        5346,
+        5761
+      ],
+      "previewTr": "Ebu Mes'ud r.a. şöyle demiştir: Resulullah (Sallallahu Aleyhi ve Sellem) köpek bedelini, zina parasını ve kahine verilen ücreti yasakladı."
+    },
+    {
+      "id": "takti-0165",
+      "leadHadithNumber": 2242,
+      "hadithCount": 4,
+      "bookCount": 1,
+      "books": [
+        35
+      ],
+      "members": [
+        2242,
+        2243,
+        2244,
+        2255
+      ],
+      "previewTr": "Abdullah İbn Ebu'l-Mücalid şöyle anlatır: Abdullah İbn Şeddad ibnü'l-Had ve Ebu Bürde selef (selem) hakkında görüş ayrılığına düştüler. Daha"
+    },
+    {
+      "id": "takti-0166",
+      "leadHadithNumber": 2307,
+      "hadithCount": 7,
+      "bookCount": 6,
+      "books": [
+        40,
+        49,
+        51,
+        57,
+        64,
+        93
+      ],
+      "members": [
+        2307,
+        2308,
+        2539,
+        2607,
+        3131,
+        4318,
+        7176
+      ],
+      "previewTr": "Mervan İbnü'l-Hakem ve el-Misver İbnü'l-Mahreme şöyle nakleder: Hevazin kabilesinden bir grup Müslüman olup da Resulullah Sallallahu Aleyhi "
+    },
+    {
+      "id": "takti-0167",
+      "leadHadithNumber": 2320,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        41,
+        78
+      ],
+      "members": [
+        2320,
+        6012
+      ],
+      "previewTr": "Enes r.a.'den rivayet edildiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Bir müslüman, bir ağaç diktiği veya bir şey"
+    },
+    {
+      "id": "takti-0168",
+      "leadHadithNumber": 2324,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        41,
+        60,
+        62
+      ],
+      "members": [
+        2324,
+        3471,
+        3663,
+        3690
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den nakledildiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Bir kimse bir öküze binmişti. Öküz, adam"
+    },
+    {
+      "id": "takti-0169",
+      "leadHadithNumber": 2343,
+      "hadithCount": 3,
+      "bookCount": 1,
+      "books": [
+        41
+      ],
+      "members": [
+        2343,
+        2344,
+        2345
+      ],
+      "previewTr": "Nafi'in naklettiğine göre İbn Ömer, Nebi Sallallahu Aleyhi ve Sellem, Ebu Bekir, Ömer, Osman ve Muaviye'nin halifeliğinin ilk dönemlerinde ç"
+    },
+    {
+      "id": "takti-0170",
+      "leadHadithNumber": 2356,
+      "hadithCount": 13,
+      "bookCount": 8,
+      "books": [
+        42,
+        44,
+        48,
+        52,
+        65,
+        83,
+        93,
+        97
+      ],
+      "members": [
+        2356,
+        2357,
+        2416,
+        2515,
+        2666,
+        2669,
+        2673,
+        2676,
+        4549,
+        6659,
+        6676,
+        7183,
+        7445
+      ],
+      "previewTr": "Abdullah İbn Mes'ud r.a. Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu rivayet etmiştir: Kim yalan yere yemin ederek müslüman bir ki"
+    },
+    {
+      "id": "takti-0171",
+      "leadHadithNumber": 2412,
+      "hadithCount": 6,
+      "bookCount": 5,
+      "books": [
+        44,
+        60,
+        65,
+        87,
+        97
+      ],
+      "members": [
+        2412,
+        3398,
+        4638,
+        6916,
+        6917,
+        7427
+      ],
+      "previewTr": "Ebu Said el-Hudrı r.a. şöyle anlatır: Resulullah Sallallahu Aleyhi ve Sellem oturuyor iken bir yahudi gelerek, \"Ey Ebu'l-Kasım, Ashabından b"
+    },
+    {
+      "id": "takti-0172",
+      "leadHadithNumber": 2439,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        45,
+        61,
+        62,
+        63
+      ],
+      "members": [
+        2439,
+        3615,
+        3652,
+        3908,
+        3917
+      ],
+      "previewTr": "Ebu Bekir r.a.'den rivayet edilmiştir: Yolda yürüyordum. Sürüsünü güden bir çobanla karşılaştım. \"Sen kimin çobanısın?\" diye sordum. \"Kureyş"
+    },
+    {
+      "id": "takti-0173",
+      "leadHadithNumber": 2441,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        46,
+        65,
+        78,
+        97
+      ],
+      "members": [
+        2441,
+        4685,
+        6070,
+        7514
+      ],
+      "previewTr": "Safvan İbn Muhriz el-Mazını'den nakledilmiştir: Abdullah İbn Ömer r.a.'in elinden tutmuş, birlikte yürüyordum. Karşımıza biri çıktı ve ''All"
+    },
+    {
+      "id": "takti-0174",
+      "leadHadithNumber": 2442,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        46,
+        89
+      ],
+      "members": [
+        2442,
+        6951
+      ],
+      "previewTr": "İbn Şihab, Salim'den, o da Abdullah İbn Ömer r.a.'den nakletmiştir: Allah Resulü Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Müslüman Mü"
+    },
+    {
+      "id": "takti-0175",
+      "leadHadithNumber": 2458,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        46,
+        52,
+        90,
+        93
+      ],
+      "members": [
+        2458,
+        2680,
+        6967,
+        7169,
+        7185
+      ],
+      "previewTr": "Urve bin Zübeyr Ümmü Seleme'nin kızı Zeyneb binti Ümmü Seleme'den o, annesi olan Nebi (s.a.v.)'in eşi Ümmü Seleme r.anha validemizden şöyle "
+    },
+    {
+      "id": "takti-0176",
+      "leadHadithNumber": 2463,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        46,
+        74
+      ],
+      "members": [
+        2463,
+        5627,
+        5628
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den rivayet edilmiştir: Allah Resulü Sallallahu Aleyhi ve Sellem \"Komşu, komşusunun duvarına bir tahta koymasına engel olma"
+    },
+    {
+      "id": "takti-0177",
+      "leadHadithNumber": 2488,
+      "hadithCount": 9,
+      "bookCount": 3,
+      "books": [
+        47,
+        56,
+        72
+      ],
+      "members": [
+        2488,
+        2507,
+        3075,
+        5498,
+        5503,
+        5506,
+        5509,
+        5543,
+        5544
+      ],
+      "previewTr": "Abaye İbn Rifaa İbn Rafi' İbn Hadlc, dedesinden şöyle rivayet etmiştir: Zu'l-huleyfe'de Nebi Sallallahu Aleyhi ve Sellem ile birlikte idik. "
+    },
+    {
+      "id": "takti-0178",
+      "leadHadithNumber": 2493,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        47,
+        52
+      ],
+      "members": [
+        2493,
+        2686
+      ],
+      "previewTr": "Nu'man İbn Beşir r.a.'den r.a. rivayet edilmiştir: Nebi Sallallahu Aleyhi ve Sellem: \"Allah'ın sınırlarını gözetenlerle çiğneyenler (yüzmekt"
+    },
+    {
+      "id": "takti-0179",
+      "leadHadithNumber": 2501,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        47,
+        93
+      ],
+      "members": [
+        2501,
+        2502,
+        7210
+      ],
+      "previewTr": "Zühre İbn Ma'bed'den, o da dedesi Abdullah İbn Hişam'dan nakletmiştir: Abdullah İbn Hişam, Hz. Nebi'in dönemine yetişmişti. Annesi Zeyneb bi"
+    },
+    {
+      "id": "takti-0180",
+      "leadHadithNumber": 2586,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        51,
+        52
+      ],
+      "members": [
+        2586,
+        2587,
+        2650
+      ],
+      "previewTr": "Nu'man b. Beşir r.a.'den rivayet edilmiştir: Babası onu Allah Resulülne Sallallahu Aleyhi ve Sellem getirerek: \"Ben bu oğluma bir köle bağış"
+    },
+    {
+      "id": "takti-0181",
+      "leadHadithNumber": 2589,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        51,
+        90
+      ],
+      "members": [
+        2589,
+        2621,
+        2622,
+        6975
+      ],
+      "previewTr": "Abdullah b. Abbas r.a.'den rivayet edilmiştir: Nebi Sallallahu Aleyhi ve Sellem, \"Yaptığı bağıştan dönen kişi, kustuktan sonra kusmuğuna ger"
+    },
+    {
+      "id": "takti-0182",
+      "leadHadithNumber": 2654,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        52,
+        78,
+        79,
+        88
+      ],
+      "members": [
+        2654,
+        5976,
+        6273,
+        6274,
+        6919
+      ],
+      "previewTr": "Abdurrahman b. Ebi Bekre, babasından rivayet etmiştir: Nebi Sallallahu Aleyhi ve Sellem, \"Size büyük günahların en büyüklerini söyleyeyim mi"
+    },
+    {
+      "id": "takti-0183",
+      "leadHadithNumber": 2664,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        52,
+        64
+      ],
+      "members": [
+        2664,
+        4097
+      ],
+      "previewTr": "Abdullah b. Ömer'den rivayet edilmiştir: İbn Ömer, Allah Resulü Sallallahu Aleyhi ve Sellem'e henüz on dört yaşında iken Uhud savaşına katıl"
+    },
+    {
+      "id": "takti-0184",
+      "leadHadithNumber": 2704,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        53,
+        61,
+        62,
+        92
+      ],
+      "members": [
+        2704,
+        3629,
+        3746,
+        7109
+      ],
+      "previewTr": "Ebu Musa'dan nakledilmiştir: Hasen'i şöyle derken işittim: Allah'a yemin olsun ki Hasan İbn Ali, dağlar kadar birlikleriyle Muaviye'nin karş"
+    },
+    {
+      "id": "takti-0185",
+      "leadHadithNumber": 2721,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        54,
+        67
+      ],
+      "members": [
+        2721,
+        5151
+      ],
+      "previewTr": "Ukbe bin Amir (r.a.)'den nakledilmiştir: Allah Resulü (Sallallahu Aleyhi ve Sellem): \"Yerine getirmenize en layık şart, namusları kendinize "
+    },
+    {
+      "id": "takti-0186",
+      "leadHadithNumber": 2753,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        55,
+        61,
+        65
+      ],
+      "members": [
+        2753,
+        3527,
+        4771
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den nakledilmiştir: Allah \"Yakın akrabanı uyar\" [Şuara 214] ayetini indirince Allah Resulü Sallallahu Aleyhi ve Sellem kalk"
+    },
+    {
+      "id": "takti-0187",
+      "leadHadithNumber": 2759,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        55,
+        65
+      ],
+      "members": [
+        2759,
+        4576
+      ],
+      "previewTr": "İbn Abbas'ın şöyle dediği nakledilir: \"Bazı insanlar bu ayetin neshedildiğini iddia ediyorlar. Hayır, Allah'a yemin ederim ki neshedilmedi. "
+    },
+    {
+      "id": "takti-0188",
+      "leadHadithNumber": 2809,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        56,
+        64,
+        81
+      ],
+      "members": [
+        2809,
+        3982,
+        6550,
+        6567
+      ],
+      "previewTr": "Enes İbn Malik anlatıyor: Harise İbn Süraka'nın annesi Ümmü'r-Rebi' bintü'l-Bera Resulullah Sallallahu Aleyhi ve Sellem'e gelerek: \"Ey Allah"
+    },
+    {
+      "id": "takti-0189",
+      "leadHadithNumber": 2815,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        56,
+        64,
+        65
+      ],
+      "members": [
+        2815,
+        4044,
+        4618
+      ],
+      "previewTr": "Cabir İbn Abdullah r.a. şöyle demiştir: \"İnsanlar Uhud savaşında sabah içkisini içmiş ve daha sonra savaşta öldürülüp şehit olmuşlardı.\" Süf"
+    },
+    {
+      "id": "takti-0190",
+      "leadHadithNumber": 2864,
+      "hadithCount": 6,
+      "bookCount": 2,
+      "books": [
+        56,
+        64
+      ],
+      "members": [
+        2864,
+        2874,
+        2930,
+        3042,
+        4315,
+        4317
+      ],
+      "previewTr": "Ebu İshak anlatıyor: Birisi Bera İbn Azib'e gelerek: \"Siz Huneyn savaşında Resulullah Sallallahu Aleyhi ve Sellem'i bırakıp kaçtınız mı?\" di"
+    },
+    {
+      "id": "takti-0191",
+      "leadHadithNumber": 2882,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        56,
+        76
+      ],
+      "members": [
+        2882,
+        2883,
+        5679
+      ],
+      "previewTr": "Rubeyyi' bint. Muawiz'in şöyle dediği nakledilmiştir: \"Biz Resulullah Sallallahu Aleyhi ve Sellem ile birlikte savaşlarda bulunduk; su taşıy"
+    },
+    {
+      "id": "takti-0192",
+      "leadHadithNumber": 2905,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        56,
+        64,
+        78
+      ],
+      "members": [
+        2905,
+        4058,
+        4059,
+        6184
+      ],
+      "previewTr": "Hz. Ali şöyle demiştir: \"Resulullah Sallallahu Aleyhi ve Sellem'in Sa'd'dan başka hiç kimseye anam babam sana feda olsun dediğini duymadım. "
+    },
+    {
+      "id": "takti-0193",
+      "leadHadithNumber": 2954,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        56
+      ],
+      "members": [
+        2954,
+        3016
+      ],
+      "previewTr": "Ebu Hureyre r.a. anlatıyor: Bir defasında Resulullah Sallallahu Aleyhi ve Sellem bizi askeri bir göreve gönderdi ve bize şu talimatı verdi: "
+    },
+    {
+      "id": "takti-0194",
+      "leadHadithNumber": 2977,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        56,
+        91,
+        96
+      ],
+      "members": [
+        2977,
+        6998,
+        7013,
+        7273
+      ],
+      "previewTr": "Ebu Hureyre r.a. Resul-i Ekrem Sallallahu Aleyhi ve Sellem'in: \"Ben cevamiul kelim (yani çok derin anlamlar içeren kısa ifadeler) ile gönder"
+    },
+    {
+      "id": "takti-0195",
+      "leadHadithNumber": 2992,
+      "hadithCount": 6,
+      "bookCount": 5,
+      "books": [
+        56,
+        64,
+        80,
+        82,
+        97
+      ],
+      "members": [
+        2992,
+        4205,
+        6384,
+        6409,
+        6610,
+        7386
+      ],
+      "previewTr": "Ebu Musa el-Eş'ari r.a. anlatıyor: \"Biz Resulullah Sallallahu Aleyhi ve Sellem ile birlikte idik. Yolculuğumuz sırasında bir vadiden geçtiği"
+    },
+    {
+      "id": "takti-0196",
+      "leadHadithNumber": 3027,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        56,
+        57,
+        61,
+        83
+      ],
+      "members": [
+        3027,
+        3028,
+        3120,
+        3618,
+        6630
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den nakledildiğine göre Nebi Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Kisra helak olup gitti. Ondan sonra da artık b"
+    },
+    {
+      "id": "takti-0197",
+      "leadHadithNumber": 3043,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        56,
+        63,
+        64,
+        79
+      ],
+      "members": [
+        3043,
+        3804,
+        4121,
+        6262
+      ],
+      "previewTr": "Ebu Said el-Hudri r.a.'in şöyle dediği nakledilmiştir: \"Kureyza oğulları Yahudileri Sa'd İbn Muaz'ın vereceği kararı kabul edeceklerini bild"
+    },
+    {
+      "id": "takti-0198",
+      "leadHadithNumber": 3045,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        56,
+        64,
+        97
+      ],
+      "members": [
+        3045,
+        3989,
+        4086,
+        7402
+      ],
+      "previewTr": "Ebu Hureyre r.a.'in şöyle dediği nakledilmiştir: \"Resulullah Sallallahu Aleyhi ve Sellem on kişilik küçük bir birlik oluşturdu ve bunları ca"
+    },
+    {
+      "id": "takti-0199",
+      "leadHadithNumber": 3070,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        56,
+        64
+      ],
+      "members": [
+        3070,
+        4101,
+        4102
+      ],
+      "previewTr": "Cabir İbn Abdullah r.a.'ın şöyle dediği nakledilmiştir: \"(Hendek savaşı için hazırlıkların yapıldığı sırada) Resulullah Sallallahu Aleyhi ve"
+    },
+    {
+      "id": "takti-0200",
+      "leadHadithNumber": 3083,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        56,
+        64
+      ],
+      "members": [
+        3083,
+        4426,
+        4427
+      ],
+      "previewTr": "Saib İbn Yezıd şöyle demiştir: \"Biz çocuklarla birlikte Resulullah Sallallahu Aleyhi ve Sellem'i karşılamak üzere Veda Tepesine gitmiştik. \""
+    },
+    {
+      "id": "takti-0201",
+      "leadHadithNumber": 3092,
+      "hadithCount": 6,
+      "bookCount": 4,
+      "books": [
+        57,
+        62,
+        64,
+        85
+      ],
+      "members": [
+        3092,
+        3093,
+        3711,
+        4035,
+        4240,
+        6725
+      ],
+      "previewTr": "Urve İbnü'z-Zübeyr, Hz. Aişe'nin şöyle dediğini nakletmiştir: \"ResuluIlah Sallallahu Aleyhi ve Sellem vefat ettikten sonra Allah'ın kendisin"
+    },
+    {
+      "id": "takti-0202",
+      "leadHadithNumber": 3141,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        57,
+        64
+      ],
+      "members": [
+        3141,
+        3964,
+        3988
+      ],
+      "previewTr": "Salih İbn İbrahim İbn Abdurrahman İbn Avf - İbrahim İbn Abdurrahman (babası) - Abdurrahman İbn Avf (dedesi) yoluyla nakledilen rivayette Abd"
+    },
+    {
+      "id": "takti-0203",
+      "leadHadithNumber": 3167,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        58,
+        89,
+        96
+      ],
+      "members": [
+        3167,
+        6944,
+        7348
+      ],
+      "previewTr": "Ebu Hureyre r.a.'in şöyle dediği nakledilmiştir: \"Birgün biz mescidde iken Resulullah Sallallahu Aleyhi ve Sellem: \"Haydi Yahudilerin üzerin"
+    },
+    {
+      "id": "takti-0204",
+      "leadHadithNumber": 3188,
+      "hadithCount": 5,
+      "bookCount": 4,
+      "books": [
+        58,
+        78,
+        90,
+        92
+      ],
+      "members": [
+        3188,
+        6177,
+        6178,
+        6966,
+        7111
+      ],
+      "previewTr": "Abdullah İbn Ömer r.a. şöyle demiştir: \"Resulullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu işittim: \"Sözünde durmayıp hıyanet eden "
+    },
+    {
+      "id": "takti-0205",
+      "leadHadithNumber": 3190,
+      "hadithCount": 13,
+      "bookCount": 3,
+      "books": [
+        59,
+        64,
+        97
+      ],
+      "members": [
+        3190,
+        3191,
+        3192,
+        3193,
+        3194,
+        4365,
+        4386,
+        7404,
+        7412,
+        7418,
+        7453,
+        7553,
+        7554
+      ],
+      "previewTr": "İmran İbn Husayn r.a.'ın şöyle dediği nakledilmiştir: \"Temim oğullarından bir grup Nebi Sallallahu Aleyhi ve Sellem'in yanına gelmişlerdi. R"
+    },
+    {
+      "id": "takti-0206",
+      "leadHadithNumber": 3199,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        59,
+        65,
+        97
+      ],
+      "members": [
+        3199,
+        4802,
+        4803,
+        7424,
+        7433
+      ],
+      "previewTr": "Ebu Zer'den nakledilmiştir: \"Nebi Sallallahu Aleyhi ve Sellem bir gün bana güneş batınca: \"Güneşin nereye gittiğini biliyor musun?\" diye sor"
+    },
+    {
+      "id": "takti-0207",
+      "leadHadithNumber": 3209,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        59,
+        78,
+        97
+      ],
+      "members": [
+        3209,
+        6040,
+        7485
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den nakledildiğine göre Nebi Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Allah bir kulunu sevdiği zaman Cebrail'e şöyle"
+    },
+    {
+      "id": "takti-0208",
+      "leadHadithNumber": 3217,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        59,
+        62,
+        78,
+        79
+      ],
+      "members": [
+        3217,
+        3768,
+        6201,
+        6249
+      ],
+      "previewTr": "Hz. Aişe'nin şöyle dediği nakledilmiştir:\"Bir gün Resulullah Sallallahu Aleyhi ve Sellem bana: 'Ey Aişe, işte Cebrail عليك السلام sana selam"
+    },
+    {
+      "id": "takti-0209",
+      "leadHadithNumber": 3286,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        59,
+        60,
+        65
+      ],
+      "members": [
+        3286,
+        3431,
+        4548
+      ],
+      "previewTr": "Ebu Hureyre r.a.'in naklettiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Şeytan, doğumu sırasında her çocuğun iki ya"
+    },
+    {
+      "id": "takti-0210",
+      "leadHadithNumber": 3290,
+      "hadithCount": 6,
+      "bookCount": 5,
+      "books": [
+        59,
+        63,
+        64,
+        83,
+        87
+      ],
+      "members": [
+        3290,
+        3824,
+        4065,
+        6668,
+        6883,
+        6890
+      ],
+      "previewTr": "Hz. Aişe r.anha anlatıyor: \"Uhud savaşında müşrikler hezimete uğramışlardı. Bu sırada İblis Müslümanlara: 'Ey Allah'ın kulları, arkanızdakil"
+    },
+    {
+      "id": "takti-0211",
+      "leadHadithNumber": 3292,
+      "hadithCount": 9,
+      "bookCount": 4,
+      "books": [
+        59,
+        65,
+        76,
+        91
+      ],
+      "members": [
+        3292,
+        4579,
+        5747,
+        6984,
+        6986,
+        6995,
+        6996,
+        7005,
+        7044
+      ],
+      "previewTr": "Abdullah İbn Ebu Katade'nin babası Ebu Katade'den naklettiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Salih rüya Al"
+    },
+    {
+      "id": "takti-0212",
+      "leadHadithNumber": 3297,
+      "hadithCount": 5,
+      "bookCount": 2,
+      "books": [
+        59,
+        64
+      ],
+      "members": [
+        3297,
+        3298,
+        3310,
+        3312,
+        4016
+      ],
+      "previewTr": "Abdullah İbn Ömer anlatıyor: \"Resulullah Sallallahu Aleyhi ve Sellem'in minberde hutbe irad ederken şunları söylediğini duydum: \"Yılanları ö"
+    },
+    {
+      "id": "takti-0213",
+      "leadHadithNumber": 3335,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        60,
+        87
+      ],
+      "members": [
+        3335,
+        6867
+      ],
+      "previewTr": "Abdullah (b. Mes'ud) dedi ki: Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Haksızca öldürülen her bir nefsin, günahından bir p"
+    },
+    {
+      "id": "takti-0214",
+      "leadHadithNumber": 3346,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        60,
+        61,
+        92
+      ],
+      "members": [
+        3346,
+        3598,
+        7059,
+        7135
+      ],
+      "previewTr": "Cahş kızı Zeyneb r.anha'dan rivayete göre Nebi Sallallahu Aleyhi ve Sellem onun yanına dehşete kapılmış bir halde girdi. Bu arada şöyle diyo"
+    },
+    {
+      "id": "takti-0215",
+      "leadHadithNumber": 3349,
+      "hadithCount": 8,
+      "bookCount": 3,
+      "books": [
+        60,
+        65,
+        81
+      ],
+      "members": [
+        3349,
+        3447,
+        4625,
+        4626,
+        4740,
+        6524,
+        6525,
+        6526
+      ],
+      "previewTr": "İbn Abbas r.a.'dan rivayete göre Nebi Sallallahu Aleyhi ve Sellem şöyle buyurdu: \"Sizler çıplak ayaklı, elbisesiz ve sünnetsiz olarak haşred"
+    },
+    {
+      "id": "takti-0216",
+      "leadHadithNumber": 3370,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        60,
+        65
+      ],
+      "members": [
+        3370,
+        4797
+      ],
+      "previewTr": "Abdurrahman b. Ebi Leyla'dan dedi ki: Ka'b b. Ucre ile karşılaştım. Dedi ki: Nebi Sallallahu Aleyhi ve Sellem'den işitmiş olduğum bir hediye"
+    },
+    {
+      "id": "takti-0217",
+      "leadHadithNumber": 3372,
+      "hadithCount": 5,
+      "bookCount": 2,
+      "books": [
+        60,
+        65
+      ],
+      "members": [
+        3372,
+        3375,
+        3387,
+        4537,
+        4694
+      ],
+      "previewTr": "Ebu Hureyre r.a.'dan rivayete göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurdu: \"Şüpheye düşmek İbrahim'den çok bizim hakkımızdır. "
+    },
+    {
+      "id": "takti-0218",
+      "leadHadithNumber": 3395,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        60,
+        65,
+        97
+      ],
+      "members": [
+        3395,
+        3396,
+        3413,
+        4630,
+        7539
+      ],
+      "previewTr": "Nebiimizin amcasının oğlundan -İbn Abbas'ı kastediyor-; Nebi Sallallahu Aleyhi ve Sellem'den şöyle buyurduğunu rivayet etmiştir: \"Hiçbir kul"
+    },
+    {
+      "id": "takti-0219",
+      "leadHadithNumber": 3551,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        61,
+        77
+      ],
+      "members": [
+        3551,
+        5848
+      ],
+      "previewTr": "Bera' bin Azib r.a. dedi ki: \"Nebi Sallallahu Aleyhi ve Sellem omuzları arası geniş, uzun’a yakın orta boylu idi. Kulak yumuşaklarına kadar "
+    },
+    {
+      "id": "takti-0220",
+      "leadHadithNumber": 3604,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        61
+      ],
+      "members": [
+        3604,
+        3605
+      ],
+      "previewTr": "Ebu Hureyre r.a. dedi ki: \"Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurdu: Kureyş'in bu kolu insanları helak edecektir. Bize ne emrede"
+    },
+    {
+      "id": "takti-0221",
+      "leadHadithNumber": 3606,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        61
+      ],
+      "members": [
+        3606,
+        3607
+      ],
+      "previewTr": "Huzeyfe r.a. diyor ki: \"İnsanlar Resulullah Sallallahu Aleyhi ve Sellem'e hayra dair sorarlardı. Ben de bana yetişir korkusuyla şerre dair o"
+    },
+    {
+      "id": "takti-0222",
+      "leadHadithNumber": 3616,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        61,
+        75
+      ],
+      "members": [
+        3616,
+        5656,
+        5662
+      ],
+      "previewTr": "İbn Abbas r.a.'dan rivayete göre \"Nebi Sallallahu Aleyhi ve Sellem hasta ziyaretinde bulunmak üzere bedevi bir arabın yanına girdi. Nebi Sal"
+    },
+    {
+      "id": "takti-0223",
+      "leadHadithNumber": 3625,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        61,
+        64,
+        65
+      ],
+      "members": [
+        3625,
+        3626,
+        4294,
+        4430,
+        4969
+      ],
+      "previewTr": "İbn Abbas dedi ki: \"Ömer b. el-Hattab r.a., İbn Abbas'ı kendisine yakın tutardı. Abdurrahman b. Avf ona: Bizim onun gibi çocuklarımız var, d"
+    },
+    {
+      "id": "takti-0224",
+      "leadHadithNumber": 3631,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        61,
+        67
+      ],
+      "members": [
+        3631,
+        5161
+      ],
+      "previewTr": "Cabir r.a. dedi ki: \"Nebi Sallallahu Aleyhi ve Sellem sizin saçaklı yaygılarınız var mı, diye sordu. Ben: Bizim saçaklı yaygılarımız nereden"
+    },
+    {
+      "id": "takti-0225",
+      "leadHadithNumber": 3653,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        62,
+        63,
+        65
+      ],
+      "members": [
+        3653,
+        3922,
+        4663
+      ],
+      "previewTr": "Ebu Bekir r.a. dedi ki: \"Ben Nebi ile birlikte mağaradayken ona: Eğer onlardan birisi ayağının ucuna bakacak olsa şüphesiz bizi görecektir, "
+    },
+    {
+      "id": "takti-0226",
+      "leadHadithNumber": 3655,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        62
+      ],
+      "members": [
+        3655,
+        3697
+      ],
+      "previewTr": "İbn Ömer r.a. dedi ki: \"Biz insanlar (ashab) arasında Nebi zamanında kimin hayırlı olduğunun sıralamasını yapar, önce Ebu Bekir'in sonra Öme"
+    },
+    {
+      "id": "takti-0227",
+      "leadHadithNumber": 3659,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        62,
+        93
+      ],
+      "members": [
+        3659,
+        7220
+      ],
+      "previewTr": "Muhammed b. Cubeyr b. Mut'im, dedi ki: \"Bir kadın Nebi Sallallahu Aleyhi ve Sellem'e geldi. Ona daha sonra yanına dönmesini emretti. Kadın -"
+    },
+    {
+      "id": "takti-0228",
+      "leadHadithNumber": 4005,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        64,
+        67
+      ],
+      "members": [
+        4005,
+        5122,
+        5129
+      ],
+      "previewTr": "Salim b. Abdullah'tan rivayete göre o Abdullah b. Ömer r.a.'ın Ömer b. el-Hatalb'dan şunu anlatmaktadır: Ömer'in kızı Hafsa Resulullah Salla"
+    },
+    {
+      "id": "takti-0229",
+      "leadHadithNumber": 4474,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        65,
+        66
+      ],
+      "members": [
+        4474,
+        4647,
+        4703,
+        5006
+      ],
+      "previewTr": "Ebu Saıd İbnu'l-Mualla'dan şöyle dediği nakledilmiştir: Mescidde namaz kılıyordum. O sırada Hz. Nebi Sallallahu Aleyhi ve Sellem beni yanına"
+    },
+    {
+      "id": "takti-0230",
+      "leadHadithNumber": 4477,
+      "hadithCount": 7,
+      "bookCount": 5,
+      "books": [
+        65,
+        78,
+        86,
+        87,
+        97
+      ],
+      "members": [
+        4477,
+        4761,
+        6001,
+        6811,
+        6861,
+        7520,
+        7532
+      ],
+      "previewTr": "Abdullah İbn Mes'lid'dan rivayet edildiğine göre, o şöyle demiştir: Nebi Sallallahu Aleyhi ve Sellem'e 'Allah katında en büyük günah hangisi"
+    },
+    {
+      "id": "takti-0231",
+      "leadHadithNumber": 4478,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        65,
+        76
+      ],
+      "members": [
+        4478,
+        4639,
+        5708
+      ],
+      "previewTr": "Said bin Zeyd Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğunu nakletmiştir: \"Kem'e (kızılımtırak beyaz mantar), kudret helvası türünde"
+    },
+    {
+      "id": "takti-0232",
+      "leadHadithNumber": 4522,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        65,
+        80
+      ],
+      "members": [
+        4522,
+        6389
+      ],
+      "previewTr": "Enes'ten rivayet edildiğine göre Nebi Sallallahu Aleyhi ve Sellem şu şekilde dua ederdi: Ey Rabbimiz! Bize dünyada da iyilik ver, ahirette d"
+    },
+    {
+      "id": "takti-0233",
+      "leadHadithNumber": 4529,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        65,
+        67,
+        68
+      ],
+      "members": [
+        4529,
+        5130,
+        5330,
+        5331
+      ],
+      "previewTr": "Hasan'dan şöyle nakledilmiştir: \"Kocası, Ma'kıl İbn Yesar'ın kızkardeşini boşamıştı. İddeti doluncaya kadar da ona dönmemişti. Sonra tekrar "
+    },
+    {
+      "id": "takti-0234",
+      "leadHadithNumber": 4532,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        65
+      ],
+      "members": [
+        4532,
+        4910
+      ],
+      "previewTr": "Muhammed İbn Sirin'den şöyle dediği rivayet edilmiştir: Ensarın ileri gelenlerinin oluşturduğu bir mecliste bulundum. Aralarında Abdurrahman"
+    },
+    {
+      "id": "takti-0235",
+      "leadHadithNumber": 4614,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        65,
+        83
+      ],
+      "members": [
+        4614,
+        6621
+      ],
+      "previewTr": "Hz. Aişe'den rivayet edildiğine göre, babası [Ebu Bekir], Allah Teala yemin keffareti hakkında ayet indirinceye kadar hiçbir yeminini bozmam"
+    },
+    {
+      "id": "takti-0236",
+      "leadHadithNumber": 4615,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        65,
+        67
+      ],
+      "members": [
+        4615,
+        5071,
+        5075
+      ],
+      "previewTr": "Abdullah'tan rivayet edildiğine göre, o şöyle demiştir: Nebi Sallallahu Alyhi ve Sellem ile birlikte askerı seferler düzenlerdik. Yanımızda "
+    },
+    {
+      "id": "takti-0237",
+      "leadHadithNumber": 4619,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        65,
+        74,
+        96
+      ],
+      "members": [
+        4619,
+        5581,
+        5588,
+        5589,
+        7337
+      ],
+      "previewTr": "İbn Ömer'den rivayet edildiğine göre, o şöyle demiştir: Hz. Ömer'in Allah Resölü'nün sallallahu aleyhi ve sellem minberinde şöyle söylediğin"
+    },
+    {
+      "id": "takti-0238",
+      "leadHadithNumber": 4628,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        65,
+        96
+      ],
+      "members": [
+        4628,
+        7313
+      ],
+      "previewTr": "Cabir'den rivayet edildiğine göre, o şöyle demiştir: \"De ki: Allah'ın, size üstünüzden (gökten) azap göndermeye gücü yeter ... \" ayeti indiğ"
+    },
+    {
+      "id": "takti-0239",
+      "leadHadithNumber": 4652,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        65
+      ],
+      "members": [
+        4652,
+        4653
+      ],
+      "previewTr": "İbn Abbas'tan şöyle dediği rivayet edilmiştir: \"Eğer sizden sabırlı yirmi kişi bulunursa, iki yüze (kafire) galip gelirler. Eğer sizden yüzk"
+    },
+    {
+      "id": "takti-0240",
+      "leadHadithNumber": 4701,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        65,
+        97
+      ],
+      "members": [
+        4701,
+        4800,
+        7481
+      ],
+      "previewTr": "Ebu Hureyre bu rivayet i Nebi Sallallahu Aleyhi ve Sellem'e ulaştırdI. Allah Resulü Sallallahu Aleyhi ve Sellem şöyle buyurdu: Allah Teala s"
+    },
+    {
+      "id": "takti-0241",
+      "leadHadithNumber": 4722,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        65,
+        97
+      ],
+      "members": [
+        4722,
+        7490,
+        7525,
+        7547
+      ],
+      "previewTr": "İbn Abbas'tan \"Namazında yüksek sesle okuma, onda sesini fazla da kısma\" ayeti hakkında şöyle söylediği rivayet edilmiştir: Nebi Sallallahu "
+    },
+    {
+      "id": "takti-0242",
+      "leadHadithNumber": 4723,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        65,
+        80,
+        97
+      ],
+      "members": [
+        4723,
+        6327,
+        7526
+      ],
+      "previewTr": "Hişam, babası kanalıyla Hz. Aişe'nin şöyle söylediğini nakletmiştir: \"Bu ayet [İsra 171110] dua hakkında inmiştir.\""
+    },
+    {
+      "id": "takti-0243",
+      "leadHadithNumber": 4748,
+      "hadithCount": 6,
+      "bookCount": 3,
+      "books": [
+        65,
+        68,
+        85
+      ],
+      "members": [
+        4748,
+        5306,
+        5313,
+        5314,
+        5315,
+        6748
+      ],
+      "previewTr": "İbn Ömer'den rivayet edildiğine göre, Nebi Sallallahu Aleyhi ve Sellem döneminde bir adam, hanımını zina yapmakla suçlamış ve onun çocuğunun"
+    },
+    {
+      "id": "takti-0244",
+      "leadHadithNumber": 4785,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        65
+      ],
+      "members": [
+        4785,
+        4786
+      ],
+      "previewTr": "Nebi s.a.v.'in eşi Aişe r.anha validemizden rivayet edildiğine göre, Allah Teala Hz. Nebi'e, eşlerine dünya ve ahiret arasında seçimde bulun"
+    },
+    {
+      "id": "takti-0245",
+      "leadHadithNumber": 4787,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        65,
+        97
+      ],
+      "members": [
+        4787,
+        7420
+      ],
+      "previewTr": "Enes İbn Malik'ten şöyle dediği rivayet edilmiştir: \"Allah'ın ortaya çıkaracağı şeyi, insanlardan çekinerek içinde gizliyordun,\" ayeti Zeyne"
+    },
+    {
+      "id": "takti-0246",
+      "leadHadithNumber": 4798,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        65,
+        80
+      ],
+      "members": [
+        4798,
+        6358
+      ],
+      "previewTr": "Ebu Said-i Hudri r.a.'den şöyle dediği rivayet edilmiştir: Hz. Nebi'e \"Ey Allah'ın Elçisi! Bu, selam, bunu anladık. Ancak sana nasıl salavat"
+    },
+    {
+      "id": "takti-0247",
+      "leadHadithNumber": 4811,
+      "hadithCount": 5,
+      "bookCount": 2,
+      "books": [
+        65,
+        97
+      ],
+      "members": [
+        4811,
+        7414,
+        7415,
+        7451,
+        7513
+      ],
+      "previewTr": "Abdullah r.a.'dan rivayet edildiğine göre, o şöyle demiştir: Yahudi alimlerinden biri Resulullah Sallallahu Aleyhi ve Sellem'e gelip \"Ey Muh"
+    },
+    {
+      "id": "takti-0248",
+      "leadHadithNumber": 4816,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        65,
+        97
+      ],
+      "members": [
+        4816,
+        4817,
+        7521
+      ],
+      "previewTr": "İbn Mes'ud'dan rivayet edildiğine göre, o \"Siz ne kulaklarınızın, ne gözlerinizin, ne de derilerinizin aleyhinize şahitlik etmesinden sakını"
+    },
+    {
+      "id": "takti-0249",
+      "leadHadithNumber": 4826,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        65,
+        78,
+        97
+      ],
+      "members": [
+        4826,
+        6181,
+        7491
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den Resulullah Sallallahu Aleyhi ve Sellem'in şöyle buyurduğu rivayet edilmiştir: Allah Teala şöyle buyurdu: \"İnsanoğlu ban"
+    },
+    {
+      "id": "takti-0250",
+      "leadHadithNumber": 4828,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        65,
+        78
+      ],
+      "members": [
+        4828,
+        4829,
+        6092
+      ],
+      "previewTr": "Aişe r.anha'dan şöyle söylediği rivayet edilmiştir: Ben Hz. Nebi'in küçük dilini göreceğim şekilde güldüğünü görmedim. Zira o, tebessüm eder"
+    },
+    {
+      "id": "takti-0251",
+      "leadHadithNumber": 4860,
+      "hadithCount": 4,
+      "bookCount": 4,
+      "books": [
+        65,
+        78,
+        79,
+        83
+      ],
+      "members": [
+        4860,
+        6107,
+        6301,
+        6650
+      ],
+      "previewTr": "Ebu Hureyre'den rivayet edildiğine göre, Nebi Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Kim yemin eder ve yemininde 'Lat ve Uzza hakkı"
+    },
+    {
+      "id": "takti-0252",
+      "leadHadithNumber": 4900,
+      "hadithCount": 5,
+      "bookCount": 1,
+      "books": [
+        65
+      ],
+      "members": [
+        4900,
+        4901,
+        4902,
+        4903,
+        4904
+      ],
+      "previewTr": "Zeyd İbn Erkam r.a.'ın şöyle söylediği rivayet edilmiştir: Bir gazvede idim. Abdullah İbn Ubey'in \"Allah Resıılü'nün yanında bulunanlara, on"
+    },
+    {
+      "id": "takti-0253",
+      "leadHadithNumber": 4912,
+      "hadithCount": 10,
+      "bookCount": 8,
+      "books": [
+        65,
+        67,
+        68,
+        70,
+        74,
+        76,
+        83,
+        90
+      ],
+      "members": [
+        4912,
+        5216,
+        5267,
+        5268,
+        5431,
+        5599,
+        5614,
+        5682,
+        6691,
+        6972
+      ],
+      "previewTr": "Aişe r.anha'nın şöyle dediği rivayet edilmiştir: Allah Resulü Sallallahu Aleyhi ve Sellem Zeyneb binti Cahş'ın yanında bal şerbeti içerdi ve"
+    },
+    {
+      "id": "takti-0254",
+      "leadHadithNumber": 4932,
+      "hadithCount": 2,
+      "bookCount": 1,
+      "books": [
+        65
+      ],
+      "members": [
+        4932,
+        4933
+      ],
+      "previewTr": "Abdurrahman İbn Abbas r.a.'ın şöyle söylediği rivayet edilmiştir. İbn Abbas'ın şu ayeti ...........inneha termi bişerarin ke'l-kasari şeklin"
+    },
+    {
+      "id": "takti-0255",
+      "leadHadithNumber": 4966,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        65,
+        81
+      ],
+      "members": [
+        4966,
+        6578
+      ],
+      "previewTr": "İbn Abbas r.a.'ın Kevser hakkında şöyle söylediği rivayet edilmiştir: Kevser, Allah'ın Hz. Nebi'e verdiği hayırdır. Ebu Bişr de şöyle demişt"
+    },
+    {
+      "id": "takti-0256",
+      "leadHadithNumber": 5020,
+      "hadithCount": 4,
+      "bookCount": 3,
+      "books": [
+        66,
+        70,
+        97
+      ],
+      "members": [
+        5020,
+        5059,
+        5427,
+        7560
+      ],
+      "previewTr": "Ebu Musa el-Eş'ari'den Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğu rivayet edilmiştir: \"Kur'an okuyan kimse, turunçgillere benzer. H"
+    },
+    {
+      "id": "takti-0257",
+      "leadHadithNumber": 5060,
+      "hadithCount": 4,
+      "bookCount": 2,
+      "books": [
+        66,
+        96
+      ],
+      "members": [
+        5060,
+        5061,
+        7364,
+        7365
+      ],
+      "previewTr": "Cündeb İbn Abdullah'tan Nebi Sallallahu Aleyhi ve Sellem'in şöyle buyurduğu rivayet edilmiştir: \"Kalpleriniz birleştiği sürece Kur'an okuyun"
+    },
+    {
+      "id": "takti-0258",
+      "leadHadithNumber": 5112,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        67,
+        90
+      ],
+      "members": [
+        5112,
+        6960
+      ],
+      "previewTr": "İbn Ömer r.a.'dan rivayete göre \"Rasulullah (Sallallahu Aleyhi ve Sellem) şiğar evliliğini yasaklamıştır. Şiğar ise aralarında mehir olmaksı"
+    },
+    {
+      "id": "takti-0259",
+      "leadHadithNumber": 5136,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        67,
+        90
+      ],
+      "members": [
+        5136,
+        6968,
+        6970
+      ],
+      "previewTr": "Ebu Hureyre r.a.'den rivayete göre Nebi Sallallahu Aleyhi ve Sellem şöyle buyurdu: \"Dul kadın'ın emri alınmadan başkasıyla nikahı kıyılmadığ"
+    },
+    {
+      "id": "takti-0260",
+      "leadHadithNumber": 5137,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        67,
+        89,
+        90
+      ],
+      "members": [
+        5137,
+        6946,
+        6971
+      ],
+      "previewTr": "Aişe r.anha'dan, şöyle dediği rivayet edilmiştir: \"Ey Allah'ın Rasulü, bakire kız utanır. Allah Rasulü: Onun rızası susmasıdır, diye buyurdu"
+    },
+    {
+      "id": "takti-0261",
+      "leadHadithNumber": 5375,
+      "hadithCount": 3,
+      "bookCount": 3,
+      "books": [
+        70,
+        79,
+        81
+      ],
+      "members": [
+        5375,
+        6246,
+        6452
+      ],
+      "previewTr": "Eba. Hureyre'den, dedi ki: \"Aşırı derecede bitkin düşmüştüm. Ömer b. el-Hattab ile karşılaştım. Ondan Allah'ın kitabından bir ayeti bana oku"
+    },
+    {
+      "id": "takti-0262",
+      "leadHadithNumber": 5671,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        75,
+        80
+      ],
+      "members": [
+        5671,
+        6351
+      ],
+      "previewTr": "Enes b. Malik r.a.'dan rivayete göre Nebi Sallallahu Aleyhi ve Sellem şöyle buyurdu: \"Sakın sizden biriniz kendisine gelip çatan bir zarar v"
+    },
+    {
+      "id": "takti-0263",
+      "leadHadithNumber": 5672,
+      "hadithCount": 5,
+      "bookCount": 3,
+      "books": [
+        75,
+        80,
+        81
+      ],
+      "members": [
+        5672,
+        6349,
+        6350,
+        6430,
+        6431
+      ],
+      "previewTr": "Kays b. Ebi Hazim'den: \"Bizler Habbab'a hasta ziyaretinde bulunmak üzere huzuruna girdik. -Yedi defa dağlanmış idi.- Dedi ki: Daha önce geçi"
+    },
+    {
+      "id": "takti-0264",
+      "leadHadithNumber": 6019,
+      "hadithCount": 3,
+      "bookCount": 2,
+      "books": [
+        78,
+        81
+      ],
+      "members": [
+        6019,
+        6135,
+        6476
+      ],
+      "previewTr": "Ebu Şureyh el-Adevı'den, dedi ki: \"Nebi Sallallahu Aleyhi ve Sellem'in konuşup da şöyle buyurduğunu kulaklarım duydu, gözlerim gördü: Allah'"
+    },
+    {
+      "id": "takti-0265",
+      "leadHadithNumber": 6596,
+      "hadithCount": 2,
+      "bookCount": 2,
+      "books": [
+        82,
+        97
+      ],
+      "members": [
+        6596,
+        7551
+      ],
+      "previewTr": "İmran b. Husayn şöyle rivayet etmiştir: Bir adam \"Ey Allah'ın Resulü, cennet ehlinin ve cehennem ehlinin kimler oldukları bilinebilir mi?\" d"
+    }
+  ]
+}

@@ -1,0 +1,1956 @@
+{
+  "title": "Sahîh-i Buhârî — Bağlantılı Hadis ve Bilgi Ağı",
+  "editionSource": "Dâr İbn Kesîr (Dımaşk–Beyrut, 1423/2002, tek cilt, 1.944 sayfa, 79565.pdf)",
+  "arabicDatabaseSource": "fawazahmed0/hadith-api (ara-bukhari.min.json)",
+  "turkishDatabaseSource": "fawazahmed0/hadith-api (tur-bukhari.min.json) + doğrulanmış Arapça doğrudan yama",
+  "babTitlesSource": "Sünnetimiz.com (https://sunnetimiz.com/api/v1) — Kaynak: Sünnetimiz.com",
+  "externalResearchPlatform": "https://www.hadisveritabani.info (telif ve kullanım koşulları gereği yalnızca dış bağlantı)",
+  "generatedAt": "2026-12-31T14:53:07.762Z",
+  "totals": {
+    "books": 97,
+    "babs": 4049,
+    "hadiths": 7589,
+    "pdfPages": 1944,
+    "pdfParts": 99,
+    "taktiClusters": 265,
+    "bookGraphEdges": 724
+  },
+  "turkishSourceBreakdown": {
+    "hadith-db": 7521,
+    "hadith-db-unmerged": 7,
+    "hadith-db-grouped": 6,
+    "arabic-direct-patch": 55
+  },
+  "babTitleBreakdown": {
+    "sunnetimiz": 3713,
+    "bab-patch": 250,
+    "generic-summary": 86
+  },
+  "categories": [
+    {
+      "id": "vahiy-iman-ilim",
+      "order": 1,
+      "titleTr": "Vahiy, İman ve İlim",
+      "subtitleTr": "Risâletin başlangıcı, inanç esasları ve ilim adabı",
+      "bookRange": [
+        1,
+        3
+      ],
+      "symbolKey": "octagram-star"
+    },
+    {
+      "id": "ibadetler",
+      "order": 2,
+      "titleTr": "İbadetler",
+      "subtitleTr": "Tahâretten namaza, zekâttan hac ve oruca kulluk esasları",
+      "bookRange": [
+        4,
+        33
+      ],
+      "symbolKey": "mihrab-lamp"
+    },
+    {
+      "id": "muamelat-iktisat",
+      "order": 3,
+      "titleTr": "Hayat, Aile ve İktisat (Muâmelât)",
+      "subtitleTr": "Alışveriş, ortaklık, emanet, adalet ve toplumsal sözleşmeler",
+      "bookRange": [
+        34,
+        55
+      ],
+      "symbolKey": "scales-wheat"
+    },
+    {
+      "id": "cihad-tarih-tefsir",
+      "order": 4,
+      "titleTr": "Cihad, Tarih, Siyer ve Tefsir",
+      "subtitleTr": "Yaratılış, peygamberler, ashab, gazveler ve Kur’ân tefsiri",
+      "bookRange": [
+        56,
+        66
+      ],
+      "symbolKey": "parchment-caravan"
+    },
+    {
+      "id": "aile-ahlak-rikak",
+      "order": 5,
+      "titleTr": "Aile, Ahlâk, Edeb ve Kalp Hayatı",
+      "subtitleTr": "Aile hukuku, gündelik adap, şifa, dua, zühd ve kader",
+      "bookRange": [
+        67,
+        82
+      ],
+      "symbolKey": "olive-rings"
+    },
+    {
+      "id": "hukuk-fiten-tevhid",
+      "order": 6,
+      "titleTr": "Hukuk, Fiten ve Tevhid",
+      "subtitleTr": "Yeminler, miras, yargı, kıyamet alametleri, sünnete sarılma ve tevhid",
+      "bookRange": [
+        83,
+        97
+      ],
+      "symbolKey": "hourglass-horizon"
+    }
+  ],
+  "pdfExtras": {
+    "intro": {
+      "file": "pdf-kitaplar/000-mukaddime.pdf",
+      "titleAr": "مقدمة",
+      "pdfPageStart": 1,
+      "pdfPageEnd": 6
+    },
+    "index": {
+      "file": "pdf-kitaplar/098-fihrist.pdf",
+      "titleAr": "فهرس الموضوعات",
+      "pdfPageStart": 1870,
+      "pdfPageEnd": 1944
+    }
+  },
+  "books": [
+    {
+      "id": 1,
+      "slug": "01-vahyin-baslangici",
+      "titleTr": "Vahyin Başlangıcı",
+      "titleAr": "كتاب بدء الوحي",
+      "categoryId": "vahiy-iman-ilim",
+      "symbolKey": "quill-inkwell",
+      "summaryTr": "İlk vahyin geliş şekilleri, niyet hadisi ve risâletin başlangıcına dair temel rivayetler.",
+      "hadithRange": [
+        1,
+        7
+      ],
+      "hadithCount": 7,
+      "babCount": 6,
+      "pdfFile": "pdf-kitaplar/kitap-001.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-001.json",
+      "pdfPageStart": 7,
+      "pdfPageEnd": 11
+    },
+    {
+      "id": 2,
+      "slug": "02-iman",
+      "titleTr": "İman",
+      "titleAr": "كتاب الإيمان",
+      "categoryId": "vahiy-iman-ilim",
+      "symbolKey": "octagram-star",
+      "summaryTr": "İmanın şubeleri, İslam’ın beş esası, iman-amel ilişkisi ve Cibrîl hadisi.",
+      "hadithRange": [
+        8,
+        58
+      ],
+      "hadithCount": 51,
+      "babCount": 43,
+      "pdfFile": "pdf-kitaplar/kitap-002.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-002.json",
+      "pdfPageStart": 12,
+      "pdfPageEnd": 25
+    },
+    {
+      "id": 3,
+      "slug": "03-ilim",
+      "titleTr": "İlim",
+      "titleAr": "كتاب العلم",
+      "categoryId": "vahiy-iman-ilim",
+      "symbolKey": "rahle-lantern",
+      "summaryTr": "İlim öğrenmenin fazileti, hadis rivayet usulü, yazılması ve tebliğ adabı.",
+      "hadithRange": [
+        59,
+        134
+      ],
+      "hadithCount": 76,
+      "babCount": 53,
+      "pdfFile": "pdf-kitaplar/kitap-003.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-003.json",
+      "pdfPageStart": 26,
+      "pdfPageEnd": 46
+    },
+    {
+      "id": 4,
+      "slug": "04-abdest",
+      "titleTr": "Abdest (Vudû)",
+      "titleAr": "كتاب الوضوء",
+      "categoryId": "ibadetler",
+      "symbolKey": "ewer-ripples",
+      "summaryTr": "Maddi temizlik, abdestin farzları ve sünnetleri ile tahâret hükümleri.",
+      "hadithRange": [
+        135,
+        247
+      ],
+      "hadithCount": 113,
+      "babCount": 76,
+      "pdfFile": "pdf-kitaplar/kitap-004.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-004.json",
+      "pdfPageStart": 47,
+      "pdfPageEnd": 71
+    },
+    {
+      "id": 5,
+      "slug": "05-gusul",
+      "titleTr": "Gusül",
+      "titleAr": "كتاب الغسل",
+      "categoryId": "ibadetler",
+      "symbolKey": "water-drop-bowl",
+      "summaryTr": "Boy abdestinin gerekliliği, yapılış şekli ve temizlenme adabı.",
+      "hadithRange": [
+        248,
+        293
+      ],
+      "hadithCount": 46,
+      "babCount": 29,
+      "pdfFile": "pdf-kitaplar/kitap-005.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-005.json",
+      "pdfPageStart": 72,
+      "pdfPageEnd": 81
+    },
+    {
+      "id": 6,
+      "slug": "06-hayiz",
+      "titleTr": "Hayız",
+      "titleAr": "كتاب الحيض",
+      "categoryId": "ibadetler",
+      "symbolKey": "crescent-lily",
+      "summaryTr": "Kadınların özel hâlleri ve bu dönemdeki ibadet hükümleri.",
+      "hadithRange": [
+        294,
+        333
+      ],
+      "hadithCount": 40,
+      "babCount": 31,
+      "pdfFile": "pdf-kitaplar/kitap-006.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-006.json",
+      "pdfPageStart": 82,
+      "pdfPageEnd": 91
+    },
+    {
+      "id": 7,
+      "slug": "07-teyemmum",
+      "titleTr": "Teyemmüm",
+      "titleAr": "كتاب التيمم",
+      "categoryId": "ibadetler",
+      "symbolKey": "earth-palm",
+      "summaryTr": "Su bulunmadığında veya kullanılamadığında temiz toprakla yapılan tahâret kolaylığı.",
+      "hadithRange": [
+        334,
+        348
+      ],
+      "hadithCount": 15,
+      "babCount": 9,
+      "pdfFile": "pdf-kitaplar/kitap-007.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-007.json",
+      "pdfPageStart": 92,
+      "pdfPageEnd": 97
+    },
+    {
+      "id": 8,
+      "slug": "08-namaz",
+      "titleTr": "Namaz (Salât)",
+      "titleAr": "كتاب الصلاة",
+      "categoryId": "ibadetler",
+      "symbolKey": "mihrab-lamp",
+      "summaryTr": "Namazın farziyeti, kıble, örtünme ve mescidlere dair temel hükümler.",
+      "hadithRange": [
+        349,
+        520
+      ],
+      "hadithCount": 173,
+      "babCount": 110,
+      "pdfFile": "pdf-kitaplar/kitap-008.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-008.json",
+      "pdfPageStart": 98,
+      "pdfPageEnd": 136
+    },
+    {
+      "id": 9,
+      "slug": "09-namaz-vakitleri",
+      "titleTr": "Namaz Vakitleri",
+      "titleAr": "كتاب مواقيت الصلاة",
+      "categoryId": "ibadetler",
+      "symbolKey": "sundial-rays",
+      "summaryTr": "Beş vakit namazın başlangıç ve bitiş vakitleri ile faziletli zamanlar.",
+      "hadithRange": [
+        521,
+        602
+      ],
+      "hadithCount": 82,
+      "babCount": 41,
+      "pdfFile": "pdf-kitaplar/kitap-009.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-009.json",
+      "pdfPageStart": 137,
+      "pdfPageEnd": 153
+    },
+    {
+      "id": 10,
+      "slug": "10-ezan",
+      "titleTr": "Ezan",
+      "titleAr": "كتاب الأذان",
+      "categoryId": "ibadetler",
+      "symbolKey": "minaret-crescent",
+      "summaryTr": "Ezan, kâmet, cemaatle namaz, imamlık ve namazın rükünleri.",
+      "hadithRange": [
+        603,
+        875
+      ],
+      "hadithCount": 275,
+      "babCount": 167,
+      "pdfFile": "pdf-kitaplar/kitap-010.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-010.json",
+      "pdfPageStart": 154,
+      "pdfPageEnd": 212
+    },
+    {
+      "id": 11,
+      "slug": "11-cuma",
+      "titleTr": "Cuma",
+      "titleAr": "كتاب الجمعة",
+      "categoryId": "ibadetler",
+      "symbolKey": "minbar-arch",
+      "summaryTr": "Cuma gününün fazileti, hutbe adabı ve cuma namazı hükümleri.",
+      "hadithRange": [
+        876,
+        941
+      ],
+      "hadithCount": 66,
+      "babCount": 41,
+      "pdfFile": "pdf-kitaplar/kitap-011.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-011.json",
+      "pdfPageStart": 213,
+      "pdfPageEnd": 227
+    },
+    {
+      "id": 12,
+      "slug": "12-korku-namazi",
+      "titleTr": "Korku Namazı",
+      "titleAr": "كتاب صلاة الخوف",
+      "categoryId": "ibadetler",
+      "symbolKey": "shield-crescent",
+      "summaryTr": "Savaş ve tehlike hâllerinde namazın cemaatle kılınış şekilleri.",
+      "hadithRange": [
+        942,
+        947
+      ],
+      "hadithCount": 6,
+      "babCount": 6,
+      "pdfFile": "pdf-kitaplar/kitap-012.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-012.json",
+      "pdfPageStart": 228,
+      "pdfPageEnd": 230
+    },
+    {
+      "id": 13,
+      "slug": "13-bayram-namazlari",
+      "titleTr": "Bayram Namazları (İydeyn)",
+      "titleAr": "كتاب العيدين",
+      "categoryId": "ibadetler",
+      "symbolKey": "festive-lanterns",
+      "summaryTr": "Ramazan ve Kurban bayramlarının adabı, tekbirleri ve bayram namazı.",
+      "hadithRange": [
+        948,
+        989
+      ],
+      "hadithCount": 42,
+      "babCount": 26,
+      "pdfFile": "pdf-kitaplar/kitap-013.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-013.json",
+      "pdfPageStart": 231,
+      "pdfPageEnd": 240
+    },
+    {
+      "id": 14,
+      "slug": "14-vitir",
+      "titleTr": "Vitir",
+      "titleAr": "كتاب الوتر",
+      "categoryId": "ibadetler",
+      "symbolKey": "single-candle",
+      "summaryTr": "Geceyi tekleme namazı olan vitir ve kunut duasına dair rivayetler.",
+      "hadithRange": [
+        990,
+        1004
+      ],
+      "hadithCount": 15,
+      "babCount": 7,
+      "pdfFile": "pdf-kitaplar/kitap-014.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-014.json",
+      "pdfPageStart": 241,
+      "pdfPageEnd": 243
+    },
+    {
+      "id": 15,
+      "slug": "15-yagmur-duasi",
+      "titleTr": "Yağmur Duası (İstiskâ)",
+      "titleAr": "كتاب الاستسقاء",
+      "categoryId": "ibadetler",
+      "symbolKey": "rain-cloud",
+      "summaryTr": "Kuraklık zamanlarında rahmet ve yağmur niyazı adabı.",
+      "hadithRange": [
+        1005,
+        1039
+      ],
+      "hadithCount": 35,
+      "babCount": 29,
+      "pdfFile": "pdf-kitaplar/kitap-015.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-015.json",
+      "pdfPageStart": 244,
+      "pdfPageEnd": 252
+    },
+    {
+      "id": 16,
+      "slug": "16-kusuf",
+      "titleTr": "Küsûf (Güneş ve Ay Tutulması)",
+      "titleAr": "كتاب الكسوف",
+      "categoryId": "ibadetler",
+      "symbolKey": "eclipse-orb",
+      "summaryTr": "Güneş ve ay tutulması sırasında kılınan namaz ve zikirler.",
+      "hadithRange": [
+        1040,
+        1066
+      ],
+      "hadithCount": 27,
+      "babCount": 19,
+      "pdfFile": "pdf-kitaplar/kitap-016.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-016.json",
+      "pdfPageStart": 253,
+      "pdfPageEnd": 260
+    },
+    {
+      "id": 17,
+      "slug": "17-tilavet-secdesi",
+      "titleTr": "Tilâvet Secdesi",
+      "titleAr": "كتاب سجود القرآن",
+      "categoryId": "ibadetler",
+      "symbolKey": "mushaf-arch",
+      "summaryTr": "Secde âyetleri okunduğunda veya dinlendiğinde yapılan secde hükümleri.",
+      "hadithRange": [
+        1067,
+        1079
+      ],
+      "hadithCount": 13,
+      "babCount": 12,
+      "pdfFile": "pdf-kitaplar/kitap-017.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-017.json",
+      "pdfPageStart": 261,
+      "pdfPageEnd": 263
+    },
+    {
+      "id": 18,
+      "slug": "18-namazlarin-kisaltilmasi",
+      "titleTr": "Namazların Kısaltılması (Taksîr)",
+      "titleAr": "كتاب تقصير الصلاة",
+      "categoryId": "ibadetler",
+      "symbolKey": "compass-road",
+      "summaryTr": "Yolculukta namazları kısaltma ve seferîlik ruhsatları.",
+      "hadithRange": [
+        1080,
+        1119
+      ],
+      "hadithCount": 40,
+      "babCount": 19,
+      "pdfFile": "pdf-kitaplar/kitap-018.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-018.json",
+      "pdfPageStart": 264,
+      "pdfPageEnd": 271
+    },
+    {
+      "id": 19,
+      "slug": "19-teheccud",
+      "titleTr": "Teheccüd",
+      "titleAr": "كتاب التهجد",
+      "categoryId": "ibadetler",
+      "symbolKey": "night-stars-lamp",
+      "summaryTr": "Gece ibadeti, nafile namazlar ve kuşluk namazı rivayetleri.",
+      "hadithRange": [
+        1120,
+        1187
+      ],
+      "hadithCount": 69,
+      "babCount": 36,
+      "pdfFile": "pdf-kitaplar/kitap-019.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-019.json",
+      "pdfPageStart": 272,
+      "pdfPageEnd": 286
+    },
+    {
+      "id": 20,
+      "slug": "20-mekke-medine-mescidleri",
+      "titleTr": "Mekke ve Medine Mescidlerinde Namazın Fazileti",
+      "titleAr": "كتاب فضل الصلاة في مسجد مكة والمدينة",
+      "categoryId": "ibadetler",
+      "symbolKey": "three-domes",
+      "summaryTr": "Mescid-i Harâm, Mescid-i Nebevî ve Mescid-i Aksâ’nın değeri ve fazileti.",
+      "hadithRange": [
+        1188,
+        1197
+      ],
+      "hadithCount": 10,
+      "babCount": 6,
+      "pdfFile": "pdf-kitaplar/kitap-020.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-020.json",
+      "pdfPageStart": 287,
+      "pdfPageEnd": 288
+    },
+    {
+      "id": 21,
+      "slug": "21-namazda-yapilan-hareketler",
+      "titleTr": "Namazda Yapılan Hareketler",
+      "titleAr": "كتاب العمل في الصلاة",
+      "categoryId": "ibadetler",
+      "symbolKey": "prayer-rug",
+      "summaryTr": "Namazda huşû, mubah ve mekruh davranışların sınırları.",
+      "hadithRange": [
+        1198,
+        1223
+      ],
+      "hadithCount": 27,
+      "babCount": 18,
+      "pdfFile": "pdf-kitaplar/kitap-021.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-021.json",
+      "pdfPageStart": 289,
+      "pdfPageEnd": 295
+    },
+    {
+      "id": 22,
+      "slug": "22-sehiv-secdesi",
+      "titleTr": "Sehiv Secdesi",
+      "titleAr": "كتاب السهو",
+      "categoryId": "ibadetler",
+      "symbolKey": "balance-dot",
+      "summaryTr": "Namazda yanılma, eksik veya fazla yapma hâlinde uygulanan telafi secdesi.",
+      "hadithRange": [
+        1224,
+        1236
+      ],
+      "hadithCount": 14,
+      "babCount": 9,
+      "pdfFile": "pdf-kitaplar/kitap-022.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-022.json",
+      "pdfPageStart": 296,
+      "pdfPageEnd": 299
+    },
+    {
+      "id": 23,
+      "slug": "23-cenaiz",
+      "titleTr": "Cenâiz",
+      "titleAr": "كتاب الجنائز",
+      "categoryId": "ibadetler",
+      "symbolKey": "cypress-tombstone",
+      "summaryTr": "Hasta ziyareti, cenaze namazı, defin adabı ve taziye hükümleri.",
+      "hadithRange": [
+        1237,
+        1394
+      ],
+      "hadithCount": 160,
+      "babCount": 97,
+      "pdfFile": "pdf-kitaplar/kitap-023.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-023.json",
+      "pdfPageStart": 300,
+      "pdfPageEnd": 337
+    },
+    {
+      "id": 24,
+      "slug": "24-zekat",
+      "titleTr": "Zekât",
+      "titleAr": "كتاب الزكاة",
+      "categoryId": "ibadetler",
+      "symbolKey": "scales-wheat",
+      "summaryTr": "Zekâtın farziyeti, nisab ölçüleri, fıtır sadakası ve infak ahlâkı.",
+      "hadithRange": [
+        1395,
+        1512
+      ],
+      "hadithCount": 118,
+      "babCount": 79,
+      "pdfFile": "pdf-kitaplar/kitap-024.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-024.json",
+      "pdfPageStart": 338,
+      "pdfPageEnd": 368
+    },
+    {
+      "id": 25,
+      "slug": "25-hac",
+      "titleTr": "Hac",
+      "titleAr": "كتاب الحج",
+      "categoryId": "ibadetler",
+      "symbolKey": "kaaba-compass",
+      "summaryTr": "İhram, tavaf, sa’y, Arafat, Müzdelife, Mina ve hac menâsiki.",
+      "hadithRange": [
+        1513,
+        1772
+      ],
+      "hadithCount": 260,
+      "babCount": 151,
+      "pdfFile": "pdf-kitaplar/kitap-025.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-025.json",
+      "pdfPageStart": 369,
+      "pdfPageEnd": 426
+    },
+    {
+      "id": 26,
+      "slug": "26-umre",
+      "titleTr": "Umre",
+      "titleAr": "كتاب العمرة",
+      "categoryId": "ibadetler",
+      "symbolKey": "kaaba-crescent",
+      "summaryTr": "Umrenin fazileti, vakitleri ve eda ediliş şekli.",
+      "hadithRange": [
+        1773,
+        1805
+      ],
+      "hadithCount": 33,
+      "babCount": 20,
+      "pdfFile": "pdf-kitaplar/kitap-026.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-026.json",
+      "pdfPageStart": 427,
+      "pdfPageEnd": 434
+    },
+    {
+      "id": 27,
+      "slug": "27-ihsar",
+      "titleTr": "İhsâr (Hacdan Alıkonulma)",
+      "titleAr": "كتاب المحصر",
+      "categoryId": "ibadetler",
+      "symbolKey": "closed-gate",
+      "summaryTr": "Hastalık veya engel sebebiyle hac ve umreden alıkonulma hükümleri.",
+      "hadithRange": [
+        1806,
+        1820
+      ],
+      "hadithCount": 15,
+      "babCount": 10,
+      "pdfFile": "pdf-kitaplar/kitap-027.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-027.json",
+      "pdfPageStart": 435,
+      "pdfPageEnd": 438
+    },
+    {
+      "id": 28,
+      "slug": "28-ihramda-av-cezasi",
+      "titleTr": "İhramda Av Cezası",
+      "titleAr": "كتاب جزاء الصيد",
+      "categoryId": "ibadetler",
+      "symbolKey": "gazelle-leaf",
+      "summaryTr": "İhram hâlinde ve Harem bölgesinde av yasağı ile keffâretler.",
+      "hadithRange": [
+        1821,
+        1866
+      ],
+      "hadithCount": 46,
+      "babCount": 25,
+      "pdfFile": "pdf-kitaplar/kitap-028.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-028.json",
+      "pdfPageStart": 439,
+      "pdfPageEnd": 449
+    },
+    {
+      "id": 29,
+      "slug": "29-medinenin-faziletleri",
+      "titleTr": "Medine’nin Faziletleri",
+      "titleAr": "كتاب فضائل المدينة",
+      "categoryId": "ibadetler",
+      "symbolKey": "green-dome-palm",
+      "summaryTr": "Medine-i Münevvere’nin harem oluşu, bereketi ve fazileti.",
+      "hadithRange": [
+        1867,
+        1890
+      ],
+      "hadithCount": 24,
+      "babCount": 13,
+      "pdfFile": "pdf-kitaplar/kitap-029.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-029.json",
+      "pdfPageStart": 450,
+      "pdfPageEnd": 455
+    },
+    {
+      "id": 30,
+      "slug": "30-oruc",
+      "titleTr": "Oruç (Savm)",
+      "titleAr": "كتاب الصوم",
+      "categoryId": "ibadetler",
+      "symbolKey": "crescent-date",
+      "summaryTr": "Ramazan orucu, sahur, iftar, nafile oruçlar ve orucun adabı.",
+      "hadithRange": [
+        1891,
+        2007
+      ],
+      "hadithCount": 117,
+      "babCount": 69,
+      "pdfFile": "pdf-kitaplar/kitap-030.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-030.json",
+      "pdfPageStart": 456,
+      "pdfPageEnd": 481
+    },
+    {
+      "id": 31,
+      "slug": "31-teravih-namazi",
+      "titleTr": "Terâvih Namazı",
+      "titleAr": "كتاب صلاة التراويح",
+      "categoryId": "ibadetler",
+      "symbolKey": "ramadan-lantern",
+      "summaryTr": "Ramazan gecelerinin ihyası ve teravih namazı rivayetleri.",
+      "hadithRange": [
+        2008,
+        2013
+      ],
+      "hadithCount": 6,
+      "babCount": 1,
+      "pdfFile": "pdf-kitaplar/kitap-031.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-031.json",
+      "pdfPageStart": 482,
+      "pdfPageEnd": 483
+    },
+    {
+      "id": 32,
+      "slug": "32-kadir-gecesi",
+      "titleTr": "Kadir Gecesinin Fazileti",
+      "titleAr": "كتاب فضل ليلة القدر",
+      "categoryId": "ibadetler",
+      "symbolKey": "starburst-crescent",
+      "summaryTr": "Kadir gecesinin aranması ve ihyasına dair nebevî müjdeler.",
+      "hadithRange": [
+        2014,
+        2024
+      ],
+      "hadithCount": 11,
+      "babCount": 5,
+      "pdfFile": "pdf-kitaplar/kitap-032.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-032.json",
+      "pdfPageStart": 484,
+      "pdfPageEnd": 486
+    },
+    {
+      "id": 33,
+      "slug": "33-itikaf",
+      "titleTr": "İ’tikâf",
+      "titleAr": "كتاب الاعتكاف",
+      "categoryId": "ibadetler",
+      "symbolKey": "arch-niche",
+      "summaryTr": "Mescidde tefekkür ve ibadet maksadıyla inzivaya çekilme sünneti.",
+      "hadithRange": [
+        2025,
+        2046
+      ],
+      "hadithCount": 22,
+      "babCount": 19,
+      "pdfFile": "pdf-kitaplar/kitap-033.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-033.json",
+      "pdfPageStart": 487,
+      "pdfPageEnd": 492
+    },
+    {
+      "id": 34,
+      "slug": "34-alisveris",
+      "titleTr": "Alışveriş (Büyû’)",
+      "titleAr": "كتاب البيوع",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "coin-pouch",
+      "summaryTr": "Helâl kazanç, dürüst ticaret, faiz ve aldatma yasakları.",
+      "hadithRange": [
+        2047,
+        2238
+      ],
+      "hadithCount": 193,
+      "babCount": 112,
+      "pdfFile": "pdf-kitaplar/kitap-034.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-034.json",
+      "pdfPageStart": 493,
+      "pdfPageEnd": 533
+    },
+    {
+      "id": 35,
+      "slug": "35-selem",
+      "titleTr": "Selem",
+      "titleAr": "كتاب السلم",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "wheat-measure",
+      "summaryTr": "Bedeli peşin, malı veresiye teslim edilen vadeli satış akdi.",
+      "hadithRange": [
+        2239,
+        2256
+      ],
+      "hadithCount": 20,
+      "babCount": 8,
+      "pdfFile": "pdf-kitaplar/kitap-035.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-035.json",
+      "pdfPageStart": 534,
+      "pdfPageEnd": 537
+    },
+    {
+      "id": 36,
+      "slug": "36-sufa",
+      "titleTr": "Şüf’a",
+      "titleAr": "كتاب الشفعة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "courtyard-plan",
+      "summaryTr": "Taşınmaz satışında ortak ve komşunun öncelikli alım hakkı.",
+      "hadithRange": [
+        2257,
+        2259
+      ],
+      "hadithCount": 3,
+      "babCount": 3,
+      "pdfFile": "pdf-kitaplar/kitap-036.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-036.json",
+      "pdfPageStart": 538,
+      "pdfPageEnd": 538
+    },
+    {
+      "id": 37,
+      "slug": "37-icare",
+      "titleTr": "İcâre (Kiralama)",
+      "titleAr": "كتاب الإجارة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "key-scroll",
+      "summaryTr": "İşçi-işveren hukuku, ücretin zamanında ödenmesi ve kira sözleşmeleri.",
+      "hadithRange": [
+        2260,
+        2286
+      ],
+      "hadithCount": 27,
+      "babCount": 22,
+      "pdfFile": "pdf-kitaplar/kitap-037.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-037.json",
+      "pdfPageStart": 539,
+      "pdfPageEnd": 546
+    },
+    {
+      "id": 38,
+      "slug": "38-havale",
+      "titleTr": "Havâle",
+      "titleAr": "كتاب الحوالة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "arrows-coin",
+      "summaryTr": "Borcun ödeme yükümlülüğünün başka bir kimseye devredilmesi.",
+      "hadithRange": [
+        2287,
+        2289
+      ],
+      "hadithCount": 3,
+      "babCount": 3,
+      "pdfFile": "pdf-kitaplar/kitap-038.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-038.json",
+      "pdfPageStart": 547,
+      "pdfPageEnd": 547
+    },
+    {
+      "id": 39,
+      "slug": "39-kefalet",
+      "titleTr": "Kefâlet",
+      "titleAr": "كتاب الكفالة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "linked-seals",
+      "summaryTr": "Borç ve hakların güvence altına alınması ve kefillik sorumluluğu.",
+      "hadithRange": [
+        2290,
+        2298
+      ],
+      "hadithCount": 9,
+      "babCount": 5,
+      "pdfFile": "pdf-kitaplar/kitap-039.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-039.json",
+      "pdfPageStart": 548,
+      "pdfPageEnd": 551
+    },
+    {
+      "id": 40,
+      "slug": "40-vekalet",
+      "titleTr": "Vekâlet",
+      "titleAr": "كتاب الوكالة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "wax-seal",
+      "summaryTr": "Hukuki ve mali işlerde bir başkasını temsil etme ve yetki sınırları.",
+      "hadithRange": [
+        2299,
+        2319
+      ],
+      "hadithCount": 21,
+      "babCount": 15,
+      "pdfFile": "pdf-kitaplar/kitap-040.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-040.json",
+      "pdfPageStart": 552,
+      "pdfPageEnd": 557
+    },
+    {
+      "id": 41,
+      "slug": "41-ziraat-ve-ekim",
+      "titleTr": "Ziraat ve Ekim (Müzâraa)",
+      "titleAr": "كتاب الحرث والمزارعة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "plow-sprout",
+      "summaryTr": "Tarım, ağaç dikme, ortakçılık ve üretimin fazileti.",
+      "hadithRange": [
+        2320,
+        2350
+      ],
+      "hadithCount": 31,
+      "babCount": 21,
+      "pdfFile": "pdf-kitaplar/kitap-041.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-041.json",
+      "pdfPageStart": 558,
+      "pdfPageEnd": 565
+    },
+    {
+      "id": 42,
+      "slug": "42-su-hakki-ve-musakat",
+      "titleTr": "Su Hakkı ve Müsâkât",
+      "titleAr": "كتاب الشرب والمساقاة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "well-bucket",
+      "summaryTr": "Suların ortak kullanımı, sulama önceliği ve bahçe ortaklığı.",
+      "hadithRange": [
+        2351,
+        2383
+      ],
+      "hadithCount": 33,
+      "babCount": 18,
+      "pdfFile": "pdf-kitaplar/kitap-042.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-042.json",
+      "pdfPageStart": 566,
+      "pdfPageEnd": 573
+    },
+    {
+      "id": 43,
+      "slug": "43-borclanma",
+      "titleTr": "Borçlanma (İstikrâz)",
+      "titleAr": "كتاب الاستقراض",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "ledger-quill",
+      "summaryTr": "Borç alıp verme adabı, ödeme ahlâkı ve borçluya mühlet tanıma.",
+      "hadithRange": [
+        2384,
+        2409
+      ],
+      "hadithCount": 26,
+      "babCount": 20,
+      "pdfFile": "pdf-kitaplar/kitap-043.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-043.json",
+      "pdfPageStart": 574,
+      "pdfPageEnd": 580
+    },
+    {
+      "id": 44,
+      "slug": "44-husumetler",
+      "titleTr": "Husûmetler ve Davalar",
+      "titleAr": "كتاب الخصومات",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "gavel-arch",
+      "summaryTr": "Anlaşmazlıkların çözümü, yargılama usulü ve hak arama edebi.",
+      "hadithRange": [
+        2410,
+        2425
+      ],
+      "hadithCount": 16,
+      "babCount": 10,
+      "pdfFile": "pdf-kitaplar/kitap-044.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-044.json",
+      "pdfPageStart": 581,
+      "pdfPageEnd": 584
+    },
+    {
+      "id": 45,
+      "slug": "45-lukata",
+      "titleTr": "Lukata (Buluntu Eşya)",
+      "titleAr": "كتاب في اللقطة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "lost-ring",
+      "summaryTr": "Bulunan eşya ve yitik malların korunması ve ilanı.",
+      "hadithRange": [
+        2426,
+        2439
+      ],
+      "hadithCount": 15,
+      "babCount": 12,
+      "pdfFile": "pdf-kitaplar/kitap-045.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-045.json",
+      "pdfPageStart": 585,
+      "pdfPageEnd": 589
+    },
+    {
+      "id": 46,
+      "slug": "46-mezalim-ve-gasp",
+      "titleTr": "Mezâlim ve Gasp",
+      "titleAr": "كتاب المظالم",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "broken-chain",
+      "summaryTr": "Zulüm ve kul hakkından sakınma, komşu ve yol hakları.",
+      "hadithRange": [
+        2440,
+        2482
+      ],
+      "hadithCount": 43,
+      "babCount": 34,
+      "pdfFile": "pdf-kitaplar/kitap-046.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-046.json",
+      "pdfPageStart": 590,
+      "pdfPageEnd": 601
+    },
+    {
+      "id": 47,
+      "slug": "47-sirket",
+      "titleTr": "Şirket (Ortaklık)",
+      "titleAr": "كتاب الشركة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "interlocked-squares",
+      "summaryTr": "Ticari ve mali ortaklık esasları ile hakkaniyetli paylaşım.",
+      "hadithRange": [
+        2483,
+        2507
+      ],
+      "hadithCount": 25,
+      "babCount": 16,
+      "pdfFile": "pdf-kitaplar/kitap-047.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-047.json",
+      "pdfPageStart": 602,
+      "pdfPageEnd": 607
+    },
+    {
+      "id": 48,
+      "slug": "48-rehin",
+      "titleTr": "Rehin",
+      "titleAr": "كتاب الرهن",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "sealed-chest",
+      "summaryTr": "Borca teminat olarak mal bırakılması ve rehin hükümleri.",
+      "hadithRange": [
+        2508,
+        2515
+      ],
+      "hadithCount": 8,
+      "babCount": 6,
+      "pdfFile": "pdf-kitaplar/kitap-048.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-048.json",
+      "pdfPageStart": 608,
+      "pdfPageEnd": 609
+    },
+    {
+      "id": 49,
+      "slug": "49-kole-azadi",
+      "titleTr": "Köle Azadı (İtk)",
+      "titleAr": "كتاب العتق",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "open-birdcage",
+      "summaryTr": "İnsan hürriyetine verilen değer ve azad etmenin fazileti.",
+      "hadithRange": [
+        2516,
+        2559
+      ],
+      "hadithCount": 44,
+      "babCount": 20,
+      "pdfFile": "pdf-kitaplar/kitap-049.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-049.json",
+      "pdfPageStart": 610,
+      "pdfPageEnd": 619
+    },
+    {
+      "id": 50,
+      "slug": "50-mukateb",
+      "titleTr": "Mükâteb",
+      "titleAr": "كتاب المكاتب",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "scroll-ribbon",
+      "summaryTr": "Bedel karşılığında hürriyet sözleşmesi (kitâbet) hükümleri.",
+      "hadithRange": [
+        2560,
+        2565
+      ],
+      "hadithCount": 6,
+      "babCount": 6,
+      "pdfFile": "pdf-kitaplar/kitap-050.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-050.json",
+      "pdfPageStart": 620,
+      "pdfPageEnd": 622
+    },
+    {
+      "id": 51,
+      "slug": "51-hibe-ve-hediyeler",
+      "titleTr": "Hibe ve Hediyeler",
+      "titleAr": "كتاب الهبة",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "gift-ribbon",
+      "summaryTr": "Hediyeleşmenin sevgiyi artırması, bağış ve hibeden dönme hükmü.",
+      "hadithRange": [
+        2566,
+        2636
+      ],
+      "hadithCount": 71,
+      "babCount": 36,
+      "pdfFile": "pdf-kitaplar/kitap-051.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-051.json",
+      "pdfPageStart": 623,
+      "pdfPageEnd": 639
+    },
+    {
+      "id": 52,
+      "slug": "52-sehadat",
+      "titleTr": "Şehâdât (Şahitlikler)",
+      "titleAr": "كتاب الشهادات",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "eye-scroll",
+      "summaryTr": "Adil şahitlik, yalan şahitlikten sakınma ve yeminli beyanlar.",
+      "hadithRange": [
+        2637,
+        2689
+      ],
+      "hadithCount": 53,
+      "babCount": 30,
+      "pdfFile": "pdf-kitaplar/kitap-052.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-052.json",
+      "pdfPageStart": 640,
+      "pdfPageEnd": 656
+    },
+    {
+      "id": 53,
+      "slug": "53-sulh",
+      "titleTr": "Sulh",
+      "titleAr": "كتاب الصلح",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "olive-branch",
+      "summaryTr": "Küsleri barıştırma ve anlaşmazlıkları güzellikle çözme esasları.",
+      "hadithRange": [
+        2690,
+        2710
+      ],
+      "hadithCount": 21,
+      "babCount": 14,
+      "pdfFile": "pdf-kitaplar/kitap-053.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-053.json",
+      "pdfPageStart": 657,
+      "pdfPageEnd": 663
+    },
+    {
+      "id": 54,
+      "slug": "54-sartlar",
+      "titleTr": "Şartlar (Şürût)",
+      "titleAr": "كتاب الشروط",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "contract-seal",
+      "summaryTr": "Sözleşmelerde geçerli ve geçersiz şartlar ile ahde vefa.",
+      "hadithRange": [
+        2711,
+        2737
+      ],
+      "hadithCount": 27,
+      "babCount": 19,
+      "pdfFile": "pdf-kitaplar/kitap-054.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-054.json",
+      "pdfPageStart": 664,
+      "pdfPageEnd": 675
+    },
+    {
+      "id": 55,
+      "slug": "55-vasiyetler",
+      "titleTr": "Vasiyetler (Vesâyâ)",
+      "titleAr": "كتاب الوصايا",
+      "categoryId": "muamelat-iktisat",
+      "symbolKey": "ink-scroll",
+      "summaryTr": "Vasiyet yazma, vakıf kurma ve yetim malını koruma sorumluluğu.",
+      "hadithRange": [
+        2738,
+        2781
+      ],
+      "hadithCount": 44,
+      "babCount": 37,
+      "pdfFile": "pdf-kitaplar/kitap-055.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-055.json",
+      "pdfPageStart": 676,
+      "pdfPageEnd": 688
+    },
+    {
+      "id": 56,
+      "slug": "56-cihad-ve-siyer",
+      "titleTr": "Cihad ve Siyer",
+      "titleAr": "كتاب الجهاد والسير",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "banner-horizon",
+      "summaryTr": "Yolculuk, sabır, adaletli mücadele ve savaş ahlâkı kuralları.",
+      "hadithRange": [
+        2782,
+        3090
+      ],
+      "hadithCount": 309,
+      "babCount": 198,
+      "pdfFile": "pdf-kitaplar/kitap-056.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-056.json",
+      "pdfPageStart": 689,
+      "pdfPageEnd": 760
+    },
+    {
+      "id": 57,
+      "slug": "57-humus",
+      "titleTr": "Humus (Ganimetin Beşte Biri)",
+      "titleAr": "كتاب فرض الخمس",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "five-facets",
+      "summaryTr": "Beşte bir payın taksimi ve kamu gelirlerinin adaletli dağıtımı.",
+      "hadithRange": [
+        3091,
+        3155
+      ],
+      "hadithCount": 65,
+      "babCount": 20,
+      "pdfFile": "pdf-kitaplar/kitap-057.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-057.json",
+      "pdfPageStart": 761,
+      "pdfPageEnd": 778
+    },
+    {
+      "id": 58,
+      "slug": "58-cizye-ve-antlasmalar",
+      "titleTr": "Cizye ve Antlaşmalar",
+      "titleAr": "كتاب الجزية والموادعة",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "treaty-seal",
+      "summaryTr": "Gayrimüslim tebaa ile yapılan barış antlaşmaları ve ahde vefa.",
+      "hadithRange": [
+        3156,
+        3189
+      ],
+      "hadithCount": 34,
+      "babCount": 22,
+      "pdfFile": "pdf-kitaplar/kitap-058.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-058.json",
+      "pdfPageStart": 779,
+      "pdfPageEnd": 788
+    },
+    {
+      "id": 59,
+      "slug": "59-yaratilisin-baslangici",
+      "titleTr": "Yaratılışın Başlangıcı (Bed’ü’l-Halk)",
+      "titleAr": "كتاب بدء الخلق",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "celestial-sphere",
+      "summaryTr": "Kâinatın yaratılışı, melekler, cennet ve cehennem tasvirleri.",
+      "hadithRange": [
+        3190,
+        3325
+      ],
+      "hadithCount": 136,
+      "babCount": 17,
+      "pdfFile": "pdf-kitaplar/kitap-059.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-059.json",
+      "pdfPageStart": 789,
+      "pdfPageEnd": 816
+    },
+    {
+      "id": 60,
+      "slug": "60-peygamberler-tarihi",
+      "titleTr": "Peygamberler Tarihi (Enbiyâ)",
+      "titleAr": "كتاب أحاديث الأنبياء",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "parchment-caravan",
+      "summaryTr": "Hz. Âdem’den Hz. Îsâ’ya peygamber kıssaları ve ibretler.",
+      "hadithRange": [
+        3326,
+        3488
+      ],
+      "hadithCount": 163,
+      "babCount": 54,
+      "pdfFile": "pdf-kitaplar/kitap-060.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-060.json",
+      "pdfPageStart": 817,
+      "pdfPageEnd": 863
+    },
+    {
+      "id": 61,
+      "slug": "61-menakib",
+      "titleTr": "Menâkıb",
+      "titleAr": "كتاب المناقب",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "rosette-medallion",
+      "summaryTr": "Kureyş, Arap kabileleri ve Hz. Peygamber’in şemâili ile mucizeleri.",
+      "hadithRange": [
+        3489,
+        3648
+      ],
+      "hadithCount": 162,
+      "babCount": 28,
+      "pdfFile": "pdf-kitaplar/kitap-061.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-061.json",
+      "pdfPageStart": 864,
+      "pdfPageEnd": 896
+    },
+    {
+      "id": 62,
+      "slug": "62-ashabin-faziletleri",
+      "titleTr": "Ashâbın Faziletleri",
+      "titleAr": "كتاب فضائل أصحاب النبي صلى الله عليه وسلم",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "constellation-stars",
+      "summaryTr": "Hulefâ-yi Râşidîn ve önde gelen sahâbîlerin üstün vasıfları.",
+      "hadithRange": [
+        3649,
+        3775
+      ],
+      "hadithCount": 128,
+      "babCount": 31,
+      "pdfFile": "pdf-kitaplar/kitap-062.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-062.json",
+      "pdfPageStart": 897,
+      "pdfPageEnd": 925
+    },
+    {
+      "id": 63,
+      "slug": "63-ensarin-menkibeleri",
+      "titleTr": "Ensârın Menkıbeleri",
+      "titleAr": "كتاب مناقب الأنصار",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "palm-oasis",
+      "summaryTr": "Medineli Ensâr’ın fedakârlığı, hicret ve İslam’ın ilk dönem hatıraları.",
+      "hadithRange": [
+        3776,
+        3948
+      ],
+      "hadithCount": 173,
+      "babCount": 53,
+      "pdfFile": "pdf-kitaplar/kitap-063.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-063.json",
+      "pdfPageStart": 926,
+      "pdfPageEnd": 969
+    },
+    {
+      "id": 64,
+      "slug": "64-megazi",
+      "titleTr": "Megâzî (Gazveler)",
+      "titleAr": "كتاب المغازي",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "route-map",
+      "summaryTr": "Bedir’den Tebük’e, Hudeybiye’den Veda Haccı’na siyer olayları.",
+      "hadithRange": [
+        3949,
+        4473
+      ],
+      "hadithCount": 526,
+      "babCount": 87,
+      "pdfFile": "pdf-kitaplar/kitap-064.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-064.json",
+      "pdfPageStart": 970,
+      "pdfPageEnd": 1094
+    },
+    {
+      "id": 65,
+      "slug": "65-kuran-tefsiri",
+      "titleTr": "Kur’ân Tefsiri",
+      "titleAr": "كتاب التفسير",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "mushaf-light",
+      "summaryTr": "Fâtiha’dan Nâs’a sûre tertibiyle âyetlerin nüzul sebepleri ve izahları.",
+      "hadithRange": [
+        4474,
+        4977
+      ],
+      "hadithCount": 506,
+      "babCount": 494,
+      "pdfFile": "pdf-kitaplar/kitap-065.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-065.json",
+      "pdfPageStart": 1095,
+      "pdfPageEnd": 1271
+    },
+    {
+      "id": 66,
+      "slug": "66-kuranin-faziletleri",
+      "titleTr": "Kur’ân’ın Faziletleri",
+      "titleAr": "كتاب فضائل القرآن",
+      "categoryId": "cihad-tarih-tefsir",
+      "symbolKey": "open-quran-rays",
+      "summaryTr": "Kur’ân’ın cem edilmesi, yedi harf, kıraat ve tilâvet fazileti.",
+      "hadithRange": [
+        4978,
+        5062
+      ],
+      "hadithCount": 88,
+      "babCount": 38,
+      "pdfFile": "pdf-kitaplar/kitap-066.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-066.json",
+      "pdfPageStart": 1272,
+      "pdfPageEnd": 1291
+    },
+    {
+      "id": 67,
+      "slug": "67-nikah",
+      "titleTr": "Nikâh",
+      "titleAr": "كتاب النكاح",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "olive-rings",
+      "summaryTr": "Evliliğin fazileti, aile kurma adabı, eş seçimi ve velîme.",
+      "hadithRange": [
+        5063,
+        5250
+      ],
+      "hadithCount": 188,
+      "babCount": 126,
+      "pdfFile": "pdf-kitaplar/kitap-067.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-067.json",
+      "pdfPageStart": 1292,
+      "pdfPageEnd": 1337
+    },
+    {
+      "id": 68,
+      "slug": "68-talak",
+      "titleTr": "Talâk (Boşanma)",
+      "titleAr": "كتاب الطلاق",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "parted-rings",
+      "summaryTr": "Evliliğin sona ermesi, iddet ve aile hukukunda ölçülülük.",
+      "hadithRange": [
+        5251,
+        5350
+      ],
+      "hadithCount": 100,
+      "babCount": 53,
+      "pdfFile": "pdf-kitaplar/kitap-068.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-068.json",
+      "pdfPageStart": 1338,
+      "pdfPageEnd": 1362
+    },
+    {
+      "id": 69,
+      "slug": "69-nafakalar",
+      "titleTr": "Nafakalar",
+      "titleAr": "كتاب النفقات",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "home-hearth",
+      "summaryTr": "Eş, çocuk ve yakınların geçim sorumluluğu ve bereketi.",
+      "hadithRange": [
+        5351,
+        5372
+      ],
+      "hadithCount": 22,
+      "babCount": 16,
+      "pdfFile": "pdf-kitaplar/kitap-069.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-069.json",
+      "pdfPageStart": 1363,
+      "pdfPageEnd": 1369
+    },
+    {
+      "id": 70,
+      "slug": "70-yiyecekler",
+      "titleTr": "Yiyecekler (Et’ime)",
+      "titleAr": "كتاب الأطعمة",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "bread-olive",
+      "summaryTr": "Sofra adabı, besmele, misafir ikramı ve kanaat kültürü.",
+      "hadithRange": [
+        5373,
+        5466
+      ],
+      "hadithCount": 95,
+      "babCount": 59,
+      "pdfFile": "pdf-kitaplar/kitap-070.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-070.json",
+      "pdfPageStart": 1370,
+      "pdfPageEnd": 1390
+    },
+    {
+      "id": 71,
+      "slug": "71-akika",
+      "titleTr": "Akîka",
+      "titleAr": "كتاب العقيقة",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "cradle-star",
+      "summaryTr": "Yeni doğan çocuk için şükür, isim koyma ve tahnîk sünneti.",
+      "hadithRange": [
+        5467,
+        5474
+      ],
+      "hadithCount": 9,
+      "babCount": 4,
+      "pdfFile": "pdf-kitaplar/kitap-071.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-071.json",
+      "pdfPageStart": 1391,
+      "pdfPageEnd": 1393
+    },
+    {
+      "id": 72,
+      "slug": "72-zebaih-ve-av",
+      "titleTr": "Zebâih ve Av",
+      "titleAr": "كتاب الذبائح والصيد",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "feather-arrow",
+      "summaryTr": "Helâl kesim şartları, avlanma hükümleri ve canlılara merhamet.",
+      "hadithRange": [
+        5475,
+        5544
+      ],
+      "hadithCount": 70,
+      "babCount": 38,
+      "pdfFile": "pdf-kitaplar/kitap-072.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-072.json",
+      "pdfPageStart": 1394,
+      "pdfPageEnd": 1410
+    },
+    {
+      "id": 73,
+      "slug": "73-kurban",
+      "titleTr": "Kurban (Edâhî)",
+      "titleAr": "كتاب الأضاحي",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "crescent-wheat",
+      "summaryTr": "Kurban kesmenin fazileti, vakti, şartları ve paylaşım adabı.",
+      "hadithRange": [
+        5545,
+        5574
+      ],
+      "hadithCount": 30,
+      "babCount": 16,
+      "pdfFile": "pdf-kitaplar/kitap-073.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-073.json",
+      "pdfPageStart": 1411,
+      "pdfPageEnd": 1417
+    },
+    {
+      "id": 74,
+      "slug": "74-icecekler",
+      "titleTr": "İçecekler (Eşribe)",
+      "titleAr": "كتاب الأشربة",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "carafe-cup",
+      "summaryTr": "Su ve içecek adabı ile sarhoş edici maddelerin yasaklanması.",
+      "hadithRange": [
+        5575,
+        5639
+      ],
+      "hadithCount": 65,
+      "babCount": 31,
+      "pdfFile": "pdf-kitaplar/kitap-074.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-074.json",
+      "pdfPageStart": 1418,
+      "pdfPageEnd": 1430
+    },
+    {
+      "id": 75,
+      "slug": "75-hastalar",
+      "titleTr": "Hastalar (Merdâ)",
+      "titleAr": "كتاب المرضى",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "soft-lantern",
+      "summaryTr": "Hastalığa sabır, ziyaret adabı ve hastalıkların günahlara keffâreti.",
+      "hadithRange": [
+        5640,
+        5677
+      ],
+      "hadithCount": 38,
+      "babCount": 22,
+      "pdfFile": "pdf-kitaplar/kitap-075.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-075.json",
+      "pdfPageStart": 1431,
+      "pdfPageEnd": 1440
+    },
+    {
+      "id": 76,
+      "slug": "76-tib",
+      "titleTr": "Tıb",
+      "titleAr": "كتاب الطب",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "mortar-herb",
+      "summaryTr": "Tedaviye teşvik, nebevî şifa tavsiyeleri ve bulaşıcı hastalık tedbirleri.",
+      "hadithRange": [
+        5678,
+        5782
+      ],
+      "hadithCount": 105,
+      "babCount": 58,
+      "pdfFile": "pdf-kitaplar/kitap-076.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-076.json",
+      "pdfPageStart": 1441,
+      "pdfPageEnd": 1463
+    },
+    {
+      "id": 77,
+      "slug": "77-giyim-kusam",
+      "titleTr": "Giyim-Kuşam (Libâs)",
+      "titleAr": "كتاب اللباس",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "loom-pattern",
+      "summaryTr": "Temizlik, sadelik, örtünme ve süslenmede itidal ölçüleri.",
+      "hadithRange": [
+        5783,
+        5969
+      ],
+      "hadithCount": 188,
+      "babCount": 103,
+      "pdfFile": "pdf-kitaplar/kitap-077.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-077.json",
+      "pdfPageStart": 1464,
+      "pdfPageEnd": 1499
+    },
+    {
+      "id": 78,
+      "slug": "78-edeb",
+      "titleTr": "Edeb",
+      "titleAr": "كتاب الأدب",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "heart-dome",
+      "summaryTr": "Anne-babaya iyilik, sıla-i rahim, komşuluk, nezaket ve güzel ahlâk.",
+      "hadithRange": [
+        5970,
+        6226
+      ],
+      "hadithCount": 257,
+      "babCount": 128,
+      "pdfFile": "pdf-kitaplar/kitap-078.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-078.json",
+      "pdfPageStart": 1500,
+      "pdfPageEnd": 1553
+    },
+    {
+      "id": 79,
+      "slug": "79-istizan",
+      "titleTr": "İsti’zân (İzin İsteme ve Selâm)",
+      "titleAr": "كتاب الاستئذان",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "arch-door",
+      "summaryTr": "Selâmı yayma, eve girerken izin isteme ve mahremiyet adabı.",
+      "hadithRange": [
+        6227,
+        6303
+      ],
+      "hadithCount": 77,
+      "babCount": 53,
+      "pdfFile": "pdf-kitaplar/kitap-079.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-079.json",
+      "pdfPageStart": 1554,
+      "pdfPageEnd": 1572
+    },
+    {
+      "id": 80,
+      "slug": "80-dualar",
+      "titleTr": "Dualar (Deavât)",
+      "titleAr": "كتاب الدعوات",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "prayer-beads",
+      "summaryTr": "İstiğfar, sabah-akşam zikirleri ve Kur’ân-Sünnet kaynaklı dualar.",
+      "hadithRange": [
+        6304,
+        6411
+      ],
+      "hadithCount": 108,
+      "babCount": 69,
+      "pdfFile": "pdf-kitaplar/kitap-080.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-080.json",
+      "pdfPageStart": 1573,
+      "pdfPageEnd": 1597
+    },
+    {
+      "id": 81,
+      "slug": "81-rikak",
+      "titleTr": "Rikâk (Kalp İnceliği ve Zühd)",
+      "titleAr": "كتاب الرقاق",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "hourglass-horizon",
+      "summaryTr": "Vaktin kıymeti, dünya-âhiret dengesi, tevazu ve kalp temizliği.",
+      "hadithRange": [
+        6412,
+        6593
+      ],
+      "hadithCount": 182,
+      "babCount": 53,
+      "pdfFile": "pdf-kitaplar/kitap-081.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-081.json",
+      "pdfPageStart": 1598,
+      "pdfPageEnd": 1634
+    },
+    {
+      "id": 82,
+      "slug": "82-kader",
+      "titleTr": "Kader",
+      "titleAr": "كتاب القدر",
+      "categoryId": "aile-ahlak-rikak",
+      "symbolKey": "astrolabe",
+      "summaryTr": "İlahi takdir, insanın iradesi ve tevekkül bilinci.",
+      "hadithRange": [
+        6594,
+        6620
+      ],
+      "hadithCount": 27,
+      "babCount": 16,
+      "pdfFile": "pdf-kitaplar/kitap-082.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-082.json",
+      "pdfPageStart": 1635,
+      "pdfPageEnd": 1641
+    },
+    {
+      "id": 83,
+      "slug": "83-yeminler-ve-adaklar",
+      "titleTr": "Yeminler ve Adaklar (Eymân ve Nüzûr)",
+      "titleAr": "كتاب الأيمان والنذور",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "pledge-knot",
+      "summaryTr": "Yeminde doğruluk, adakların hükmü ve sözün sorumluluğu.",
+      "hadithRange": [
+        6621,
+        6707
+      ],
+      "hadithCount": 87,
+      "babCount": 34,
+      "pdfFile": "pdf-kitaplar/kitap-083.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-083.json",
+      "pdfPageStart": 1642,
+      "pdfPageEnd": 1660
+    },
+    {
+      "id": 84,
+      "slug": "84-yemin-keffaretleri",
+      "titleTr": "Yemin Keffâretleri",
+      "titleAr": "كتاب كفارات الأيمان",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "measure-bowl",
+      "summaryTr": "Bozulan yeminlerin telafisi ve keffâret şekilleri.",
+      "hadithRange": [
+        6708,
+        6722
+      ],
+      "hadithCount": 15,
+      "babCount": 10,
+      "pdfFile": "pdf-kitaplar/kitap-084.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-084.json",
+      "pdfPageStart": 1661,
+      "pdfPageEnd": 1665
+    },
+    {
+      "id": 85,
+      "slug": "85-feraiz",
+      "titleTr": "Ferâiz (Miras Hukuku)",
+      "titleAr": "كتاب الفرائض",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "geometry-grid",
+      "summaryTr": "Miras payları, vârisler arası adaletli paylaşım ilkeleri.",
+      "hadithRange": [
+        6723,
+        6771
+      ],
+      "hadithCount": 49,
+      "babCount": 31,
+      "pdfFile": "pdf-kitaplar/kitap-085.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-085.json",
+      "pdfPageStart": 1666,
+      "pdfPageEnd": 1676
+    },
+    {
+      "id": 86,
+      "slug": "86-hadler",
+      "titleTr": "Hadler (Hudûd)",
+      "titleAr": "كتاب الحدود",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "pillar-balance",
+      "summaryTr": "Toplumsal düzeni koruyan cezai müeyyideler ve şüphe hâlinde af ilkesi.",
+      "hadithRange": [
+        6772,
+        6860
+      ],
+      "hadithCount": 89,
+      "babCount": 47,
+      "pdfFile": "pdf-kitaplar/kitap-086.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-086.json",
+      "pdfPageStart": 1677,
+      "pdfPageEnd": 1697
+    },
+    {
+      "id": 87,
+      "slug": "87-diyetler",
+      "titleTr": "Diyetler",
+      "titleAr": "كتاب الديات",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "scales-drop",
+      "summaryTr": "Can ve beden dokunulmazlığı ile tazminat hukuku.",
+      "hadithRange": [
+        6861,
+        6917
+      ],
+      "hadithCount": 59,
+      "babCount": 32,
+      "pdfFile": "pdf-kitaplar/kitap-087.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-087.json",
+      "pdfPageStart": 1698,
+      "pdfPageEnd": 1710
+    },
+    {
+      "id": 88,
+      "slug": "88-murtedlerin-tevbesi",
+      "titleTr": "Mürtedlerin Tevbeye Çağrılması",
+      "titleAr": "كتاب استتابة المرتدين والمعاندين وقتالهم",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "path-fork",
+      "summaryTr": "Dinden dönme ve isyan hâlleriyle ilgili fıkhî rivayetler.",
+      "hadithRange": [
+        6918,
+        6939
+      ],
+      "hadithCount": 22,
+      "babCount": 9,
+      "pdfFile": "pdf-kitaplar/kitap-088.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-088.json",
+      "pdfPageStart": 1711,
+      "pdfPageEnd": 1717
+    },
+    {
+      "id": 89,
+      "slug": "89-ikrah",
+      "titleTr": "İkrâh (Zorlama)",
+      "titleAr": "كتاب الإكراه",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "locked-ring",
+      "summaryTr": "Baskı ve zorlama altında yapılan söz ve fiillerin hükmü.",
+      "hadithRange": [
+        6940,
+        6952
+      ],
+      "hadithCount": 13,
+      "babCount": 7,
+      "pdfFile": "pdf-kitaplar/kitap-089.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-089.json",
+      "pdfPageStart": 1718,
+      "pdfPageEnd": 1721
+    },
+    {
+      "id": 90,
+      "slug": "90-hiyel",
+      "titleTr": "Hiyel (Hukuki Çareler)",
+      "titleAr": "كتاب الحيل",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "knot-pattern",
+      "summaryTr": "Niyetin belirleyiciliği ve hukukun özünü koruma uyarıları.",
+      "hadithRange": [
+        6953,
+        6981
+      ],
+      "hadithCount": 29,
+      "babCount": 15,
+      "pdfFile": "pdf-kitaplar/kitap-090.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-090.json",
+      "pdfPageStart": 1722,
+      "pdfPageEnd": 1728
+    },
+    {
+      "id": 91,
+      "slug": "91-ruya-tabiri",
+      "titleTr": "Rüya Tabiri (Ta’bîr)",
+      "titleAr": "كتاب التعبير",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "moon-veil",
+      "summaryTr": "Salih rüyanın müjdesi ve rüya yorumlama adabı.",
+      "hadithRange": [
+        6982,
+        7047
+      ],
+      "hadithCount": 66,
+      "babCount": 48,
+      "pdfFile": "pdf-kitaplar/kitap-091.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-091.json",
+      "pdfPageStart": 1729,
+      "pdfPageEnd": 1746
+    },
+    {
+      "id": 92,
+      "slug": "92-fiten",
+      "titleTr": "Fiten (Fitneler ve Kıyamet Alametleri)",
+      "titleAr": "كتاب الفتن",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "storm-lantern",
+      "summaryTr": "Toplumsal sarsıntılara karşı basiret ve kıyamet öncesi imtihanlar.",
+      "hadithRange": [
+        7048,
+        7136
+      ],
+      "hadithCount": 89,
+      "babCount": 28,
+      "pdfFile": "pdf-kitaplar/kitap-092.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-092.json",
+      "pdfPageStart": 1747,
+      "pdfPageEnd": 1763
+    },
+    {
+      "id": 93,
+      "slug": "93-ahkam",
+      "titleTr": "Ahkâm (Yönetim ve Yargı)",
+      "titleAr": "كتاب الأحكام",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "crown-scales",
+      "summaryTr": "Adil yönetim, hâkimlik adabı, emanet ve kamu sorumluluğu.",
+      "hadithRange": [
+        7137,
+        7225
+      ],
+      "hadithCount": 89,
+      "babCount": 53,
+      "pdfFile": "pdf-kitaplar/kitap-093.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-093.json",
+      "pdfPageStart": 1764,
+      "pdfPageEnd": 1785
+    },
+    {
+      "id": 94,
+      "slug": "94-temenni",
+      "titleTr": "Temennî",
+      "titleAr": "كتاب التمني",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "horizon-arrow",
+      "summaryTr": "Hayrı temenni etmenin edebi ve ölçülü arzular.",
+      "hadithRange": [
+        7226,
+        7245
+      ],
+      "hadithCount": 20,
+      "babCount": 9,
+      "pdfFile": "pdf-kitaplar/kitap-094.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-094.json",
+      "pdfPageStart": 1786,
+      "pdfPageEnd": 1790
+    },
+    {
+      "id": 95,
+      "slug": "95-haber-i-vahid",
+      "titleTr": "Haber-i Vâhid",
+      "titleAr": "كتاب أخبار الآحاد",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "single-messenger",
+      "summaryTr": "Güvenilir tek râvînin aktardığı rivayetin dindeki delil değeri.",
+      "hadithRange": [
+        7246,
+        7267
+      ],
+      "hadithCount": 22,
+      "babCount": 6,
+      "pdfFile": "pdf-kitaplar/kitap-095.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-095.json",
+      "pdfPageStart": 1791,
+      "pdfPageEnd": 1795
+    },
+    {
+      "id": 96,
+      "slug": "96-kitap-ve-sunnete-sarilmak",
+      "titleTr": "Kitap ve Sünnete Sarılmak (İ’tisâm)",
+      "titleAr": "كتاب الاعتصام بالكتاب والسنة",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "rope-arch",
+      "summaryTr": "Kur’ân ve Sünnete bağlılık, ictihad ve istişare ilkeleri.",
+      "hadithRange": [
+        7268,
+        7370
+      ],
+      "hadithCount": 103,
+      "babCount": 28,
+      "pdfFile": "pdf-kitaplar/kitap-096.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-096.json",
+      "pdfPageStart": 1796,
+      "pdfPageEnd": 1819
+    },
+    {
+      "id": 97,
+      "slug": "97-tevhid",
+      "titleTr": "Tevhid",
+      "titleAr": "كتاب التوحيد",
+      "categoryId": "hukuk-fiten-tevhid",
+      "symbolKey": "sun-octagram",
+      "summaryTr": "Allah’ın birliği, isim ve sıfatları ile külliyatın zirvesi.",
+      "hadithRange": [
+        7371,
+        7563
+      ],
+      "hadithCount": 193,
+      "babCount": 56,
+      "pdfFile": "pdf-kitaplar/kitap-097.pdf",
+      "dataFile": "site-verisi/kitaplar/kitap-097.json",
+      "pdfPageStart": 1820,
+      "pdfPageEnd": 1869
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 38,
+  "slug": "38-havale",
+  "titleTr": "Havâle",
+  "titleAr": "كتاب الحوالة",
+  "categoryId": "muamelat-iktisat",
+  "symbolKey": "arrows-coin",
+  "summaryTr": "Borcun ödeme yükümlülüğünün başka bir kimseye devredilmesi.",
+  "hadithRange": [
+    2287,
+    2289
+  ],
+  "hadithCount": 3,
+  "babCount": 3,
+  "pdfFile": "pdf-kitaplar/kitap-038.pdf",
+  "pdfPageStart": 547,
+  "pdfPageEnd": 547,
+  "babs": [
+    {
+      "babId": "b38-001",
+      "globalBabId": 1428,
+      "babNumberInBook": 1,
+      "titleAr": "باب: في الحوالة",
+      "pdfPageStart": 547,
+      "pdfPageEnd": 547,
+      "hadithCount": 1,
+      "hadithIds": [
+        2287
+      ],
+      "titleTr": "Havale ve havalede geri dönme durumu",
+      "titleTrSource": "sunnetimiz"
+    },
+    {
+      "babId": "b38-002",
+      "globalBabId": 1429,
+      "babNumberInBook": 2,
+      "titleAr": "باب: إذا أحال على مليء فليس له رد",
+      "pdfPageStart": 547,
+      "pdfPageEnd": 547,
+      "hadithCount": 1,
+      "hadithIds": [
+        2288
+      ],
+      "titleTr": "Güçlü birine havale edilirse geri dönüş yoktur",
+      "titleTrSource": "sunnetimiz"
+    },
+    {
+      "babId": "b38-003",
+      "globalBabId": 1430,
+      "babNumberInBook": 3,
+      "titleAr": "باب: إن أحال دين الميت على رجل جاز",
+      "pdfPageStart": 547,
+      "pdfPageEnd": 547,
+      "hadithCount": 1,
+      "hadithIds": [
+        2289
+      ],
+      "titleTr": "Ölünün borcunu birine havale etmek caizdir",
+      "titleTrSource": "sunnetimiz"
+    }
+  ],
+  "hadiths": [
+    {
+      "id": 2287,
+      "baseNumber": 2287,
+      "arabicNumber": 2287,
+      "bookId": 38,
+      "inBookNumber": 1,
+      "babId": "b38-001",
+      "babNumberInBook": 1,
+      "babTitleAr": "باب: في الحوالة",
+      "babTitleTr": "Havale ve havalede geri dönme durumu",
+      "pdfPage": 547,
+      "arabicFull": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ  \" مَطْلُ الْغَنِيِّ ظُلْمٌ، فَإِذَا أُتْبِعَ أَحَدُكُمْ عَلَى مَلِيٍّ فَلْيَتْبَعْ \".",
+      "isnadAr": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ",
+      "matnAr": "مَطْلُ الْغَنِيِّ ظُلْمٌ، فَإِذَا أُتْبِعَ أَحَدُكُمْ عَلَى مَلِيٍّ فَلْيَتْبَعْ",
+      "narratorsAr": [
+        "عَبْدُ اللَّهِ بْنُ يُوسُفَ",
+        "مَالِكٌ",
+        "أَبِي الزِّنَادِ",
+        "الأَعْرَجِ",
+        "أَبِي هُرَيْرَةَ",
+        "رَسُولَ اللَّهِ"
+      ],
+      "turkishFull": "Ebu Hureyre r.a.'in naklettiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Ödeme gücü bulunan kimsenin borcunu geciktirmesi zulümdür. Sizden biri, ödeme gücü bulunan bir kimseye havale edilirse kabul etsin. \"",
+      "narratorTr": "",
+      "companion": "Ebû Hüreyre",
+      "matnTr": "Ebu Hureyre r.a.'in naklettiğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Ödeme gücü bulunan kimsenin borcunu geciktirmesi zulümdür. Sizden biri, ödeme gücü bulunan bir kimseye havale edilirse kabul etsin. \"",
+      "turkishSource": "hadith-db",
+      "tekrarRaw": [],
+      "tekrar": [],
+      "taktiClusterId": "",
+      "tahric": "",
+      "hadisVeritabaniUrl": "https://www.hadisveritabani.info/hadis/ara?kelime=%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%BA%D9%86%D9%8A%20%D8%B8%D9%84%D9%85%D8%8C%20%D9%81%D8%A5%D8%B0%D8%A7"
+    },
+    {
+      "id": 2288,
+      "baseNumber": 2288,
+      "arabicNumber": 2288,
+      "bookId": 38,
+      "inBookNumber": 2,
+      "babId": "b38-002",
+      "babNumberInBook": 2,
+      "babTitleAr": "باب: إذا أحال على مليء فليس له رد",
+      "babTitleTr": "Güçlü birine havale edilirse geri dönüş yoktur",
+      "pdfPage": 547,
+      "arabicFull": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ ذَكْوَانَ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ  \" مَطْلُ الْغَنِيِّ ظُلْمٌ، وَمَنْ أُتْبِعَ عَلَى مَلِيٍّ فَلْيَتَّبِعْ \".",
+      "isnadAr": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ ذَكْوَانَ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ",
+      "matnAr": "مَطْلُ الْغَنِيِّ ظُلْمٌ، وَمَنْ أُتْبِعَ عَلَى مَلِيٍّ فَلْيَتَّبِعْ",
+      "narratorsAr": [
+        "مُحَمَّدُ بْنُ يُوسُفَ",
+        "سُفْيَانُ",
+        "ابْنِ ذَكْوَانَ",
+        "الأَعْرَجِ",
+        "أَبِي هُرَيْرَةَ",
+        "النَّبِيِّ"
+      ],
+      "turkishFull": "Ebu Hureyre r.a.'in nakletliğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Ödeme gücü bulunan kimsenin borcunu geciktirmesi zulümdür. Sizden biri, ödeme gücü bulunan bir kimseye havale edilirse kabul etsin",
+      "narratorTr": "",
+      "companion": "Ebû Hüreyre",
+      "matnTr": "Ebu Hureyre r.a.'in nakletliğine göre Resulullah Sallallahu Aleyhi ve Sellem şöyle buyurmuştur: \"Ödeme gücü bulunan kimsenin borcunu geciktirmesi zulümdür. Sizden biri, ödeme gücü bulunan bir kimseye havale edilirse kabul etsin",
+      "turkishSource": "hadith-db",
+      "tekrarRaw": [],
+      "tekrar": [],
+      "taktiClusterId": "",
+      "tahric": "",
+      "hadisVeritabaniUrl": "https://www.hadisveritabani.info/hadis/ara?kelime=%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%BA%D9%86%D9%8A%20%D8%B8%D9%84%D9%85%D8%8C%20%D9%88%D9%85%D9%86"
+    },
+    {
+      "id": 2289,
+      "baseNumber": 2289,
+      "arabicNumber": 2289,
+      "bookId": 38,
+      "inBookNumber": 3,
+      "babId": "b38-003",
+      "babNumberInBook": 3,
+      "babTitleAr": "باب: إن أحال دين الميت على رجل جاز",
+      "babTitleTr": "Ölünün borcunu birine havale etmek caizdir",
+      "pdfPage": 547,
+      "arabicFull": "حَدَّثَنَا الْمَكِّيُّ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا يَزِيدُ بْنُ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ بْنِ الأَكْوَعِ ـ رضى الله عنه ـ قَالَ كُنَّا جُلُوسًا عِنْدَ النَّبِيِّ صلى الله عليه وسلم إِذْ أُتِيَ بِجَنَازَةٍ، فَقَالُوا صَلِّ عَلَيْهَا. فَقَالَ \" هَلْ عَلَيْهِ دَيْنٌ \". قَالُوا لاَ. قَالَ \" فَهَلْ تَرَكَ شَيْئًا \". قَالُوا لاَ. فَصَلَّى عَلَيْهِ ثُمَّ أُتِيَ بِجَنَازَةٍ أُخْرَى، فَقَالُوا يَا رَسُولَ اللَّهِ، صَلِّ عَلَيْهَا. قَالَ \" هَلْ عَلَيْهِ دَيْنٌ \". قِيلَ نَعَمْ. قَالَ \" فَهَلْ تَرَكَ شَيْئًا \". قَالُوا ثَلاَثَةَ دَنَانِيرَ. فَصَلَّى عَلَيْهَا، ثُمَّ أُتِيَ بِالثَّالِثَةِ، فَقَالُوا صَلِّ عَلَيْهَا. قَالَ \" هَلْ تَرَكَ شَيْئًا \". قَالُوا لاَ. قَالَ \" فَهَلْ عَلَيْهِ دَيْنٌ \". قَالُوا ثَلاَثَةُ دَنَانِيرَ. قَالَ \" صَلُّوا عَلَى صَاحِبِكُمْ \". قَالَ أَبُو قَتَادَةَ صَلِّ عَلَيْهِ يَا رَسُولَ اللَّهِ، وَعَلَىَّ دَيْنُهُ. فَصَلَّى عَلَيْهِ.",
+      "isnadAr": "حَدَّثَنَا الْمَكِّيُّ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا يَزِيدُ بْنُ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ بْنِ الأَكْوَعِ ـ رضى الله عنه ـ قَالَ كُنَّا جُلُوسًا عِنْدَ النَّبِيِّ صلى الله عليه وسلم إِذْ أُتِيَ بِجَنَازَةٍ، فَقَالُوا صَلِّ عَلَيْهَا. فَقَالَ",
+      "matnAr": "هَلْ عَلَيْهِ دَيْنٌ \". قَالُوا لاَ. قَالَ \" فَهَلْ تَرَكَ شَيْئًا \". قَالُوا لاَ. فَصَلَّى عَلَيْهِ ثُمَّ أُتِيَ بِجَنَازَةٍ أُخْرَى، فَقَالُوا يَا رَسُولَ اللَّهِ، صَلِّ عَلَيْهَا. قَالَ \" هَلْ عَلَيْهِ دَيْنٌ \". قِيلَ نَعَمْ. قَالَ \" فَهَلْ تَرَكَ شَيْئًا \". قَالُوا ثَلاَثَةَ دَنَانِيرَ. فَصَلَّى عَلَيْهَا، ثُمَّ أُتِيَ بِالثَّالِثَةِ، فَقَالُوا صَلِّ عَلَيْهَا. قَالَ \" هَلْ تَرَكَ شَيْئًا \". قَالُوا لاَ. قَالَ \" فَهَلْ عَلَيْهِ دَيْنٌ \". قَالُوا ثَلاَثَةُ دَنَانِيرَ. قَالَ \" صَلُّوا عَلَى صَاحِبِكُمْ \". قَالَ أَبُو قَتَادَةَ صَلِّ عَلَيْهِ يَا رَسُولَ اللَّهِ، وَعَلَىَّ دَيْنُهُ. فَصَلَّى عَلَيْهِ",
+      "narratorsAr": [
+        "الْمَكِّيُّ بْنُ إِبْرَاهِيمَ",
+        "يَزِيدُ بْنُ أَبِي عُبَيْدٍ",
+        "سَلَمَةَ بْنِ الأَكْوَعِ"
+      ],
+      "turkishFull": "Seleme İbnü'l-Ekva' r.a. şöyle anlatır: Resulullah Sallallahu Aleyhi ve Sellem'in yanında oturuyorduk. Bu sırada bir cenaze getirildi. Hz. Nebi'e, \"Bu kişinin namazını kıldır\" dediler. Resulullah Sallallahu Aleyhi ve Sellem, \"Borcu var mı?\" diye sordu. \"Hayır\" dediler. \"Geride bir mal bıraktı mı?\" diye sordu. \"Hayır\" dediler. Bunun üzerine namazını kıldırdı. Daha sonra bir cenaze daha getirdiler ve \"Ey Allah'ın Resulül Bu kişinin namazını kıldır\" dediler. Resulullah Sallallahu Aleyhi ve Sellem, \"Borcu var mı?\" diye sordu. \"Evet\" dediler. \"Geride bir mal bıraktı mı?\" diye sordu. \"Üç dinar bıraktı\" dediler. Bunun üzerine onun namazını kıldırdı. Bir süre sonra üçüncü bir cenaze getirdiler. Hz. Nebi'e, \"Bu kişinin namazını kıldır\" dediler. \"Geride bir mal bıraktı mı?\" diye sordu. \"Hayır\" dediler. \"Borcu var mı?\" diye sordu. \"Üç dinar borcu var\" dediler. Bunun üzerine, \"Arkadaşınızın namazını kılın\" buyurdu. Ebu Katade, \"Ey Allah'ın Resulü' Namazını siz kıldırın, borcunu ben üstleniyorum\" dedi. Bunun üzerine Nebi Sallallahu Aleyhi ve Sellem onun namazını kıldırdı.",
+      "narratorTr": "Seleme İbnü'l-Ekva'",
+      "companion": "Seleme İbnü'l-Ekva'",
+      "matnTr": "Seleme İbnü'l-Ekva' r.a. şöyle anlatır: Resulullah Sallallahu Aleyhi ve Sellem'in yanında oturuyorduk. Bu sırada bir cenaze getirildi. Hz. Nebi'e, \"Bu kişinin namazını kıldır\" dediler. Resulullah Sallallahu Aleyhi ve Sellem, \"Borcu var mı?\" diye sordu. \"Hayır\" dediler. \"Geride bir mal bıraktı mı?\" diye sordu. \"Hayır\" dediler. Bunun üzerine namazını kıldırdı. Daha sonra bir cenaze daha getirdiler ve \"Ey Allah'ın Resulül Bu kişinin namazını kıldır\" dediler. Resulullah Sallallahu Aleyhi ve Sellem, \"Borcu var mı?\" diye sordu. \"Evet\" dediler. \"Geride bir mal bıraktı mı?\" diye sordu. \"Üç dinar bıraktı\" dediler. Bunun üzerine onun namazını kıldırdı. Bir süre sonra üçüncü bir cenaze getirdiler. Hz. Nebi'e, \"Bu kişinin namazını kıldır\" dediler. \"Geride bir mal bıraktı mı?\" diye sordu. \"Hayır\" dediler. \"Borcu var mı?\" diye sordu. \"Üç dinar borcu var\" dediler. Bunun üzerine, \"Arkadaşınızın namazını kılın\" buyurdu. Ebu Katade, \"Ey Allah'ın Resulü' Namazını siz kıldırın, borcunu ben üstleniyorum\" dedi. Bunun üzerine Nebi Sallallahu Aleyhi ve Sellem onun namazını kıldırdı.",
+      "turkishSource": "hadith-db",
+      "tekrarRaw": [],
+      "tekrar": [],
+      "taktiClusterId": "",
+      "tahric": "",
+      "hadisVeritabaniUrl": "https://www.hadisveritabani.info/hadis/ara?kelime=%D9%87%D9%84%20%D8%B9%D9%84%D9%8A%D9%87%20%D8%AF%D9%8A%D9%86%20%22."
+    }
+  ]
+}
